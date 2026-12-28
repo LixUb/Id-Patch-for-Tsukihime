@@ -1,0 +1,118 @@
+playstop
+wavestop
+bg "bg/bg_06a",notrans,0
+` …… Kurasa aku akan menengok ruang upacara minum teh.@
+` Aku yakin kemarin sepulang sekolah Senpai bilang sesuatu soal makan siang di sana.@
+` Kalau Senpai ada di sana, mungkin aku bisa mengobrol dengannya sambil makan siang.@
+br
+` [line=3]Yang paling penting,
+` aku senang makan siang bersama Senpai, dan aku juga mengkhawatirkan berita tadi pagi.@
+br
+`"[line=3]Baiklah."@
+` Harus menempa besi selagi panas.@
+` Aku berjalan menuju ruang upacara minum teh sebelum Arihiko menyadari rencanaku.
+\
+bg "bg/bg_11a",lcartain,800
+play "*3"
+` Kuketuk pintu ruang upacara minum teh.@
+` Setelah menunggu sebentar, pintu terbuka berderit dan Senpai melongokkan kepala.@
+ld c,"tachi/cel_t12",lshutter,400
+`"Hah?@ Tohno-kun?"@
+` Kebingungan, Senpai memiringkan kepala.@
+` Ia tidak kelihatan terganggu, tapi sepertinya ia benar-benar tidak paham kenapa aku ke sini.
+\
+`"Mau makan siang bersama, Senpai?"@
+` Sambil menyodorkan roti yang kubeli di kantin, kuberi tahu alasanku datang.@
+ld c,"tachi/cel_t08",crossfade,400
+`"Makan siang?@ Aku senang kamu mengajakku, tapi[line=3]"@
+` Senpai menimbang-nimbang dengan wajah bingung.@
+` …… Gelagatnya kurang bagus.@
+` Sepertinya Senpai tidak begitu berminat.@
+` Kurasa aku tidak punya pilihan.@ Kuputuskan memakai sedikit siasat.
+\
+`"Aku punya roti kari."@
+ld c,"tachi/cel_t05",crossfade,400
+`"Eh[line=3]?"@
+` Wajah Senpai jadi cerah dan berseri.@
+` …… Aku sudah menduganya sejak makan siang kemarin, tapi reaksinya membuatku geli.@
+`"Ini kuberikan sebagai terima kasih untuk makan siang kemarin, jadi bagaimana kalau kita makan bersama?"@
+ld c,"tachi/cel_t04",crossfade,400
+`"Ya, mau!@ Aku baru saja menyeduh teh!"@
+cl a,lshutter,400
+br
+` Senpai buru-buru menghilang ke dalam.@
+` Mengikutinya, aku masuk ke ruang upacara minum teh.
+\
+bg "bg/bg_09a",lcartain,800
+`"Ah……"@
+` Begitu masuk, jelaslah kenapa tadi Senpai ragu.@
+` Di atas tikar tatami ada kotak bekal yang sudah kosong.@
+` Sepertinya Senpai sudah dari tadi selesai makan siang.
+\
+ld c,"tachi/cel_t03",lshutter,400
+`"Tohno-kun, mau teh hijau atau teh Inggris?"@
+`"Eh?@ …… Ah, teh hijau saja.@ Yang lebih penting, Senpai sudah selesai makan siang?"@
+ld c,"tachi/cel_t04",crossfade,400
+`"Ya, baru saja.@ Tadi pagi aku kesiangan, jadi tidak sarapan dan kelaparan sepanjang pagi.@ Parah sekali!"@
+`"…… Begitu.@ Yah, Senpai tidak perlu memaksakan diri menemaniku.@ Maaf sudah mengganggu.@ Aku akan makan di kelas, jadi silakan bersantai."@
+ld c,"tachi/cel_t09",crossfade,400
+`"Eh[line=3]?@ Maksudmu kamu tidak akan memberiku roti?"@
+` Kesedihan Senpai seakan bergema dari lubuk hatinya.
+\
+`"Bukan, maksudku[line=3]Senpai pasti sudah kenyang, kan?"@
+ld c,"tachi/cel_t12",crossfade,400
+`"Sama sekali tidak.@ Aku lapar."@
+` …… Sepertinya ia bukan cuma mengatakannya supaya aku tidak enak hati.@
+`"Sungguh?@ Yah, kalau begitu aku numpang di sini… Ini benar-benar tidak apa-apa, Senpai?@ Roti dari kantin kita lumayan besar, lho."
+\
+ld c,"tachi/cel_t02",crossfade,400
+`"Tidak perlu khawatir!@ Kalau makanan yang kusuka, aku bisa memakannya tanpa batas."@
+` Senyum malu-malu itu kemungkinan besar bukan karena sungkan, melainkan karena tak sabar menanti roti kari.@
+`"………"@
+` …… Ia wanita dengan banyak misteri.@
+` Orang yang bisa sebahagia itu karena sebuah roti kari di zaman sekarang mungkin cukup berharga…
+\
+bg #000000,lshutter,800
+!w500
+bg "event/cel_e02a",lshutter,800
+` Senpai makan satu sementara aku dua, dan sesudahnya kami minum teh.@
+` Sambil berlutut di atas tikar, Senpai dan aku menyeruput teh dengan santai.@
+` Akan luar biasa kalau bukan saat istirahat siang di sekolah, tapi begitulah hidup.
+\
+`"Bagaimana rumah barumu, Tohno-kun?@ Sepertinya tadi pagi ada kejadian mengerikan."@
+`"Hmm… iya.@ Yah, bagian dalam rumahnya mewah sekali, tapi malam-malam ada anjing liar yang berisik banget.@ Kurasa yang kurang juga karena tidak ada TV dan tidak ada ruangan bergaya Jepang, jadi tidak ada tempat minum teh begini."@
+`"Apa, anjing liar?@ Maksudmu kejadian di rumahmu tidak ada hubungannya dengan pembunuhan berantai itu?"
+\
+`"Aku tidak begitu tahu.@ Ada tembok yang tinggi sekali mengelilingi seluruh mansion kami, dan katanya ditemukan noda darah di sana.@ Tapi begini, di situlah[line=3]"@
+br
+` [line=3]Aku melihat anjing liar itu semalam.@
+` Aku tidak sanggup mengatakannya.@
+br
+`"…… Hmm.@ Yah, pokoknya, itu tidak ada hubungannya dengan kita.@ Sudahi saja membicarakan topik yang tidak enak, mumpung akhirnya kita dapat kesempatan bersantai."@
+`"Sama sekali tidak begitu!@ Kita warga kota ini, jadi menurutku pembunuhan itu ada hubungannya dengan kita."
+\
+` Sambil memegang cangkir dengan satu tangan, Senpai menatapku dengan serius.@
+`"Iya, kurasa benar, tapi Senpai akan baik-baik saja kalau tidak berjalan di luar larut malam, kan?@ Sejauh ini sudah delapan orang yang terbunuh, kan?@ Dengan korban sebanyak itu, polisi mestinya akan menangkap orangnya sebentar lagi."@
+`"[line=3]Ya ampun, Shiki-kun!@ Kamu sama sekali tidak punya rasa waspada, ya?@ Pembaca berita sudah bilang begitu sejak korban ketiga ditemukan, tapi sampai sekarang dia belum tertangkap, kan!?"
+\
+`"Hmm… Yah, benar juga.@ Cuma, aku tidak bisa benar-benar merasakannya kalau mereka memberinya judul sekonyol 'Vampir Zaman Modern'.@ Maaf, aku memang terlalu menganggapnya enteng.@ Kita tinggal di kota ini, jadi harus hati-hati, ya?"@
+`"Ya.@ Aku senang kamu mengerti."@
+` Senpai tersenyum puas.
+\
+`"Tapi Senpai, kenapa sih dia disebut vampir?"@
+`"Yah, darah semua jenazahnya dikuras, kan?@ Bukankah itu agak mirip vampir?"@
+`"…… Senpai benar-benar berpikir begitu?@ Bukankah katanya kita sendiri jadi vampir begitu vampir mengisap darah kita?@ Para korban ini semuanya mati, ada jenazahnya sebagai bukti, jadi mereka tidak perlu sampai menyebutnya vampir."@
+` Senpai tertawa dan mengangguk.@
+`"Apa kamu benar-benar percaya pada hal semacam vampir, Tohno-kun?"
+\
+`"…… Hei, aku cuma bilang begitulah cara berita menyajikannya.@ Kalau vampir benar-benar ada, tidak akan ada jenazah tersisa, seperti yang tadi kubilang."@
+`"Ya, kamu benar.@ Tapi tidak bisakah kamu memikirkannya begini?@ Orang-orang yang ditemukan mati itu meninggal karena mereka tidak bisa menjadi vampir.@ Sebenarnya ada orang yang bisa dan tidak bisa menjadi vampir, dan yang bisa menjadi vampir tidak akan muncul sebagai jenazah setelah diserang.@ Karena mereka masih hidup di suatu tempat."
+\
+`"Haha, itu yang namanya cerita horor, Senpai."@
+`"Ya, tepat.@ Sayang sekali, tidak ada bagian lucunya."@
+` Sambil tertawa, Senpai menyeruput dari cangkirnya.@
+br
+` Selagi kami mengobrol ke sana kemari, istirahat siang pun usai.
+\
+playstop
+bg #000000,lshutter,800

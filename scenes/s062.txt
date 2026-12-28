@@ -1,0 +1,15 @@
+playstop
+wavestop
+bg "bg/bg_06a",notrans,0
+` Kuputuskan untuk membeli roti dan memakannya pelan-pelan di kelas.@
+br
+` …… Masih ada beberapa anak laki-laki dan juga kelompok anak perempuan yang akrab itu di sini.
+\
+`"…… Hah?"@
+` Aku baru sadar.@
+` Yumizuka Satsuki, yang biasanya paling mencolok di antara semua anak perempuan, tidak kelihatan di mana pun.@
+`"…… Dia pasti tidak masuk."@
+` Aku pasti linglung sekali sampai baru istirahat siang menyadari bahwa salah satu teman sekelasku bahkan tidak ada di sini.
+\
+bg #000000,crossfade,800
+!w1000

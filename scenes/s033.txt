@@ -1,0 +1,66 @@
+bg #000000,lcartain,800
+play "*3"
+bg "bg/bg_11b",lcartain,400
+` Begitu melangkah ke lorong, aku berpapasan dengan wajah yang tak asing.@
+`"Lho?@ Ada apa, Senpai?@ Ada urusan di deretan kelas dua ini?"@
+ld c,"tachi/cel_t01a",lshutter,400
+`"Iya.@ Lebih tepatnya, urusan dengan seorang murid kelas dua."@
+` Ciel-senpai mendekat sambil tersenyum.@
+`"Dengar, aku punya camilan enak, tapi tidak ada teman mengobrol.@ Sayang kalau kumakan semua sendirian, jadi aku datang untuk menangkap orang yang kelihatan menganggur untuk diajak bicara."
+\
+`"Hmm… Teman mengobrol?@ Tapi di kelas sudah tidak ada siapa-siapa.@ Kelas-kelas lain juga sama.@ Lagi pula Senpai biasanya tidak datang ke kelas dua, kan?@ Kelasmu di lantai bawah, kan?"@
+` Dan kalau ia mencari teman bicara, bukankah banyak teman seangkatannya di kelas tiga yang bisa diajak?@ Ia sungguh tidak perlu jauh-jauh naik ke sini.@
+`"Bukannya sebaiknya Senpai mengajak teman kelas tiga saja?@ Obrolannya mungkin lebih nyambung."
+\
+ld c,"tachi/cel_t02",crossfade,400
+`"Iya, tapi hari ini aku sedang ingin mengobrol dengan adik kelas.@ Tolong jangan tanya alasannya, ini cuma iseng."@
+`"…… Baiklah, aku tidak akan tanya."@
+` Mungkin aku juga tidak akan paham sekalipun ia memberitahuku.@
+` Senyum Senpai menghilang saat ia menatap wajahku lekat-lekat.
+\
+ld c,"tachi/cel_t07a",crossfade,400
+`"Kamu sedang senggang sekarang, Tohno-kun?"@
+`"Yah[line=3]kalau tidak ada kerjaan berarti senggang, maka aku jelas senggang."@
+br
+` Senpai mencengkeram lengan bajuku.@
+br
+ld c,"tachi/cel_t03",crossfade,400
+`"Kalau begitu, kamu sudah tertangkap.@ Ayo kita minum teh."@
+` Senpai mengajakku sambil tersenyum.@
+` Tak ada alasan bagiku untuk menolak, lagi pula mengobrol dengan Senpai pasti menyenangkan.
+\
+`"Tentu, aku ikut, kalau Senpai tidak keberatan."@
+`"Kalau begitu sudah diputuskan.@ Baiklah, ayo!"@
+` Masih sambil memegang lengan bajuku, ia mulai berjalan menyusuri lorong dengan langkah ringan.
+\
+bg #000000,lcartain,1500
+bg "bg/bg_09b",lcartain,1500
+`"Wah.@ Sekolah kita punya ruangan seperti ini?@ Jangan-jangan ini untuk Klub Upacara Minum Teh?"@
+ld c,"tachi/cel_t03",crossfade,400
+`"Iya, untuk saat ini ini ruang Klub Upacara Minum Teh.@ Tapi sepertinya tidak pernah dipakai sampai aku datang."@
+cl c,lshutter,400
+` Senpai naik ke tikar tatami dan mulai bersiap-siap dengan bunyi berkelontang.@
+`"Ruang klub, ya?@ Kalau begitu, bukannya anggota klub lain bakal datang?@ Tidak enak kalau orang luar sepertiku ada di sini, kan, Senpai?"@
+`"Tidak apa-apa.@ Memang ini Klub Upacara Minum Teh, tapi tidak ada anggota lain selain aku.@ Berkat itu, aku bisa memakainya sesukaku saat jam istirahat dan sepulang sekolah…… nah, ini dia."@
+` Sambil tersenyum, Senpai mulai menggelar bantal duduk.@
+` Teh ya teh, tapi sepertinya ini bakal jadi upacara minum teh yang serius.@
+` Jujur saja, aku agak kewalahan.
+\
+`"Eh, Senpai…… aku sama sekali tidak tahu harus berbuat apa."@
+`"Kamu ini bicara apa?@ Aku sendiri cuma tahu sampai bagian menuang."@
+` Dengan jawaban lugas itu, Senpai menaruh teko, beberapa cangkir, dan beberapa kue teh di atas piring.@
+ld c,"tachi/cel_t03",lshutter,400
+`"Kita cuma akan mengobrol santai, jadi tidak perlu seformal itu.@ Tidak asyik kalau begitu, kan?"@
+` Sambil tersenyum lembut, Senpai menuang teh ke cangkirnya sendiri.
+\
+cl c,lshutter,400
+`"…… Hmm.@ Aku benar-benar tidak paham Senpai."@
+` Sambil bergumam, kutuang tehku sendiri.@
+` Kuseruput sedikit.@
+` Kuambil kue teh dan kumasukkan ke mulut, lalu kuseruput tehnya lagi.@
+` Aku tidak pernah terlibat langsung, tapi keluarga Arima adalah keluarga upacara minum teh yang terkemuka.@
+` Karena dibesarkan di keluarga seperti itu, aku terbiasa minum teh tanpa melakukan apa-apa.@
+` Senpai menatapku dengan raut agak gundah.
+\
+`"Ada apa, Senpai?@ Kamu kelihatan agak tidak senang."
+\

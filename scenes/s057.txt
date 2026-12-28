@@ -1,0 +1,394 @@
+play "*2"
+wavestop
+bg "bg/bg_34a",notrans,0
+`"Hei, soal semalam… apa itu terjadi tiap malam?"@
+ld l,"tachi/aki_t01a",crossfade,400
+`"[line=3]Apa?"@
+` Akiha memiringkan kepala sedikit menanggapi pertanyaanku.@
+` …… Sepertinya maksud pertanyaanku sama sekali tidak sampai kepadanya.
+\
+`"Yang kubicarakan itu kejadian semalam.@ Keributan 'guk guk guk guk' yang berisik itu.@ Kamu pun tidak mungkin bisa tidur dengan ribut-ribut begitu, kan?"@
+`"[line=3]Nii-san?@ Nii-san ini bicara apa?"@
+`"Apa?@ Ya soal semalam.@ Sekitar jam sebelas malam.@ Beberapa anjing liar menggonggong habis-habisan."@
+cl l,crossfade,400
+` Akiha dan Kohaku-san saling pandang, lalu bersama-sama menoleh kembali kepadaku.@
+` …… Seakan mereka mengira aku ini semacam orang sinting.@ Aku tidak bisa membiarkan ini lewat begitu saja.
+\
+`"Baiklah, aku tidak bertanya padamu lagi, Akiha.@ Kohaku-san, semalam berisik sekali, kan?"@
+ld r,"tachi/koha_t01a",crossfade,400
+`"[line=3]Eh… benarkah?@ Saya memang merasa anginnya cukup kencang, tapi… satu-satunya hal tidak biasa yang saya temukan saat berkeliling larut malam adalah Anda, tidur memakai seragam di atas tempat tidur."@
+`"…… Ah, iya.@ Mulai sekarang aku akan lebih hati-hati."
+\
+ld l,"tachi/aki_t04a",crossfade,400
+`"Apa?@ Apa yang terjadi, Kohaku?"@
+`"Oh, bukan apa-apa.@ Posisi tidur Shiki-san jelek, itu saja."@
+` Kohaku-san mengelak dari pertanyaan Akiha dengan senyuman.@
+` …… Kalau dipikir-pikir, sekarang Kohaku-san memanggilku "Shiki-san".@
+` Sepertinya Hisui sudah menyampaikan pesanku semalam.
+\
+`"…… Kalian berdua yakin tidak sadar?@ Anjing-anjing itu menggonggong sekitar tiga puluh menit tanpa henti semalam.@ 'Guk guk guk guk'.@ Kalau itu tidak berisik, aku tidak tahu lagi apa namanya."@
+ld r,"tachi/koha_t02",crossfade,400
+`"Haha… Benar-benar kepanikan guk-guk, ya?"@
+br
+` …… Entah kenapa, kurasa Kohaku-san gagal menangkap intinya.
+\
+`"…… Yah, pada dasarnya begitu kejadiannya."@
+ld l,"tachi/aki_t03a",crossfade,400
+`"Hmmm[line=3]Aku tidak ingat ada hal seperti itu.@ Kamu juga tidak, bukan, Kohaku?"
+\
+`"Tidak.@ Maaf, Shiki-san.@ Sejauh yang saya ingat, semalam tidak ada hal semacam itu."@
+ld l,"tachi/aki_t08a",crossfade,400
+`"Kalau begitu sudah diputuskan.@ Satu-satunya kemungkinan tersisa yang terpikir olehku adalah Nii-san memimpikannya."@
+`"…… Uuh."@
+br
+` Yah, setelah ia menyebutkannya, mungkin itu memang mimpi, tapi…
+\
+ld l,"tachi/aki_t04a",crossfade,400
+`"[line=3]Nii-san pasti bermimpi buruk karena belum terbiasa dengan mansion ini.@
+` Oh, aku tahu.@ Jika anjing liar itu menggonggong lagi malam ini, barangkali kita akan mulai memelihara anjing penjaga yang ekstra galak di sini."@
+` Tawa kecil yang jahil lolos dari Akiha.
+\
+`"Sekarang waktuku sudah habis, jadi aku permisi, Nii-san.@ Tolong berhati-hatilah supaya tidak diserang anjing dalam perjalanan ke sekolah."@
+cl a,lshutter,800
+` Akiha meninggalkan ruang duduk.@
+` Kohaku-san keluar untuk mengantarnya ke pintu.
+\
+`"……"@
+` Sekarang sepertinya waktu yang tepat untuk menarik kesimpulan.@
+` Melihat apa yang terjadi sejak semalam sampai sekarang, gampang sekali menyimpulkan bahwa entah kenapa, Akiha benar-benar, sungguh-sungguh membenciku.
+\
+bg #000000,lcartain,800
+bg "bg/bg_33a",lcartain,800
+` Aku pergi ke lobi setelah memakan sarapan yang dibuatkan Kohaku-san.@
+` Hisui ada di lobi, menunggu dengan tasku.@
+ld c,"tachi/his_t01",crossfade,400
+`"Apakah waktunya masih cukup, Shiki-sama?"@
+`"Iya, dari sini ke sekolah tidak sampai dua puluh menit kalau lari.@ Sekarang jam setengah delapan, jadi masih terkejar sekalipun aku memutar."@
+` Puas dengan penjelasanku, Hisui mengangguk.
+\
+`"Baiklah, saya akan mengantar Anda keluar."@
+`"Eh[line=3]Ah, iya, terima kasih."@
+` …… Punya pelayan pribadi itu memalukan sekali.
+\
+`"Ah, Shiki-san!@ Mohon tunggu!"@
+` Dengan langkah kaki berderap, Kohaku-san berlari turun dari lantai dua.@
+`"…………"@
+cl c,crossfade,400
+` Hisui mundur selangkah dan terdiam begitu Kohaku-san muncul.
+\
+ld c,"tachi/koha_t03",lshutter,400
+`"Hah?@ Bukannya kamu bersama Akiha?"@
+`"Nona Akiha berangkat sekolah dengan mobil.@ Karena ada yang harus saya serahkan kepada Anda pagi ini, saya tinggal."@
+`"Ada yang harus diserahkan?"@
+`"Ya.@ Ini datang dari keluarga Arima kemarin."@
+` Kohaku-san tersenyum.
+\
+`"Eh?@ Tapi, semua barangku sudah sampai.@ Barang yang kupakai selama di rumah keluarga Arima semuanya milik mereka, jadi yang kupunya cuma bajuku sendiri…"@
+`"Benarkah?@ Tapi tetap saja, ini dikirim kemari…"@
+` Kohaku-san menyerahkan sebuah kotak kayu tipis, panjangnya kira-kira dua puluh sentimeter.@
+` Sama sekali tidak berat.
+\
+`"…… Kohaku-san, aku belum pernah melihat ini."@
+`"Yah… rupanya ini ditinggalkan untuk Anda oleh mendiang ayah Anda.@ Menurut surat wasiat, ini harus diberikan kepada Anda."@
+`"…… Dari si tua?"@
+` …… Aku tidak bisa merasakan apa-apa soal itu.@
+` Buat apa si tua yang mengusirku dari mansion ini delapan tahun lalu meninggalkan sesuatu untukku?
+\
+`"Ya sudahlah.@ Kohaku-san, tolong bawakan ke kamarku."@
+ld c,"tachi/koha_t09",crossfade,400
+`"[line=6]"@
+` Kohaku-san menatap kotak kayu itu lekat-lekat.@
+` Ia hampir seperti anak kecil yang menginginkan mainan.@
+br
+` Tataaaap.@
+br
+` Tidak, dia memang anak kecil.
+\
+`"…… Aku mengerti.@ Kamu ingin tahu isinya, kan?"@
+ld c,"tachi/koha_t01a",crossfade,400
+`"Oh, sama sekali tidak.@ Saya cuma sekadar bertanya-tanya sesaat."@
+` …… Kan sudah kubilang, kamu memang ingin tahu isinya.@
+`"Baiklah, kita buka.@ Satu, dua… tiga!"@
+` Dengan bunyi kering, kotak kayu itu terbuka.@
+` Di dalamnya, ada[line=4]sebatang besi tipis sepanjang sepuluh sentimeter.
+\
+`"…… Ini… batang besi."@
+` Tanpa hiasan dan sudah usang, penuh bekas jari.@
+` …… Si tua pasti benar-benar membenciku sampai meninggalkan rongsokan begini untukku.
+\
+`"Bukan, Shiki-san.@ Ini pisau buah."@
+` Kohaku-san mengeluarkan batang besi itu dari kotak.@
+`"Lihat, ini salah satu pisau lipat itu, kan?@ Satu, dua… tiga!"@
+` Dengan bunyi "cklik!", bilah sepanjang sepuluh sentimeter mencuat dari batang itu.@
+` …… Begitu, ini memang pisau.
+\
+`"Sudah tua, tapi kelihatannya cukup kokoh.@ Tahun dan zaman pembuatannya tertulis di belakang."@
+` Kohaku-san melipat kembali bilahnya, lalu menyerahkan pisau itu.@
+cl c,crossfade,400
+` Memang, ada angka tertulis di gagangnya.@
+` Huruf 'tujuh', dan di bawahnya, huruf 'malam'.
+\
+ld l,"tachi/his_t01",notrans,0
+`"Nee-san, tidak ada zaman dengan nama itu.@ Itu hanya bertuliskan 'Nanatsu-yoru'."@
+`"!"@
+` Kaget, aku menoleh.@
+` Hisui, yang sejak tadi diam, sedang memandangi pisau itu dari balik bahuku.
+\
+`"K-kamu mengagetkanku… Hisui, bilang sesuatu, dong.@ Kamu tidak perlu mengintip dari balik bahuku begitu, tahu.@ Kalau mau lihat, akan kuperlihatkan."@
+ld l,"tachi/his_t02",crossfade,400
+`"Ah[line=3]"@
+br
+` Pipi Hisui tiba-tiba jadi sedikit lebih merah.
+\
+`"M-mohon maaf.@ Eh[line=3]Pisau itu begitu indah sampai saya tidak dapat menahan diri."@
+`"Indah?@ Menurutmu ini benar-benar indah?@ Buatku kelihatannya agak bobrok."@
+ld l,"tachi/his_t01",crossfade,400
+`"[line=3]Sama sekali tidak.@ Tempaan bilahnya sangat mahir.@ Saya rasa ini pisau yang memiliki sejarahnya sendiri."@
+`"Masa?@ Buatku kelihatannya seperti rongsokan…"
+\
+` Tapi karena Hisui tampak begitu yakin, aku mulai merasakan hal yang sama.@
+` …… Hmmm.@ Dengan caranya sendiri, kurasa ini warisan yang tidak buruk-buruk amat.
+\
+ld r,"tachi/koha_t02",notrans,0
+`"'Tujuh malam'…?@ Mungkin itu nama pisau buah ini?"@
+`"Mungkin… meski aku tidak bisa membayangkan dia menamai pisau begitu."@
+` Apa pun itu, jelas ini barang antik.@
+`"Yah, bagaimanapun, aku percaya bahwa apa yang diberikan padaku harus kuterima."@
+` Kulipat kembali bilahnya, lalu kumasukkan pisau itu ke saku celana.
+\
+cl r,crossfade,400
+`"Shiki-sama, apakah waktu Anda masih cukup…?"@
+`"Ah!@ Aku harus berangkat.@ Nah, Kohaku-san, terima kasih kirimannya."@
+`"Sama-sama."@
+` Kohaku-san tersenyum dan melambaikan tangan.
+\
+bg #000000,lcartain,800
+playstop
+bg "bg/bg_32a",lcartain,800
+` Keluar dari pintu depan, aku melintasi taman.@
+` Saat keluar dari gerbang mansion, aku merasakan ada keributan.
+\
+`"…… Ada apa?@ Kedengarannya ada kejadian di sebelah kanan mansion."@
+ld c,"tachi/his_t01",crossfade,400
+`"Saya dengar ada yang menemukan noda darah di jalan sebelah timur mansion."@
+`"[line=3]Noda darah…?@ Maksudmu bekas darah?"@
+`"Ya.@ Ada darah di pagar mansion juga.@ Polisi datang menanyakan kejadian semalam selagi Anda tidur, Shiki-sama."@
+`"…… Apa itu berarti ada yang mati…?"@
+`"Tidak, yang ditemukan hanya noda darahnya."
+\
+cl c,crossfade,400
+`"[line=6]"@
+` Sisi timur mansion[line=3]Di sekitar situlah pria bermantel hitam itu berada semalam.@
+` Noda darah… jejak darah.@
+` Noda darah[line=3]jejak merah.@
+` Kalau dipikir-pikir…
+` Rasanya aku melihat sesuatu yang merah[line=4].
+\
+ld c,"tachi/his_t01",crossfade,400
+`"Shiki-sama?"@
+`"Eh…?@ T-tidak, bukan apa-apa."@
+` Kugelengkan kepala, mengusir bayangan buruk itu.@
+`"Nah, aku berangkat.@ Terima kasih sudah mengantarku, Hisui."@
+`"Sampai jumpa.@ Mohon berhati-hati di jalan."@
+` Hisui membungkuk dalam-dalam.@
+` …… Aku tidak tahu harus berhati-hati soal apa, tapi mungkin ia cuma mengkhawatirkan kesehatanku.
+\
+`"Iya, terima kasih.@ Kamu juga hati-hati, Hisui."@
+` Sudah sepantasnya niat baik dibalas dengan niat baik.@ Sambil melambai penuh semangat pada Hisui, kutinggalkan gerbang mansion di belakangku.
+\
+bg #000000,lcartain,800
+play "*1"
+bg "bg/bg_23a",rcartain,800
+` [line=3]Aku berjalan menyusuri jalanan yang asing.@
+` Selama ini aku berangkat sekolah dari rumah keluarga Arima, jadi ini pertama kalinya aku lewat rute ini ke sekolah.@
+` Cuma jalur yang kulalui yang berbeda, tapi rasanya seperti pergi ke sekolah baru.
+\
+`"[line=3]Sepertinya tidak banyak murid sekolahku di sekitar sini."@
+` Rupanya tidak banyak yang tinggal di daerah ini.@
+` Pukul setengah delapan pagi.@
+` Aku tidak melihat siapa pun selain aku yang berlari di jalanan dengan seragam sekolah.
+\
+bg "bg/bg_25a",lcartain,800
+` Kawasan bisnis sedang sibuk-sibuknya.@
+` Seperti biasa, pemandangannya adalah karyawan berjas yang bersiap menghadapi pertempuran hari ini.@
+br
+` Tidak, tidak persis sama seperti biasa.@
+` Beberapa hari terakhir ini, suasana di kota ini agak lebih berat.
+\
+` Mungkin karena pembunuhan berantai itu.@ Orang di jalanan pada malam hari juga berkurang sekarang.@
+`"[line=3]Sebaiknya kamu kurangi keluyuran malam, Arihiko."@
+` Wajah teman burukku itu melintas di benak.@ Dia tipe yang akan terus keluyuran malam, apa pun suasana kotanya.@
+` Yah, lagi pula dia tidak akan mendengarkan sepatah kata pun dariku.
+\
+bg "bg/bg_24a",lcartain,800
+` Aku mulai melihat beberapa orang berseragam sekolah berbaur dengan kerumunan.@
+` Tinggal sekitar sepuluh menit sebelum gerbang sekolah ditutup.@
+` Aku melesat di jalan beraspal supaya tidak terlambat.@
+bg "bg/bg_01a",lcartain,800
+` [line=3]Aku sampai.@
+` Rupanya dari mansion cuma butuh dua puluh menit, bukan tiga puluh.@ Aku harus berangkat sekitar jam tujuh kalau mau jalan pelan-pelan, karena tadi beberapa kali aku lari.
+\
+bg #000000,lcartain,800
+bg "bg/bg_06a",lcartain,800
+play "*3"
+` Ruang kelas, beberapa menit sebelum homeroom, penuh kegaduhan.@
+` Teman-teman sekelasku tersebar di seluruh ruangan, asyik mengobrol sampai guru datang.@ Di sini seperti festival, padahal waktunya tinggal beberapa menit.@
+br
+` Aku menyelip pelan-pelan menuju tempat dudukku di dekat jendela.
+\
+` [line=3]Lalu,
+`"Yo!@ Kamu telat, Tohno."@
+ld l,"tachi/ari_t01",lshutter,400
+` Kontras dengan suasana kelas yang selebihnya menyenangkan, ada orang yang menunggu dengan cengiran lebar.@
+` Dan lagi[line=3]
+`"Ah, selamat pagi, Tohno-kun."@
+ld r,"tachi/cel_t01a",rshutter,400
+` [line=3]Ia ditemani seseorang yang sangat tak terduga.
+\
+`"Senpai[line=3]kenapa kamu ada di kelas kami?"@
+` Tercengang, aku menunjuk Ciel-senpai seperti melihat hantu.@
+`"Hah?@ Apa seaneh itu?@ Aku cuma bertanya-tanya apa kamu ada di kelas, jadi kuputuskan datang menemuimu, Tohno-kun."@
+`"Aneh?[line=3]Anak kelas atas tidak pernah datang ke kelas adik kelas.@ Alasannya macam-macam, tapi yang paling besar karena jaraknya kejauhan."@
+`"Oh, begitu." Senpai mengangguk dengan wajah serius.
+\
+ld r,"tachi/cel_t03",crossfade,400
+`"Kamu tidak perlu mengkhawatirkan itu.@ Biar penampilanku begini, aku pelari yang cepat.@ Dari sini ke kelasku di bawah tidak sampai satu menit."@
+` Senpai menegaskan maksudnya.@
+`"……"@
+` Kurasa dia memang bukan tipe yang peduli apa kata orang.
+\
+`"Berhenti mengeluh, Tohno.@ Memangnya apa salahnya?@ Senpai ada di sini karena dia mau."@
+` Arihiko, namanya juga Arihiko, mendudukkan diri di mejaku dan memulai obrolan riang dengan Senpai.@
+`"…… Aku tidak keberatan, tapi Senpai harus kembali ke kelas dua menit sebelum homeroom mulai."@
+` Entah kenapa aku merasa lelah.@ Sambil menghela napas, aku duduk.
+\
+ld r,"tachi/cel_t12",crossfade,400
+`"…… Inui-kun, sepertinya Tohno-kun sedang murung."@
+`"…… Iya, mungkin dia lagi gampang sewot karena belum terbiasa sama hidupnya sesudah pindah.@ Tohno nggak ambil pusing soal kebanyakan hal, tapi dia punya kebiasaan jelek ngamuk kalau ketemu hal yang nggak dia pahami."
+\
+`"…… Masa?@ Tohno-kun tidak kelihatan seperti tipe yang bisa marah."@
+`"…… Nggak, itu nggak benar.@ Gini, Tohno itu biasanya lumayan dewasa, tapi kalau dia ketemu sesuatu yang nggak dia pahami[line=3]Duar!"@
+`"…… Haah… 'Duar', ya?"@
+`"…… Yap.@ Pendapatmu bakal berubah begitu lihat dia meledak, jadi jangan percaya gitu aja sama dia, Senpai."
+\
+cl a,crossfade,400
+` …… Mereka berdua saling berbisik.@
+br
+`"…… Hei, dengar.@ Kalau mau bicara empat mata, keberatan tidak kalau di lorong?@ Aku bisa dengar setiap kata kalau kalian melakukannya di atas mejaku, jadi tidak ada gunanya."
+\
+ld c,"tachi/ari_t03",crossfade,400
+`"Apa!?@ Kamu bisa dengar!?"@
+` Arihiko memberi reaksi kaget yang dibesar-besarkan.@ Tak ada orang yang bisa tetap marah setelah disuguhi akting begitu.
+\
+` Senpai menutup mulut dengan tangan, dan aku tidak bisa menebak seberapa serius ia.@
+` …… Kalau Senpai, bisa jadi ia sungguh berniat bicara empat mata.
+\
+`"Parah banget, Tohno!@ Nguping obrolan pribadi mesra antara Senpai sama aku!@ Hobimu bener-bener jorok!"@
+` Arihiko menunjukku.@
+`"[line=3]Kamu mau cari gara-gara denganku, Arihiko?"@
+` …… Malah, silakan.@ Sekarang ini, aku lebih dari bersedia.@
+` Arihiko menggeleng.
+\
+ld c,"tachi/ari_t01",crossfade,400
+`"Ya nggaklah.@ Kamu kan sahabatku tersayang?@ Sama orang tua sendiri pun aku mau adu jotos, tapi aku punya prinsip nggak berantem sama teman.@ Aku ini teladan jiwa kesatria."@
+` …… Luar biasa.@
+` Kurasa di dunia dalam kepalanya, orang berjiwa kesatria boleh memukul orang tuanya.
+\
+`"Begitu[line=3]Prinsip yang lumayan busuk."@
+ld c,"tachi/ari_t02",crossfade,400
+`"Hahahaha!@ Kamu pura-pura depresi, tapi aslinya tetap Tohno yang biasa!@ Sialan, ternyata aku nggak perlu khawatir sama sekali!"@
+` Arihiko memukul punggungku beberapa kali.
+\
+`"…… Arihiko, tadi kamu mengkhawatirkanku?"@
+`"Jangan tanya hal sepele begitu, dasar bego!@ Cuma bagus kalau kulakukan tanpa kamu sadari!"@
+` Arihiko memukul punggungku lagi.@
+` …… Kami sudah lama berteman, tapi aku masih belum bisa memahami kepribadian orang ini.
+\
+ld c,"tachi/ari_t01",crossfade,400
+`"Jadi, gimana rumah barumu?@ Kelihatannya lumayan berat dan bikin stres."@
+`"Mmn.@ Susah dibilang.@ Semalam aku mimpi buruk, dan orang-orang di rumahku bersikap dingin."@
+`"[line=3]Mmm, begitu.@ Kedengarannya berat."@
+` Arihiko mengangguk dengan raut serius.
+\
+cl c,crossfade,400
+ld r,"tachi/cel_t07a",crossfade,400
+`"………"@
+br
+` [line=3]Dan,
+` Senpai diam, memandangi kami selagi kami mengobrolkan hal remeh.
+\
+`"Senpai?"@
+ld r,"tachi/cel_t01a",crossfade,400
+`"Tohno-kun, kamu benar-benar akrab dengan Inui-kun, ya."@
+`"Senpai serius?@ Kalau itu yang Senpai pikirkan setelah melihat kejadian barusan, Senpai pasti butuh kacamata yang lebih tebal."@
+ld r,"tachi/cel_t03",crossfade,400
+`"Sama sekali tidak, Tohno-kun.@ Kamu kelihatan santai sekali saat bersama Inui-kun.@ Kamu benar-benar terbuka dan sangat mempercayainya."@
+` Entah kenapa Senpai tersenyum gembira.
+\
+`"?"@
+` Arihiko dan aku saling pandang dan memiringkan kepala.@
+ld r,"tachi/cel_t02",crossfade,400
+`"Oh, aku iri sekali.@ Aku sangat kagum persahabatan kalian bisa sepengertian itu tanpa perlu saling mengkhawatirkan."@
+` Senpai terkesan.
+\
+ld l,"tachi/ari_t03",notrans,0
+`""Masa?""@
+` Arihiko dan aku saling pandang dan mengangkat alis.@
+ld r,"tachi/cel_t01a",crossfade,400
+`"Betul.@ Cuma kalian berdua saja yang tidak menyadarinya.@ Ah, tapi mungkin itu akan berakhir kalau kalian sadar… Hmmm… Kalau begitu, sebaiknya kalian tetap seperti ini saja.@ Ya, sungguh keseimbangan yang ajaib."@
+`"Yah, bisa dibilang hubungan kita ini titian tali yang ajaib."@
+` Arihiko mengangguk setuju.@ Kurasa itu satu hal yang kami sepakati sepenuhnya.
+\
+`"Ah, sudah hampir waktunya.@ Aku pergi dulu.@ Kamu menonton berita tadi pagi, Tohno-kun?"@
+`"[line=3]Tidak, di rumah tempat aku pindah tidak ada televisi, jadi aku tidak bisa menonton berita pagi."@
+`"Begitukah?@ Kalau begitu kutanya langsung saja.@ Di berita pagi hari ini ada sebuah mansion besar.@ Apa itu tempat tinggalmu?"
+\
+`"[line=3]Eh?"@
+` Berita pagi ini?@
+` …… Setelah ia menyebutkannya, Hisui bilang polisi datang untuk bicara.
+\
+`"Iya, itu pasti rumahku.@ Kudengar tadi pagi polisi datang menanyai kami."@
+`"[line=3]Begitukah?@ Kamu tidak boleh keluyuran larut malam, Tohno-kun."@
+cl r,lshutter,400
+` Senpai pergi dengan cepat.@
+` Kupandangi ia tanpa suara.@
+br
+` [line=3]Dan,
+br
+cl l,notrans,0
+ld c,"tachi/ari_t01",crossfade,400
+`"Tohno."@
+`"Apa?@ Aku tidak mau dengar omong kosong remehmu lagi."
+\
+ld c,"tachi/ari_t04",crossfade,400
+`"Ini bukan hal remeh.@ Ini mulai jadi masalah besar.@ Kamu sudah seakrab itu sama Senpai sampai dia datang ke sini menemuimu."@
+` Arihiko menatapku dengan muram.
+\
+`"Yah, aku tidak tahu apa-apa soal itu.@ Aku baru belakangan ini mulai bicara dengannya.@ Mungkin dia cuma iseng datang hari ini?@ Lagi pula kalau dipikir-pikir, bukannya kamu juga lumayan akrab dengannya?"@
+`"Nggak mungkin, bro.@ Butuh tujuh hari buatku supaya dia ingat namaku."
+\
+`"Oh?@ Tidak biasanya.@ Bukannya prinsipmu tidak mengurusi cewek yang tidak bisa kamu dapatkan dalam sehari karena terlalu merepotkan?"@
+`"Itu buat cewek biasa, tapi Senpai beda.@ Selama ini kurahasiakan, tapi sebenarnya, aku[line=3]"@
+`"Kamu suka cewek kakak kelas yang cocok pakai kacamata, kan?"@
+`"Ukh!" Wajah Arihiko memerah.
+\
+`"Ternyata selama ini kamu tahu, sobatku."@
+`"Iya, aku tahu.@ Kita kan teman.@ Kita akur dan minat kita sama."@
+`"Begitu, begitu.@ Kamu juga bisa paham betapa hebatnya Senpai, kan[line=3]hei, tunggu!"@
+`"Iya, seperti kubilang, minat kita mirip, kan?@ Makanya kita suka tipe wanita yang sama."@
+` Arihiko mengangguk setuju, lalu berjalan kembali ke tempat duduknya.
+\
+`"Kurasa persahabatan kita singkat saja, Tohno."@
+`"Iya, tepat sekali."@
+cl c,lcartain,400
+` Kukibaskan tangan mengusir Arihiko.@
+` Guru masuk kira-kira pada saat yang sama.
+\
+bg #000000,crossfade,800
+playstop
+!w2000
+bg "bg/bg_06a",crossfade,800
+` Pelajaran pagi usai.@
+` Sekarang istirahat siang, dan Arihiko sudah duluan ke kantin.@
+` Nah, sebaiknya aku makan siang di mana?
+\

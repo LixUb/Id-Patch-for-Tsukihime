@@ -1,0 +1,91 @@
+bg "bg/bg_06a",notrans,0
+play "*3"
+` Aku tetap di kelas.@
+` Makan siangku ganti-ganti setiap hari, tergantung suasana hati.@
+` Kadang ada yang membuatkanku bekal.@ Kadang aku ingin makan udon dan beralih ke makan siang sekolah.@ Kalau urusan makan terasa terlalu merepotkan, aku ke toko dan membeli susu dan roti saja.@
+` Hari ini aku tidak minta dibuatkan bekal.@ Karena tidak akan pulang ke rumah keluarga Arima, tadi pagi tawarannya kutolak.@
+` Akibatnya, aku tidak akan makan apa-apa kalau tetap di kelas.@
+` Aku harus ke kantin, meskipun sedang tidak ingin.@
+`"Jadi ujung-ujungnya begitu."@
+` Aku meninggalkan kelas dengan agak jengkel.
+\
+bg #000000,lcartain,800
+bg "bg/bg_50",lcartain,800
+` Kantin penuh sesak, seperti biasa.@ Antrean panjang orang yang menunggu pesanan sudah terbentuk.@
+` Aku ikut antre dan memesan chikara udon.@
+` Saat memandang sekeliling kantin, kulihat wajah yang kukenal di meja belakang.@
+ld c,"tachi/ari_t05",crossfade,400
+`"Yo, Tohno!@ Sini!"@
+` Arihiko melambaikan tangannya dengan heboh.@
+cl c,crossfade,400
+br
+`"……"@
+` Kepalaku sakit.@
+` Tapi tidak ada kursi kosong lain, jadi mau tak mau aku berjalan ke meja tempat temanku duduk.
+\
+bg #000000,lshutter,400
+bg "bg/bg_50",lshutter,400
+ld c,"tachi/ari_t01",lshutter,400
+`"Ya ampun!@ Kamu telat, Tohno!@ Sudah kubilang hari ini ada tamu spesial, harusnya kamu ke sini lebih cepat."@
+` Terlepas dari omongannya, Arihiko sendirian.@
+`"Jadi, Arihiko, siapa tamu spesial ini?"@
+ld c,"tachi/ari_t02",crossfade,400
+`"Ah… dia mencampakkanku.@ Katanya hari ini dia ada urusan.@ Katanya lain kali dia datang."@
+`"Hmph… dicampakkan, ya?@ Jadi, tamumu ini perempuan?"@
+ld c,"tachi/ari_t01",crossfade,400
+`"Iya, senpai yang lagi kudekati.@ Yah, dia populer di mana-mana, jadi mau bagaimana lagi."@
+` Setelah langsung ke intinya, Arihiko menyeruput kare udonnya.@
+` Ia kelihatan gigih, tapi sekaligus juga tidak.@ Itu salah satu sisi baiknya.
+\
+bg #000000,lshutter,800
+!w1000
+bg "bg/bg_50",lshutter,800
+`"Jadi, apa alasan sebenarnya?"@
+ld c,"tachi/ari_t04",notrans,0
+`"Hah?@ Maksudnya?"@
+`"Alasan kamu datang pagi tadi.@ Kamu bukan tipe orang yang datang pagi ke sekolah cuma karena bangun pagi, Arihiko-kun."@
+` Aku menginterogasi Arihiko sambil duduk di sebelahnya, memakan chikara udonku.@
+`"Hmm."@
+` Arihiko menjawab asal sambil terus menyeruput kuahnya.
+\
+`"Hari ini kamu pulang ke rumah aslimu, Tohno?"@
+`"Iya… tunggu, apa aku sudah pernah cerita soal itu?"@
+`"Nggak.@ Aku cuma dengar dari Pak Guru."@
+` Arihiko terus melahap kare udonnya tanpa melirik ke arahku.@
+`"Kupikir, 'Jangan-jangan Tohno bakal depresi berat!' jadi kuputuskan untuk mengecek."@
+`"…… Begitu.@ Lalu, kesimpulanmu?"@
+`"Lumayan mengecewakan.@ Nggak sepadan sama bangun paginya."@
+cl c,crossfade,400
+`"Kamu benar-benar kebanyakan waktu luang, Arihiko," simpulku, sambil menggigit mochi putih di chikara udonku.
+\
+` …… Begitulah orangnya Arihiko.@
+` Hari ini adalah hari aku kembali ke rumah keluarga kandungku, pulang dari rumah keluarga angkat yang membesarkanku.@
+` Arihiko pasti mendengarnya entah dari mana, lalu datang pagi ke sekolah karena mengkhawatirkanku.
+\
+`"…… Arihiko, kurasa penampilanmu merugikanmu.@ Dalamnya kamu itu benar-benar perasa."@
+ld c,"tachi/ari_t02",notrans,0
+`"Heh, heh… Kalau Tohno yang selalu murung itu yang bilang begitu, mungkin aku ini memang asli."@
+` Arihiko menyeruput mienya dengan berisik.@
+ld c,"tachi/ari_t01",crossfade,400
+`"Jadi, bro, sebenarnya ada apa?"@
+`"Maksudmu?"@
+`"Kamu tinggal sama keluarga Arima sejak SD, kan?@ Sudah delapan tahun.@ Ayahmu praktis sudah mencoretmu dari keluarga.@ Kenapa tiba-tiba sekarang memanggilmu pulang?"
+\
+`"Dia tidak 'mencoretku'.@ Dia cuma mengusirku dari rumah, entah bagaimana."@
+`"Tohno-kun, kalau ada keluarga yang mengusir anaknya dari rumah 'entah bagaimana', itu bukan tragedi, itu komedi.@ Tapi saking membosankannya, lucu pun tidak."@
+` Arihiko merentangkan tangan dan mengangkat bahu.@
+` Tidak pernah mau serius adalah salah satu sifat Arihiko yang gampang dipahami.@
+`"…… Iya, kurasa kamu benar.@ Kalau diusir dari rumah, yang bisa dilakukan memang cuma tertawa."
+\
+`"Terus dia bilang kalimat klise semacam, 'Jangan pernah injakkan kaki di rumah ini lagi!' atau apalah, kan?@ Itu yang orang sebut dicoret dari keluarga.@ Kalau dipikir-pikir, aku belum pernah dengar kenapa kamu dicoret."@
+`"……"@
+` …… Entahlah.@
+` Aku juga ingin tahu itu.@
+`"Yah, kalau nggak mau cerita, nggak usah."@
+cl c,crossfade,400
+` Sambil memegang mangkuknya dengan dua tangan, Arihiko menghabiskan sisa kuah kare panasnya.@
+` Waktu istirahat siang singkat.@
+` Mengikuti Arihiko, aku memutuskan untuk cepat-cepat menghabiskan chikara udonku.
+\
+bg #000000,crossfade,800
+playstop

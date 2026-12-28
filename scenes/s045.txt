@@ -1,0 +1,289 @@
+playstop
+bg #000000,lcartain,800
+bg "bg/bg_46c",rcartain,800
+play "*3"
+` …… Coba kuingat… kamar Kohaku-san… di sini, kan?@
+br
+` Tok tok.@ Kuketuk pintunya.@
+`"Kohaku-san, ada di dalam?"@
+`"Ya, mohon tunggu sebentar."@
+` Kudengar suaranya yang ceria dari dalam kamar.@
+br
+` Aku menunggu sekitar tiga menit.@
+` Kohaku-san membuka pintu dan melongokkan kepala.
+\
+ld c,"tachi/koha_t03b",lshutter,400
+`"Oh, ternyata Shiki-sama.@ Ada perlu apa jam segini?"@
+`"Eh… begini[line=3]aku ingin tahu, boleh tidak aku menumpang nonton TV-mu…"@
+`"Eh?"@
+` Kohaku-san menatapku kebingungan.
+\
+`"Ah… yah, di rumah ini tidak ada TV, kan?@ Selama ini aku tinggal di rumah biasa, jadi nonton TV sesudah makan malam sudah jadi kebiasaan sehari-hari.@ Kurasa aku tidak bisa tenang kalau tidak menontonnya atau semacam itu, jadi…"@
+` …… Makin kujelaskan, makin kusadari aku sedang berbuat bodoh.
+\
+` Ada yang tidak benar dengan menerobos ke kamar perempuan dan minta nonton TV-nya.@
+br
+` Lihat, Kohaku-san saja cuma berdiri di situ, tampak bingu[line=3]tunggu, ternyata tidak.@
+br
+`"Ahaha, kurasa Anda benar.@ Bagaimanapun, sampai kemarin Anda tinggal di rumah keluarga Arima.@ Setelah mendadak pindah kemari, Anda pasti merasa mansion ini agak suram."@
+` Kohaku-san tertawa riang.
+\
+`"Eh, coba saya pikir… Apakah Anda sudah membicarakan ini dengan Akiha-sama dan Hisui-chan?"@
+`"Maksudmu soal datang ke kamarmu, Kohaku-san?"@
+` Kohaku-san mengangguk.@
+`"Tidak, aku belum bicara soal ini dengan siapa pun.@ Memangnya kenapa?"
+\
+`"Tidak, tidak, bukan apa-apa.@ Hanya saja saya terpaksa menolak Anda kalau Anda sudah membicarakannya dengan mereka."@
+` Sambil tersenyum saat bicara, Kohaku-san menoleh ke kanan dan kiri lorong.@
+`"Untung bagi kita, tidak ada siapa-siapa.@ Cepat, silakan masuk.@ Repot kalau kita ketahuan."
+\
+bg #000000,lcartain,800
+bg "bg/bg_39",lcartain,800
+`"Silakan duduk di mana saja.@ Saya buatkan teh dulu."@
+`"……"@
+` Sambil berdeham, aku mengambil tempat duduk.
+\
+` Ada macam-macam barang kecil di kamar Kohaku-san.@
+` Untuk kamar perempuan, mungkin bisa dibilang agak berantakan.@ Tidak banyak benda yang bisa disebut imut, dan yang ia punya malah banyak barang yang kelihatannya tidak begitu berguna.@
+` …… Malah, suasananya seperti kamar milik orang yang rapi dan terpelajar.
+\
+` Terkubur di antara berbagai macam benda, kutemukan TV itu.@
+` Di atas meja ada remotnya… mungkin Kohaku-san menonton TV sampai barusan.
+\
+ld c,"tachi/koha_t02b",lshutter,400
+`"Terima kasih sudah menunggu.@ Teh tidak apa-apa, kan, Shiki-sama?"@
+`"Ah, terima kasih.@ Jangan terlalu repot karena aku."@
+`"Oh, sama sekali tidak.@ Maaf saya tidak bisa banyak menjamu Anda."@
+` Kata Kohaku-san sambil tersenyum hangat.
+\
+ld c,"tachi/koha_t03b",crossfade,400
+`"Jadi, soal TV.@ Biasanya Anda menonton apa jam segini, Shiki-sama?"@
+`"Tidak ada acara tertentu, tapi berita itu yang paling pokok.@ Aku suka mendengar tren baru, dan aku suka cerita soal orang-orang sok."@
+`"Begitukah?@ Anda kelihatannya orang yang sangat santai, jadi saya kira Anda akan membaca atau semacamnya sesudah makan malam."@
+`"Ahaha, tidak, aku tidak punya minat sehalus itu.@ Aku juga tidak menganggap diriku santai, tapi mungkin itu kesan yang muncul gara-gara kacamataku."
+\
+ld c,"tachi/koha_t12",crossfade,400
+`"[line=3]Ah!@ Anda memakai kacamata, Shiki-sama.@ Akiha-sama sama sekali tidak menyebutkannya, jadi saya cukup terkejut waktu melihat Anda di pintu."@
+` …… Begitu.@ Aku belum bertemu Akiha sejak mulai memakai kacamata ini.
+\
+`"Kacamata ini cuma pajangan.@ Bisa dibilang mataku memang bermasalah, tapi kurasa penglihatanku lebih bagus daripada kebanyakan orang.@ Bukan karena kebanyakan belajar lalu jadi rabun jauh atau semacamnya… Ah, gawat.@ Tadinya aku punya citra intelek, apa aku malah mengecewakanmu?"
+\
+ld c,"tachi/koha_t15",crossfade,400
+`"Sama sekali tidak.@ Saya juga lebih suka menonton TV daripada membaca.@ Saya senang Anda orang yang bersemangat, persis seperti dugaan saya."@
+`"Ah… iya, terima kasih."@
+` Aku agak malu.@
+` Berhadapan langsung dengan senyum lepas Kohaku-san, mau tak mau aku merasa sedikit gugup.
+\
+ld c,"tachi/koha_t03b",crossfade,400
+`"Ah, maaf.@ Anda datang untuk menonton berita, bukan?"@
+` Kohaku-san menyalakan TV.@
+` Sudah pukul sembilan.@
+` Berita itu, seperti biasa, melaporkan kejadian hari ini dengan sedikit dibesar-besarkan.
+\
+`"Aduh.@ Sepertinya ada pembunuhan berantai itu lagi."@
+` Kohaku-san berkata pada dirinya sendiri sambil duduk di sebelahku, sama sekali tidak terdengar cemas.@
+br
+` Berita itu menayangkan liputan khusus tentang pembunuhan berantai.@
+` Pembunuhan berantai itu, yang bermula di kota tetangga, kini mulai terpusat di kota ini.
+\
+` Ceritanya cukup sederhana.@
+` Larut malam, ia menyerang gadis-gadis muda tanpa pandang bulu, dan pada akhirnya, menguras darah mereka.@
+` Sepertinya korban semalam adalah yang kesembilan sejauh ini.
+\
+`"Apa yang dilakukan polisi soal ini, ya?"@
+`"Siapa tahu?@ Kelihatannya cukup gampang menangkap pembunuh yang keluar malam-malam, tapi mungkin dia sangat hati-hati sehingga tidak bisa dilacak."
+\
+`"Mungkin Anda benar.@ Petunjuk soal pembunuh akan menumpuk seiring makin banyak orang yang dibunuhnya, jadi kalau sembilan pembunuhan saja belum membuatnya tertangkap, dia pasti mempersiapkan pembunuhannya dengan sangat matang."@
+`"Pembunuh yang teliti, ya?@ Tapi bukannya pembunuhan ini kejahatan spontan?@ Aneh rasanya membayangkannya sebagai sesuatu yang dipersiapkan dengan matang."
+\
+ld c,"tachi/koha_t02b",crossfade,400
+`"Anda benar.@ Kalau tidak ada bukti yang tersisa sama sekali, mungkin dia sama sekali bukan pembunuh acak.@ Saya hanya bisa menduga bahwa semuanya sudah dia rencanakan sejak awal untuk dilaksanakan."@
+`"Ah, begitu.@ Tapi kalau begitu, apa gunanya membunuh sembilan gadis itu?@ Apa mereka temannya?@ Kenalannya?"
+\
+`"Hmm… mungkin bukan.@ Kalau ada hubungan semacam itu, saya rasa polisi pasti sudah menyadarinya sekarang.@ Pada akhirnya, saya kira ini kasus yang tidak bisa dipahami, tanpa motif ataupun hubungan."@
+` …… Kohaku-san mengatakan semua hal mengerikan ini sambil tersenyum.@
+br
+` Sepertinya ia tidak begitu mengkhawatirkan kasus ini.
+\
+`"Pembunuhan ini terjadi di kota ini, lho, Kohaku-san.@ Kamu kan gadis muda, apa tidak takut sedikit pun?"@
+`"Saya akan baik-baik saja, karena pembunuhnya hanya muncul larut malam.@ Kalau saya tidak keluar malam, saya tidak akan berpapasan dengannya."@
+` Kohaku-san benar-benar berpikiran jernih.@
+` …… Penjelasannya mungkin agak blak-blakan, tapi kurasa memang begitulah seharusnya menyikapi sekadar berita.
+\
+bg #000000,crossfade,800
+bg "bg/bg_46c",crossfade,800
+`"Maaf sudah mengganggu.@ Lain kali kalau aku ingin nonton TV, aku mengandalkanmu lagi."@
+ld c,"tachi/koha_t15",notrans,0
+`"Tentu, saya tunggu."@
+` Kohaku-san menoleh ke kanan dan kiri lorong.
+\
+ld c,"tachi/koha_t12",crossfade,400
+`"Saya ingin mengantar Anda kembali ke kamar, tapi Hisui-chan sedang menunggu di sana, jadi saya harus berpamitan di sini."@
+`"Oke.@ Selamat malam."@
+cl c,lshutter,800
+`"……"@
+` …… Aku sama sekali tidak tahu jam tidur di mansion ini pukul sepuluh.@
+` Rupanya ada semacam aturan tak tertulis di sini bahwa orang tidak boleh berada di luar kamarnya setelah pukul sepuluh.
+\
+`"Di sini masih saja sekaku itu, padahal si tua sudah tidak ada."@
+` Yah, kurasa wajar.@
+` Aku juga mulai lelah karena belum terbiasa dengan mansion ini, jadi aku patuh kembali ke kamar.
+\
+bg #000000,lcartain,800
+playstop
+bg "bg/bg_40c",lcartain,800
+`"Ah[line=3]"@
+` Saat aku kembali ke kamar, tempat tidurku sudah dirapikan… Apa Hisui melakukannya selagi aku pergi?@
+`"Aku senang dia melakukannya, tapi ini sungguh lebih daripada yang pantas kuterima."@
+` Kugaruk pipiku.@
+br
+` [line=6]Lalu.
+\
+wave se_04
+`"Apakah Anda ada di dalam, Shiki-sama?"@
+` Kudengar suara Hisui diiringi ketukan di pintu.@
+`"Iya, ada.@ Masuk saja."@
+ld c,"tachi/his_t16",crossfade,800
+`"Permisi."@
+ld c,"tachi/his_t01",crossfade,400
+play "*1"
+`"Selamat malam.@ Terima kasih sudah merapikan tempat tidurku, Hisui."@
+` Hisui mengangguk pelan menerimanya.@
+`"…… Ugh."@
+` Sudah kuduga, aku belum terbiasa dengan ini.@
+`"…… Eh… apa ada lagi yang mau kamu sampaikan padaku?"@
+`"Tidak, dari saya tidak ada, tetapi Akiha-sama memerintahkan saya untuk menjawab pertanyaan apa pun yang mungkin Anda miliki."
+\
+`"…… Begitu.@ Banyak yang ingin kutanyakan, tapi mungkin aku akan tahu sendiri seiring tinggal di sini……"@
+` Ya.@ Yang ingin kutahu sekarang sebelum tidur adalah[line=3]
+`"Apa benar jam malam di sini pukul tujuh?"@
+`"Ya.@ Gerbang utama dikunci pukul tujuh, dan semua pintu masuk ke mansion harus dikunci pukul delapan.@
+` Ada juga aturan bahwa orang harus berusaha tidak berkeliaran di dalam mansion setelah pukul sepuluh."
+\
+`"Bahkan berkeliaran di dalam mansion juga tidak boleh?@ …… Yah, aku tidak keberatan soal itu, tapi bukannya agak keterlaluan?@ Akiha dan aku bukan anak kecil, jadi kurasa tidak perlu sejauh itu."@
+`"…… Memang.@ Namun, itu aturan, jadi mohon dipatuhi.@ Anda mengetahui gangguan yang belakangan terjadi pada malam hari, bukan, Shiki-sama?"@
+br
+` …… Iya, urusan vampir yang dibicarakan Arihiko.@
+` Yah, selama hal semacam itu masih terjadi, kurasa lebih baik berjaga-jaga daripada menyesal.
+\
+`"Apa lagi, ya… Oh, keberatan kalau aku tanya hal di luar topik?"@
+`"Ya, apa itu?"@
+`"Aku ingin tahu pekerjaan macam apa yang kamu dan Kohaku-san lakukan di sini."@
+`"Saya berada di sini untuk melayani kebutuhan Shiki-sama, dan kakak saya Kohaku melayani Nona Akiha-sama.@
+` Pada waktu senggang, kami mengerjakan tugas pemeliharaan di sekitar mansion.@ Apakah ada lagi yang ingin Anda ketahui?"@
+`"…… Melayani… Jadi ternyata memang begitu."
+\
+` Bahuku tiba-tiba terasa lebih berat.@
+` Bagi Akiha itu tampak sangat wajar saat ia mengatakannya, tapi aku tidak lebih dari anak SMA biasa.@
+` Aku tidak berminat dilayani oleh gadis seumuranku, setidaknya untuk saat ini.
+\
+`"…… Melayaniku, maksudmu kamu pelayan pribadi?"@
+`"Ya.@ Jangan sungkan meminta apa pun kepada saya."@
+`"…… Yah, aku mengerti.@ Melihat cara Akiha membicarakanmu, sepertinya aku tidak bisa memberhentikanmu, jadi aku akan patuh saja membiarkanmu melayaniku…"@
+`"Apakah ada hal tertentu yang Anda inginkan?"@
+`"Tidak ada yang khusus, tapi bisa tidak berhenti memanggilku 'Shiki-sama'?@ Jujur saja, punggungku merinding mendengarnya."
+\
+`"Tetapi Shiki-sama, Anda adalah tuan saya."@
+`"Itu yang kubilang aku benci.@ Sampai kemarin aku hidup biasa-biasa saja.@ Aku tidak ingin mulai menjalani hidup tempat gadis seumuranku memanggilku dengan '-sama'."@
+`"Begitu." Tanggapan Hisui kurang dari antusias.
+\
+`"Panggil saja aku Shiki, dan sebagai gantinya, aku akan memanggilmu Hisui.@ Ayo kita buang formalitas dan lebih santai satu sama lain."@
+` Masih tanpa ekspresi, Hisui menurunkan alisnya seakan sedang dibuat repot.@
+ld c,"tachi/his_t23",crossfade,400
+`"Tetapi, Anda adalah majikan saya."@
+`"Bukan aku yang menggajimu.@ Kamu yang mengerjakan hal-hal yang tidak bisa kulakukan, jadi kamulah yang hebat."@
+`"Begitu." Hisui kembali memberi jawaban yang tidak antusias.@
+` …… Sepertinya aku tidak akan bisa membujuknya hanya dalam satu hari.
+\
+`"[line=3]Pokoknya, begitulah.@ Jangan terlalu formal kepadaku.@ Aku akan berterima kasih kalau kamu sampaikan itu juga pada kakakmu, Kohaku-san."@
+ld c,"tachi/his_t16",crossfade,400
+`"Baiklah, sesuai perkataan Anda, Shiki-sama."@
+` Tanpa ekspresi, Hisui menundukkan kepala.@
+br
+` Ia sama sekali gagal paham.@
+br
+`"Saya permisi sekarang.@ Silakan beristirahat untuk malam ini."@
+cl c,lshutter,800
+` Sambil membungkuk, Hisui memegang gagang pintu.
+\
+br
+` [line=3]Oh, ada yang lupa kutanyakan.@
+br
+`"Ah, tunggu sebentar."@
+` Sambil berlari ke pintu, kutaruh tanganku di bahu Hisui sebelum ia pergi.@
+bg #ffffff,crossfade,%smooth
+wait 100
+bg "bg/bg_40c",crossfade,%smooth
+` Dalam sekejap[line=3]lengan Hisui menepis lenganku dengan tenaga yang luar biasa.
+\
+` Dengan bunyi 'plak!', ia menampar tanganku menjauh dan melompat mundur.@
+ld c,"tachi/his_t10",lshutter,400
+`"Eh[line=3]?"@
+` Begitu mendadaknya sampai cuma itu yang bisa kuucapkan.@
+` Hisui tanpa ekspresi, tapi ia melotot tajam kepadaku.
+\
+`"Eh… Apa aku barusan berbuat salah?"@
+ld c,"tachi/his_t28",crossfade,400
+`"Ah…"@
+ld c,"tachi/his_t26",crossfade,400
+`"…… Saya sangat menyesal…"@
+` Ia terdengar sangat gugup.@
+`"…… Saya tidak terbiasa disentuh.@ Mohon maafkan saya."@
+` Bahu Hisui gemetar samar.@
+` Aku merasa baru saja melakukan sesuatu yang sangat buruk.
+\
+`"Ah… Iya, maaf."@
+` Aku meminta maaf tanpa berpikir.@
+` Aku sendiri tidak paham kenapa.@ Aku cuma merasa kasihan pada Hisui dan menundukkan kepala.@
+ld c,"tachi/his_t04",crossfade,400
+`"[line=6]"@
+` Hisui tidak berkata apa-apa.@
+` Kurasa tatapannya sudah tenang lagi.
+\
+ld c,"tachi/his_t23",crossfade,400
+`"[line=3]Tidak ada yang perlu Anda mintakan maaf, Shiki-sama.@ Sayalah yang bersalah."@
+`"Tidak, yah, mungkin, tapi aku cuma…"@
+ld c,"tachi/his_t01",crossfade,400
+` Kugaruk kepalaku.@
+` Hisui menatapku, hanya berhenti untuk berkedip sesaat.@
+`"Um… Apa yang ingin Anda tanyakan kepada saya, Shiki-sama?"@
+` Benar juga.@
+` Aku menghentikannya karena ingin menanyakan sesuatu.
+\
+`"Oh, aku mau tanya soal Akiha.@ Bukannya dia sekolah di sekolah berasrama?"@
+`"Itu hanya selama SMP, Shiki-sama.@ Mulai tahun ini, Akiha-sama mendapat izin khusus untuk bersekolah dari rumah."@
+`"Eh… Maksudmu dia berangkat sekolah dari sini?"@
+`"Ya, tetapi jarang beliau pulang sebelum senja seperti hari ini.@ Akiha-sama ada latihan sampai waktu makan malam, jadi beliau selalu sampai di rumah sebelum pukul tujuh."
+\
+`"Latihan?[line=3]Latihan apa?"@
+`"Hari ini Kamis, jadi beliau ada latihan biola."@
+`"[line=4]Eh?"@
+`"Biasanya, beliau bisa pulang sebelum makan malam pada hari kerja, jadi jika ada yang ingin Anda sampaikan kepada Akiha-sama, mohon beri tahu Nee-san setelah makan malam."@
+cl c,lshutter,400
+` Hisui membungkuk untuk berpamitan, lalu meninggalkan kamar.
+\
+`"Latihan biola…"@
+` Apa-apaan itu?@
+` Dia bukan nona kelas atas atau semacamnya, jadi kenapa harus melakukan hal serepot[line=3]
+br
+`"…… Oh tunggu, dia memang nona kelas atas."@
+br
+` Ya.@ Kalau dipikir-pikir, adikku, Tohno Akiha, memang nona kelas atas sejak lahir.
+\
+` Dalam ingatanku, ia selalu adik yang penurut dan selalu gelisah, yang selalu membuntutiku.@ Waktu kecil, Akiha selalu pendiam, bahkan tak pernah punya keberanian untuk mengungkapkan keinginannya sendiri.@ Ia gadis ringkih yang selalu hidup dalam ketakutan akan dimarahi ayah kami.@
+`"[line=3]Iya, orang memang benar-benar berubah setelah delapan tahun."@
+br
+` Setelah delapan tahun, aku menjadi diriku yang sekarang.@
+` Akiha pun telah menjadi Akiha yang sekarang.
+\
+` [line=3]Delapan tahun itu waktu yang lama.@
+` Itu setengah dari hidup kami sampai sekarang.@
+` Aku tidak ada di mansion ini selama masa penting ketika seorang anak menjadi dewasa.@
+br
+`"…… Maafkan aku, Akiha."@
+` Kurasa keadaan akan lebih baik kalau aku bersamanya selama delapan tahun itu.@
+` Tanpa sadar aku menggumamkan permintaan maaf.
+\
+bg #000000,crossfade,800
+playstop
+!w1000

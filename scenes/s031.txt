@@ -1,0 +1,43 @@
+bg "bg/bg_06b",crossfade,800
+` Pelajaran terakhir hari ini usai.@
+` Aku tidak ingin langsung pergi ke mansion, jadi aku hanya memandang kosong ke luar jendela yang menghadap lapangan sekolah.@
+` Ruang kelas tercelup warna jingga oleh matahari terbenam.@
+` Seperti cat air berwarna merah, dan itu menyakiti mataku.@
+br
+` …… Aku tidak suka warna merah.@
+` Rasanya warna itu meresap jauh ke belakang mataku, dan aku ingin muntah.
+\
+bg "bg/ima_08",crossfade,400
+` Sepertinya aku lemah terhadap benda-benda yang menyerupai darah.@
+` Tidak, lebih tepatnya aku lemah terhadap darah itu sendiri.@
+` Delapan tahun lalu, aku mengalami kejadian nyaris mati.@
+` Aku mengalami kecelakaan yang melukai dadaku, dan terombang-ambing antara hidup dan mati selama berhari-hari.@
+` Seharusnya aku mati seketika.@ Tapi, secara ajaib, aku selamat.@ Mungkin berkat perawatan medis yang hebat.@
+` Namun, lukanya begitu parah sampai aku bahkan tidak mengingat kecelakaan itu.
+\
+` Delapan tahun lalu, saat aku masih kecil.@
+` Kurasakan sesuatu berbunyi "bug" menembus tepat di tengah dadaku, lalu aku pingsan.@
+` Saat terbangun, aku ada di ranjang rumah sakit.@ Yang bisa kuingat sesudahnya hanyalah rasa sakit dan dingin.@
+br
+` Aku tidak begitu ingat kecelakaannya, tapi sampai hari ini pun, bekas luka di dadaku masih ada.@
+` Kurasa banyak sekali pecahan kaca menusuk dadaku, meninggalkan bekas seperti luka bakar di sana dan di punggungku.
+\
+` …… Sebenarnya, aku cukup kaget bisa diselamatkan.@
+` Sejak saat itu, aku sering ambruk karena pusing seperti anemia, dan banyak merepotkan orang lain.@
+` Mungkin itu sebabnya si tua itu menganggapku tidak layak menjadi pewaris keluarga Tohno dan menitipkanku pada kerabat kami.@
+br
+bg "bg/bg_06b",crossfade,400
+`"…… Luka di dadaku, ya."@
+` Bekas luka besar di tengah dadaku, tersembunyi dari pandangan oleh seragamku.
+\
+` Kalau kupikir-pikir sekarang, setelah kecelakaan itulah aku mulai melihat "garis-garis" itu.@
+` Aku bisa melupakannya, berkat kacamata yang Sensei berikan.@ Tapi kurasa aku sudah gila sepenuhnya kalau tidak pernah bertemu dengannya.@
+` Keiko-san[line=3]orang yang selama ini menjadi ibuku, berkata saat aku pergi bahwa keluarga Tohno tidak "normal".@
+br
+`"…… Tidak masalah.@ Aku sendiri juga bukan orang 'normal'."@
+br
+` Sambil membetulkan kacamataku yang miring, aku mengambil tas.@
+` Aku tidak bisa berada di kelas selamanya.
+\
+` Nah, sekarang[line=3]
+\

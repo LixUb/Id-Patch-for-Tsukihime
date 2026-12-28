@@ -1,0 +1,23 @@
+play "*2"
+wavestop
+bg "bg/bg_34a",notrans,0
+`"Selamat pagi, kalian berdua."@
+ld r,"tachi/koha_t01a",lshutter,400
+`"Selamat pagi, Shiki-san."@
+` Mengenakan celemek putih yang cocok untuknya, Kohaku-san menjawab dengan senyum yang tak mungkin lebih lebar lagi.@
+cl r,crossfade,400
+` Sebaliknya, Akiha cuma melirikku.@
+ld l,"tachi/aki_t01a",lshutter,400
+`"Selamat pagi.@ Nii-san sungguh santai sekali pagi ini."@
+` Ia memang tahu cara merusak suasana.
+\
+`"Santai?@ Baru juga lewat jam tujuh!@ Dari sini ke sekolah cuma tiga puluh menit, jadi sebenarnya aku bangun kepagian."@
+ld l,"tachi/aki_t18a",crossfade,400
+`"Jadi Nii-san mengatakan akan menyelesaikan sarapan hanya dalam sepuluh menit?@ Nii-san bukan anjing kelaparan, jadi jika akan sarapan, aku ingin Nii-san tidak terburu-buru."@
+cl l,crossfade,400
+`"[line=6]"@
+` Kata-kata Akiha memang berduri.@
+`"Aku bukan anjing, Akiha[line=3]"@
+` Lalu aku teringat.@
+` Omong-omong soal anjing, ada kejadian semalam.
+\

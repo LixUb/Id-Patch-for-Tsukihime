@@ -1,0 +1,90 @@
+playstop
+waveloop se_11
+bg "bg/bg_40d",notrans,0
+` Lolongan itu terus berlanjut.@
+` Mana mungkin bisa tidur begini.@
+` …… Aku tidak bisa tidur, tapi itu wajar saja.@
+br
+`"…… Aku ngantuk, jadi biar saja."@
+` Kutarik seprai menyelimuti diri, lalu berbaring lurus di tempat tidur.@
+` Anggap saja lolongan itu bunyi biasa, seperti mobil lewat di jalan.
+\
+` *hah*@
+` Hari ini hari yang sangat panjang.@
+` Batinku lelah karena makan malam di mansion yang asing ini dan obrolan dengan Akiha serta yang lain.@
+` Setelah semua itu, lolongan itu cuma suara latar.@
+` Kupejamkan mata dan aku pun terlelap dengan tenang.
+\
+bg #000000,crossfade,800
+!w2000
+play "*7"
+bg #ffffff,crossfade,800
+br
+` [line=3]Aku bermimpi tentang masa lalu.@
+br
+` Akhir musim panas delapan tahun yang lalu.@
+` Setelah aku terluka, dibawa ke rumah sakit yang tak pernah dikunjungi siapa pun itu, dan bertemu Sensei.@
+` Sekembalinya ke mansion, kudengar dari si tua bahwa aku akan diasuh oleh keluarga yang belum pernah kudengar.@
+br
+` Semuanya terjadi begitu cepat.@
+` Tepat sehari setelah keluar rumah sakit, aku sudah pergi ke rumah keluarga Arima.
+\
+` Hari itu tak ada segumpal awan pun di langit biru.@
+` Awal musim gugur.@
+` Aku digiring pergi dari mansion Tohno.@
+br
+` Tapi sedikit sebelum itu…
+` Gadis itu datang menemuiku, menyelinap dari pandangan orang dewasa.
+\
+bg "bg/cmo_20",crossfade,800
+br
+br
+br
+br
+br
+br
+`"Waktu kamu mau pergi, tolong datang ke pohon di halaman belakang."@
+` Setelah diberi tahu begitu, aku menyelinap dari pengawasan si tua dan keluar ke halaman belakang.
+\
+` Langit biru.@
+` Di bawah langit biru tua yang seakan membentang tanpa akhir, ia menungguku.@
+` Sejauh yang kutahu, itu pertama kalinya ia meninggalkan mansion dan keluar.
+\
+`"Ambil ini."@
+` Sambil berkata begitu, ia melepas pita pengikat rambutnya dan menyerahkannya padaku.@
+` Kurasa itu hadiah perpisahan darinya, tapi sebagai anak kecil, aku bahkan tidak merasa senang.@
+br
+` …… Lagi pula, anak laki-laki sembilan tahun macam apa yang senang diberi pita?
+\
+`"Pita itu kesayanganku, jadi nanti kembalikan, ya?"@
+` Tapi kata-kata itulah yang menyelamatkanku.@
+br
+` "Kembalikan," katanya.@
+` "Pulanglah," itu yang kudengar dari kata-kata itu.@
+br
+` [line=3]Itu saja sudah cukup bagiku.@
+` Di hari terakhir itu, saat tak seorang pun melepasku.@
+` Bahwa dia, yang bahkan belum pernah kuajak bicara, mengatakan itu kepadaku… membuatku bahagia.
+\
+` [line=3]Tapi aku tidak bisa berkata, "Pasti kukembalikan."@
+br
+` Sebagai anak yang cukup cerdik waktu itu, aku sadar takkan pernah bisa kembali ke mansion ini lagi.@
+br
+` …… Hanya itu kata-kata yang kami tukar.@
+` Ada sesuatu yang sangat pilu di matanya yang dingin.@
+` Sudah waktunya, jadi aku mulai berjalan menuju pintu keluar.@
+` Gadis itu cuma berdiri di sana seperti boneka, memandangiku pergi.
+\
+br
+br
+br
+br
+br
+br
+` Mimpi jauh tentang kejadian di suatu hari yang cerah.@
+` Di bawah langit biru tanpa awan.
+\
+!w1000
+bg #000000,crossfade,800
+playstop
+!w3000

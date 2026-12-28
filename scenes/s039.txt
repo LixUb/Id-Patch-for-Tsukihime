@@ -1,0 +1,83 @@
+bg "bg/bg_22b",notrans,0
+playstop
+` …… Akiha bukan satu-satunya orang yang tidak kutemui sejak saat itu.@
+` Aku tidak bisa mengingat semua detailnya karena sudah delapan tahun, tapi di mansion itu ada anak-anak lain yang kira-kira seumuranku.
+\
+` Aku tidak ingat nama mereka, tapi ada dua anak perempuan yang kembar.@
+` Ayah pernah bilang bahwa mereka tidak punya sanak saudara, jadi ia membawa mereka untuk bekerja sebagai pelayan.@
+`"…… Aneh.@ Kami sering sekali bermain bersama waktu kecil, tapi aku tidak bisa mengingat nama mereka."@
+` Kupejamkan mata dan kulayangkan ingatan ke masa lalu.
+\
+bg #000000,crossfade,400
+play "*9"
+bg "event/his_e01",crossfade,800
+` Seharusnya aku bisa ingat.@
+` Dia gadis yang selalu ceria… begitu ceria sampai kita ikut ceria hanya dengan melihatnya.@
+` Gadis berkepribadian bebas yang disayangi semua orang di mansion.@
+` Karena umurnya dekat denganku, aku sangat akrab dengannya, dan rasanya setiap hari kami berlarian di taman bersama.@
+`"Ayo main sama-sama, Shiki-chan."@
+` Begitu katanya, dan aku bisa mengingat ia membawaku keluar dari kamar setelah aku mengurung diri di dalam.
+\
+` Ia sering tertawa sambil menggandeng tangan Akiha yang pemalu, berusaha mengajaknya bermain dengan kami.@
+` Mungkin ia lebih tua daripada kami berdua.@
+` Ia menuntunku dan Akiha supaya bermain bersama, tapi begitu kami mulai bermain, ia hanya memperhatikan kami.@
+` Bahkan guru privat Akiha, sang kepala pelayan yang galak, akan berkata "Saya tidak keberatan, selama ****** bersama kalian", lalu membiarkan Akiha keluar bermain, seakan mau bagaimana lagi.
+\
+bg #000000,crossfade,400
+` Kebalikan dari gadis itu adalah yang satunya.
+\
+bg "event/his_e02",crossfade,800
+` Di lantai dua.@
+` Selagi kami bermain di taman, selalu ada seorang gadis yang menatap kami dari atas setiap kali aku menoleh ke arah mansion.
+\
+` Ia kembaran gadis ceria itu, tapi ia selalu memandangi kami tanpa ekspresi.@
+` Gadis itu tidak pernah mencoba keluar dari rumah.@
+` Yang ia lakukan hanyalah memperhatikan kami dengan mata yang dingin itu.
+\
+br
+br
+br
+br
+br
+` [line=3]Yah, pada akhirnya, aku cuma sempat bicara sedikit dengannya.
+\
+bg #000000,crossfade,400
+bg "bg/bg_22b",crossfade,400
+`"Apa gadis-gadis itu masih ada di mansion, ya…"@
+` Sambil memikirkan itu, kukeluarkan sebuah pita putih dari tasku.@
+` Pita putih usang yang diberikan gadis-gadis itu kepadaku pada saat paling akhir.
+\
+bg #ffffff,crossfade,400
+bg "bg/cmo_20",crossfade,800
+` [line=3]Delapan tahun yang lalu.@
+` Setelah aku mengalami kecelakaan.@
+` Hari ketika aku dititipkan pada keluarga Arima.@
+br
+` Tepat sebelum aku meninggalkan mansion, gadis itu memberiku ini entah kenapa.@
+br
+` …… Ini cuma kupinjamkan, jadi pastikan kamu kembalikan.@
+` Setelah berkata kurang lebih begitu, ia berlari pergi.
+\
+` Sesudahnya, aku segera ditemukan oleh salah seorang pelayan dan dibawa ke pintu depan.@
+` Tanpa seorang pun yang melepas, aku berjalan keluar dari gerbang mansion raksasa itu sementara wanita dari keluarga Arima menggandeng tanganku.@
+br
+` Itu ingatan terakhirku saat meninggalkan mansion Tohno, delapan tahun yang lalu.
+\
+bg #000000,crossfade,400
+bg "bg/bg_22b",crossfade,400
+` *hah*@
+` Kumasukkan kembali pita itu ke dalam tas.@
+`"Tapi bagaimanapun, sudah delapan tahun…"@
+` Bukan cuma tidak tahu apakah mereka masih di mansion, nama mereka saja aku tidak ingat.@
+` Lebih parah lagi, aku bahkan tidak ingat gadis yang mana yang memberiku pita itu.
+\
+`"…… Tapi tetap saja, itu bukan janji yang penting atau semacamnya."@
+` Tapi aku ingin menepati janji itu, selama aku masih mengingatnya.@
+` Aku setuju kembali ke mansion karena Akiha sekarang ada di sana seorang diri.@
+` Aku meninggalkannya di sana selama delapan tahun, melimpahkan semua tanggung jawab padanya sementara aku seenaknya hidup bebas.@
+br
+` Aku kembali karena merasa bersalah atas apa yang telah kulakukan padanya.@
+` …… Aku tidak benar-benar berniat memanfaatkan kesempatan ini untuk itu, tapi kalau gadis itu masih ada di mansion, aku ingin menepati janji delapan tahun lalu itu dengan baik.
+\
+bg #000000,lcartain,800
+playstop

@@ -1,0 +1,18 @@
+bg #000000,notrans,0
+playstop
+` Makan malam berlangsung dengan Akiha dan aku duduk berhadapan.@
+` Kurasa di sini itu wajar, karena Hisui dan Kohaku-san tidak makan bersama kami, melainkan berdiri di belakang untuk melayani kebutuhan kami.@
+` …… Kupikir wajarnya kami berempat makan bersama, jadi bisa dibilang aku dibuat kaget oleh makan malam yang entah kenapa tegang ini.
+\
+` Perlu kusebutkan di sini bahwa saat ini aku sudah lupa sama sekali soal apa pun yang berhubungan dengan tata krama di meja makan.@
+` Yah, aku masih ingat potongan-potongan kecilnya, jadi bukan berarti aku amatir total, tapi manusia cenderung menyimpan ingatan yang tak terpakai di sudut-sudut pikiran.
+\
+` Ketegangannya sungguh mendebarkan, dengan setiap gerakanku membuat Akiha mengangkat sebelah alis.@
+br
+` …… Tapi kalau kupikir aku harus menjalani ini setiap hari, rasanya benar-benar bikin murung.
+\
+bg "bg/bg_40c",crossfade,800
+` Selesai makan malam, aku kembali ke kamar.@
+` Baru lewat sedikit dari pukul delapan malam.@
+` Masih terlalu awal untuk tidur, jadi sebaiknya aku melakukan apa?
+\

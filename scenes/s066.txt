@@ -1,0 +1,320 @@
+play "*4"
+wavestop
+monocro off
+bg "bg/bg_14d",crossfade,400
+` …… Ini cuma mimpi buruk.@
+` Tapi entah kenapa, bau anyir darah ini tercium begitu nyata, mengerikan.
+\
+`"…… Sa… lah…"@
+` Ya.@
+` Salah salah salah salah.@
+` Salah salah salah salah.@
+` Tapi.@
+` Aku membunuhnya.@ Apa fakta itu salah?
+\
+` Aku tidak membunuhnya.@ Apa fakta itu salah?
+\
+br
+` Ya, aku[line=3]
+br
+`    Tohno Shiki    ingin membunuh    gadis itu.@
+br
+` Itu yang ingin kulakukan waktu itu.@
+` Cuma itu, hanya saja semuanya begitu keruh di dalam kepalaku, aku tidak merumuskannya.
+\
+`"Sa[line=4]lah!"@
+br
+` Bau darah itu membuatku ingin muntah.@
+br
+`"Ah[line=3]guh!"@
+br
+` Isi lambungku naik ke tenggorokan.@
+br
+monocro #ff0000
+`"Ah[line=3]ah!"@
+br
+` Warna merah tua itu meresap ke dalam bola mataku.@
+br
+` Aku pusing.@
+` Aku jatuh berlutut ke lautan darah merah.
+\
+`"Ah[line=3]Guh……!"@
+` Cairan lambungku naik.@
+` Kumuntahkan semuanya.@
+` Makananku, cairan lambungku, semuanya, sambil menangis.@
+` Tidak ada lagi yang tersisa di lambungku.@
+` Tapi tubuhku terus memaksaku muntah, seakan mencoba membatalkan apa yang terjadi dan mengembalikanku ke kehidupan normal.@
+br
+` Guuh[line=4]hoek!@
+br
+` Sakit.@
+` Sakit, seperti isi perutku terbakar.
+\
+` Air mataku tidak mau berhenti, dan tubuhku ambruk ke lantai seperti seonggok sampah.@
+` Lututku tenggelam ke genangan merah yang menyebar di seluruh lantai.@
+` Warna merah mulai menodai tubuhku.@
+` Begitu sakit dan merah; rasanya seperti bermimpi.
+\
+`"Ah[line=5]Aaah……!"@
+` Aku terus menangis.@
+` Kenyataan bahwa aku membunuh seseorang membuatku sedih.@
+` …… Tidak.@ Bukan begitu.@
+` Aku sedih karena membunuhnya tanpa alasan, seperti mematahkan boneka.@
+br
+` [line=3]Aku tidak paham.@
+br
+` Kenapa aku merasa begini,
+` Kenapa aku membunuhnya tanpa alasan.@
+` Aku tidak bisa menemukan alasannya.
+\
+br
+br
+br
+br
+br
+br
+br
+`"[line=8]Itu bohong."
+\
+` Rasanya tidak nyata.@
+` Jadi ini cuma salah satu mimpi yang kulihat saat pingsan.
+\
+br
+br
+br
+br
+br
+br
+br
+`"[line=6]Itu bohong."
+\
+` Lagi pula, mana mungkin orang bisa mencincang orang lain seperti itu cuma dengan pisau.@
+` Aku pernah membacanya di buku.@
+` Butuh kerja berat seharian penuh untuk memotong-motong orang, sekalipun pakai gergaji.@
+` Makanya tidak mungkin aku bisa melakukan hal seperti itu cuma dengan pisau.@
+` "Garis-garis" ini sejak awal tidak pernah ada.@ Semuanya cuma delusi yang menjeratku[line=2]
+\
+br
+br
+br
+br
+br
+br
+br
+`"[line=6]Itu bohong."
+\
+bg #000000,crossfade,400
+playstop
+bg "bg/bg_14d",crossfade,400
+` Guh[line=3]ffpt.@
+br
+` Cairan lambung menetes dari bibirku.@
+` Keluar dari mulutku, menetes menuruni rahang.@
+` Bercampur dengan cairan itu ada sesuatu yang merah.@
+` Tenggorokanku mungkin berdarah karena lambungku terus mencoba muntah padahal sudah tidak ada apa-apa lagi di dalamnya.@
+br
+`"O…… u[line=4]"@
+br
+` Sakit.@
+` Makanya ini…
+` Ini bukan mimpi, dan aku cuma membohongi diri sendiri.
+\
+br
+br
+br
+br
+br
+br
+br
+`"[line=3]Semuanya bohong."
+\
+` Ya, sebenarnya, aku paham semuanya.@
+` I lusted after her.@ Just looking at her aroused me.@
+` When I cut her apart, it was so thrilling I almost ejaculated.
+\
+` Mata ini juga.@
+` Kalau aku tahu "garis-garis" ini bisa memotong benda seperti merobek kertas…
+` Seharusnya aku paham bahwa manusia pun bisa dicincang dengan mudah, seperti yang baru saja kulakukan padanya.@
+` Selama ini aku hidup normal tanpa sedikit pun memikirkan hal semacam itu.@
+br
+` [line=3]Kalau aku benar-benar orang berbahaya yang bisa dengan mudah membunuh apa saja…
+` Seharusnya kubutakan saja mata ini, atau hidup tanpa bertemu siapa pun.
+\
+`"…… Maafkan aku, Sensei."@
+br
+` [line=3]Aku benar-benar minta maaf.@
+br
+` Janji sesederhana itu pun tidak.@
+` Apa aku sanggup menepati[line=4]
+\
+bg #000000,crossfade,400
+monocro off
+bg "bg/bg_14d",crossfade,800
+`"Apa aku[line=4]sudah gila?"@
+br
+` Aku tidak tahu.@
+` Dorongan itu sudah tidak berbekas sama sekali.@
+` Pikiran untuk menahan diri tidak pernah terlintas.@
+` Aku bahkan tidak mempertimbangkan untuk mencoba menghentikan diriku.@
+`"Bunuh gadis ini."@
+` Itu terasa seperti hal yang wajar dilakukan, dan aku melaksanakannya.
+\
+` Berarti jawabannya sederhana.@
+` Aku pasti sudah gila.@
+br
+` Mungkin aku sudah gila sejak delapan tahun lalu, saat secara ajaib aku hidup kembali dari kecelakaan maut[line=7]
+\
+bg #000000,crossfade,1500
+bg "bg/bg_12a",crossfade,1500
+bg #000000,crossfade,1500
+bg "bg/bg_25a",crossfade,1500
+bg #000000,crossfade,1500
+bg "bg/bg_24b",crossfade,1500
+bg #000000,crossfade,1500
+bg "bg/bg_22b",crossfade,1500
+bg #000000,crossfade,1500
+bg "bg/bg_33b",crossfade,1500
+bg #000000,crossfade,1500
+!w4000
+` …… Kudengar suara hujan dari suatu tempat.@
+br
+` Hujan turun.@
+br
+`"[line=5]"@
+` Aku linglung.@
+` Tenggorokanku sakit saat mencoba bernapas.@
+`"Ad… uh."@
+` Aku bisa bicara.@
+br
+`"[line=4]Shiki-sama?"@
+` Lalu, aku menyadari ada seseorang di dekatku[line=2]
+\
+bg "bg/bg_40c",crossfade,400
+`"[line=3]Kamarku."@
+` Entah bagaimana, aku ada di kamarku sendiri.@
+ld c,"tachi/his_t01",crossfade,400
+`"Selamat pagi, Shiki-sama."@
+`"Hisui…?"@
+`"Ya.@ Bagaimana perasaan Anda?"@
+`"……?"@
+` Hisui menanyakan pertanyaan yang aneh.@
+` Tidak ada satu pun yang salah dengan tubuhku, tapi[line=3]
+bg #ffffff,crossfade,400
+bg "event/ark_e01",crossfade,400
+bg "bg/bg_40c",crossfade,400
+\
+`"Ke[line=3]napa?"@
+` Ya, kenapa?@
+` Kenapa aku tidur di tempat seperti ini[line=2]
+`"Padahal aku[line=3]mem[line=2]"@
+` Aku hampir mengatakan "membunuh orang", tapi kuhentikan diriku.@
+` Otakku memberitahu bahwa aku tidak boleh mengucapkan kata-kata itu.
+\
+`"Sedang apa aku[line=3]di sini, Hisui?"@
+ld c,"tachi/his_t01",crossfade,400
+`"…… Apakah Anda tidak ingat?@ Sekolah Anda menelepon untuk memberi tahu bahwa Anda pulang cepat.@ Namun, sampai senja pun Anda belum pulang, jadi ketika kakak saya pergi mencari, dia menemukan Anda sedang beristirahat di taman."
+\
+`"[line=3]Taman?[line=3]Maksudmu taman di dekat sini?"@
+`"Ya, ketika dia menemukan Anda, Anda sedang beristirahat di bangku taman.@ Lalu Anda kembali ke mansion dengan kaki Anda sendiri."@
+`"…… Kamu pasti bercanda.@ Aku tidak ingat semua itu."@
+`"Menurut saya bukan hal yang aneh jika ingatan Anda tidak stabil, Shiki-sama.@ Berat bagi saya mengatakannya, tetapi ketika kakak saya membawa Anda pulang, Anda dalam keadaan linglung."@
+`"…………"@
+` …… Aku tidak ingat semua ini.@
+` Tapi aku tidak punya alasan untuk meragukan perkataan Hisui.
+\
+`"…… Iya, sudah jam sembilan… Aku tidak ingat apa-apa."@
+`"Ya.@ Saat kembali ke mansion, Anda bilang 'ingin tidur'.@ Kakak saya menyarankan agar kami memanggil dokter, tetapi Anda bilang 'ini sering terjadi'."
+\
+`"[line=3]Begitu.@ Kurasa aku memang sering ambruk karena anemia, tapi[line=3]"@
+br
+` …… Kali ini, lain.@
+` Karena aku telah membunuh orang[line=3]hah?@
+br
+`"Aku kelihatan bagaimana tadi, Hisui?"@
+`"[line=3]Hah?"@
+`"Maksudku, pakaianku.@ Apa seragamku… eh, ada darahnya[line=3]"@
+` Seragam itu bernoda darah.
+\
+`"Seragam Anda kotor, jadi sedang saya cuci."@
+`"Dicuci[line=2]maksudmu pakaian yang bernoda darah itu…!?"@
+ld c,"tachi/his_t08",crossfade,400
+`"…… Memang ada lumpur, tetapi tidak ada yang seperti darah."@
+`"Eh…?@ Tapi itu begitu[line=3]"@
+` Padahal aku berlutut di lautan darah, dan kedua lengan serta kakiku basah kuyup berwarna merah…?
+\
+ld c,"tachi/his_t01",crossfade,400
+`"Apakah Anda bermimpi buruk, Shiki-sama?@ Sampai barusan Anda kelihatan sedang bermimpi buruk, dan Anda tidak kelihatan sehat."@
+` Hisui menatap wajahku.@
+cl c,crossfade,400
+`"Mimpi?@ [line=4]Itu, mimpi?"@
+` Apa itu mimpi?@
+` Perasaan itu.@
+` Bau darah itu.@
+` Gadis putih yang cantik mengerikan itu.
+\
+`"Tidak[line=3]mungkin kamu benar.@ Itu cuma mimpi buruk."@
+br
+` Fiuh.@ Kuembuskan napas pelan-pelan.@
+br
+` [line=4]Benar.@
+` Itu pasti mimpi buruk.@
+` Tidak mungkin aku melanggar janji masa kecilku kepada Sensei tanpa perlu dan tanpa alasan.
+\
+`"Ah[line=3]akhirnya aku bangun."@
+ld c,"tachi/his_t01",crossfade,400
+`"Ya.@ Jika Anda sudah merasa lebih baik, saya akan menyiapkan makan malam sekarang."@
+`"Makan malam, ya?"@
+` …… Aku tahu itu cuma mimpi, tapi warna dan bau darah masih melekat di benakku.
+\
+`"[line=3]Tidak, tidak usah.@ Malam ini aku mau tidur begini saja.@ Yang lebih penting, Hisui…"@
+`"Ya, ada apa, Shiki-sama?"@
+`"Um… begini.@ Sepertinya aku pulang setelah senja, apa Akiha bilang sesuatu?"@
+`"Saat itu Akiha-sama belum pulang.@ Beliau kembali sekitar dua jam yang lalu, dan diberi tahu soal keadaan Anda oleh kakak saya."@
+` Hisui seakan bertanya tanpa suara, "Memangnya kenapa?"
+\
+`"Oh, bukan apa-apa.@ Aku cuma bertanya-tanya apa dia muak padaku karena sudah merepotkan baru di hari kedua sejak aku kembali."@
+`"…… Akiha-sama memang tampak cemas, tetapi saya tidak akan mengatakan beliau muak."@
+` Sambil berkata begitu, Hisui mundur selangkah dariku.
+\
+`"Nah, saya permisi sekarang.@ Mohon panggil saya jika Anda memerlukan sesuatu."@
+`"Iya, terima kasih.@ [line=2]Oh, satu lagi yang lupa kutanyakan."@
+`"Ya, ada apa, Shiki-sama?"@
+`"Di luar hujan.@ Sejak kapan mulainya?"@
+`"Sebelum Anda pulang, Shiki-sama.@ Ketika kakak saya menemukan Anda, Anda basah kuyup."
+\
+`"…………"@
+` Begitu.@ Itu pun tidak bisa kuingat.@ Sepertinya anemianya cukup parah.@
+` …… Kalau begitu, seharusnya aku tidak memaksakan diri dan istirahat saja di sekolah.@
+`"Selamat malam.@ Aku benar-benar minta maaf soal hari ini.@ Tolong sampaikan juga terima kasihku kepada Kohaku-san."@
+`"Baik.@ [line=2]Selamat malam."@
+cl c,crossfade,800
+\
+`"[line=4]Mimpi, ya."@
+` Rasanya aku bahkan tidak tahu apa yang kurasakan.@
+` Tapi kalau aku tidak bisa memahami apa yang terjadi atau bagaimana perasaanku soal itu,
+` bagaimana aku tahu itu mimpi?@
+br
+` Kudengar suara hujan di luar.@
+` Pikiranku masih terasa agak berat.@
+` Kulirik dadaku.@
+` …… Luka lama dari delapan tahun lalu masih jelas ada di sana, seperti bekas luka bakar.@
+br
+`"Ah[line=3]"@
+` Di atas mejaku tergeletak pisau yang ditinggalkan ayahku untukku.@
+` Bilah tua yang telah memotong gadis putih itu menjadi tujuh belas bagian.
+\
+`" [line=4]"@
+` …… Itu mimpi.@
+` Tidak lebih.@
+` Kuulangi itu berkali-kali, berusaha menenangkan diri sampai tertidur.
+\
+bg #000000,crossfade,1500
+br
+br
+br
+br
+br
+` …… Tapi waktu aku kecil,
+` kurasa ada seseorang yang pernah berkata padaku, "Jangan mengatakan kebohongan yang bahkan tidak bisa menipu dirimu sendiri."
+\
+!w3000

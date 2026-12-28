@@ -1,0 +1,82 @@
+phase #000000,l,ark,13a,epi
+bg #ffffff,crossfade,1500
+play "*2"
+`"Shiki-sama, sudah pagi.@ Mohon bangun."@
+br
+` …… Kudengar suara yang tak asing.@
+br
+`"Shiki-sama…… Mohon bangun.@ Kalau Anda terlambat seperti kemarin, Anda akan melanggar janji dengan Akiha-sama."@
+br
+` …… Suara yang setengah tegang, setengah santai.
+\
+`"Shiki-sama.@ Apakah tidak apa-apa?@ Akiha-sama akan memarahi Anda lagi."@
+br
+` …… Tidak, sama sekali bukan tidak apa-apa.@
+br
+`"…… Aku sudah bangun.@ Sudah bangun, jadi tunggu."@
+` Masih di bawah seprai, aku menjawab sambil perlahan membuka mata.
+\
+bg "bg/bg_40a",crossfade,800
+ld c,"tachi/his_t01",crossfade,400
+`"Selamat pagi, Shiki-sama."@
+`"Ah, pagi."@
+` Kubalas salamnya dengan mengantuk, lalu kupakai kacamataku.@
+` Sudah lewat pukul tujuh pagi.@
+` Hisui datang pada waktu biasanya dan berhasil membangunkanku.@
+br
+`"Saya akan menyiapkan sarapan Anda.@ Setelah berganti pakaian, silakan menuju ruang makan."@
+cl c,lshutter,800
+` Hisui menghilang dari kamar setelah membungkuk.
+\
+` Aku menguap lebar.@
+` Setelah meregangkan badan dengan nikmat, aku bangun dari tempat tidur.@
+` Aku berganti seragam sekolah, lalu melirik mejaku.@
+` …… Di atasnya ada pisau yang takkan pernah kugunakan lagi.
+\
+` Tirai bergoyang ditiup angin.@
+` Pasti Hisui yang membuka jendela; langitnya cerah menyegarkan.@
+` Cuma agak dingin.@
+br
+` Aku mendekati jendela untuk menutupnya.
+\
+bg "bg/ima_03",lshutter,800
+br
+br
+br
+br
+br
+br
+` [line=4]Ternyata,
+` aku akhirnya terbangun di kamarku sendiri.
+\
+` Sepertinya Senpai yang menggendongku ke sini.@ Untungnya, Akiha dan yang lain tidak tahu aku sempat pergi.@
+` Sudah satu minggu sejak malam itu.@
+` Hidup Tohno Shiki tidak berubah sedikit pun dari sebelumnya.
+\
+` Hubunganku dengan Akiha kadang agak canggung, tapi tentu saja kami ini kakak beradik.@
+` Selain lorong yang sedang diperbaiki itu, sekolah sama sekali tidak berubah.@
+br
+` …… Tidak, ada yang berubah.@
+` Di sekolah, tak ada senpai bernama Ciel di mana pun, dan tak seorang pun mengingatnya.@
+` Kasus pembunuhan berantai tidak pernah terjadi lagi sejak itu.@ Karena belum ada penangkapan resmi, jalanan kota masih relatif sepi di malam hari, tapi mungkin sebulan lagi akan kembali normal.
+\
+` Sementara aku,
+` aku membawa kekosongan yang tak terisi di hatiku, tapi aku terus menjalani hari seperti sebelumnya.@
+` …… Atau lebih tepatnya, aku sanggup menanggung semuanya.@
+` Kadang aku kewalahan saat diserbu kenangan, tapi untuk saat ini kurasa aku tidak akan jadi gila atau semacamnya.@
+br
+` Suatu hari nanti.@
+` Apakah aku akan gila karena tak sanggup menanggung kenangan ini, atau aku akan kembali hidup normal setelah terbiasa dengannya?
+\
+` Mungkin peluangnya kira-kira setengah-setengah.@
+` [line=3]Tapi sampai saat itu,
+` meskipun agak kekanak-kanakan seperti anak perempuan, setiap hari aku menepati janji terakhir yang kubuat dengannya.@
+br
+`"[line=4]Musim gugur sudah hampir berakhir, ya?"@
+br
+` Langit biru di luar cukup untuk membuat napasku tertahan.@
+` Setelah menarik napas dalam-dalam, kututup jendela.
+\
+bg #000000,crossfade,800
+playstop
+!w2000

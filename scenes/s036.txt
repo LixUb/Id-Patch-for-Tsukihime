@@ -1,0 +1,31 @@
+playstop
+bg #000000,lcartain,800
+bg "bg/bg_22b",lcartain,800
+play "*1"
+` Aku berjalan lewat jalur yang berbeda dari yang biasa kulalui.@
+` Melewati jalan-jalan yang asing, pelan-pelan aku mendekati mansion Tohno.@
+` Sekelilingku tidak sepenuhnya asing.@
+` Bagaimanapun, aku pernah tinggal di sini sampai berumur sembilan tahun[line=3]delapan tahun yang lalu.@ Ini bukan pertama kalinya aku lewat jalan ini untuk pulang ke mansion.@
+` …… Perasaanku agak rumit.@
+` Jalan pulang ini membangkitkan rindu, tapi juga terasa baru.@
+` Sampai barusan, aku tidak menantikan kepulangan ke keluarga Tohno.@ Sekarang, rasanya tidak begitu buruk.
+\
+bg #ffffff,crossfade,800
+bg "bg/ima_17",crossfade,800
+` …… Rumah yang kutinggali sampai umur sembilan tahun.@
+` Saat ini, adikku Akiha ada di mansion bergaya Barat yang sama sekali tidak bercorak Jepang itu.@
+` Tohno Makihisa[line=2]si tua yang membenciku, sekaligus kepala keluarga Tohno, meninggal beberapa hari yang lalu.
+\
+` Ibuku meninggal karena sakit setelah Akiha lahir, jadi keluarga Tohno tinggal menyisakan aku dan adikku.@
+` Sebagai anak sulung, orang akan mengira aku yang akan menjadi pewaris keluarga Tohno… tapi aku tidak punya hak istimewa itu.
+\
+` Menjadi pewaris keluarga Tohno berarti terikat pada didikan yang keras.@
+` Sudah tak terhitung berapa kali ayahku memarahiku karena aku tidak suka tidak bisa hidup bebas.@
+` Saat itulah aku terlibat kecelakaan itu, dan tubuhku jadi lemah… Ayahku melihatnya sebagai kesempatan bagus untuk menyingkirkanku.@
+` Alasannya kurang lebih, "orang yang bisa mati kapan saja tidak bisa menjadi pewaris, sekalipun dia anak sulung".@
+` Sayangnya bagi ayahku, aku mengkhianati harapannya dengan sembuh, tapi adikku Akiha sudah ditetapkan sebagai pewaris keluarga Tohno.
+\
+` Maka kudengar Akiha, yang memang sudah dididik keras supaya menjadi putri keluarga Tohno yang pantas, sejak itu menerima didikan yang lebih keras lagi.@
+` Itu sudah lama sekali[line=2]aku bermain bersama Akiha di mansion dulu, sebelum kecelakaan.@ Sesudah itu, aku tak pernah bertemu dengannya lagi.
+\
+bg #ffffff,crossfade,800

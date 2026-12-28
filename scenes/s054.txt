@@ -1,0 +1,35 @@
+play "*2"
+wavestop
+bg "bg/bg_34a",notrans,0
+`"Hei.@ Pagi, Akiha."@
+ld c,"tachi/aki_t01a",lshutter,800
+`"[line=2]Selamat pagi, Nii-san."@
+` Berbanding terbalik dengan kemunculanku yang terburu-buru, Akiha tenang sekali.@
+cl c,crossfade,400
+ld c,"tachi/koha_t03",lshutter,800
+`"Selamat pagi, Shiki-san.@ Kalau Anda mencari sarapan, sudah siap di ruang makan, jadi silakan dinikmati."@
+` Kohaku-san menyambutku dengan senyum hangat, kebalikan dari sikap dingin Akiha.
+\
+cl c,crossfade,400
+`"Ah, terima kasih banyak.@ …… Sepertinya kalian sedang minum teh sesudah makan.@ Kamu sudah selesai sarapan, Akiha?"@
+ld c,"tachi/aki_t03a",crossfade,400
+`"Tentu saja.@ Aku tidak peduli pukul berapa Nii-san bangun, tetapi tolong setidaknya sisakan waktu untuk sarapan.@ Sarapan lewat pukul tujuh adalah tanda kecerobohan."@
+`"…… Menurutku sarapan jam tujuh itu biasa saja.@ Kamu bangun jam berapa, Akiha?"@
+`"Aku bangun pukul lima pagi.@ Kenapa memangnya?"@
+`"………"@
+` …… Wah.@ Aku tidak tahu kenapa ia bangun sepagi itu, tapi itu jam bangun yang begitu sempurna sampai aku tak punya celah untuk membalas.
+\
+ld c,"tachi/aki_t02",crossfade,400
+`"Lagi pula, sekolah Nii-san hanya tiga puluh menit dari sini dengan berjalan kaki, bukan?@ Tolong jangan terlambat ke sekolah yang sedekat itu.@ Itu akan memalukan."@
+`"…… Ugh."@
+` Kata-kata Akiha penuh duri yang menusukku.@
+` Tapi karena itu kenyataan, lagi-lagi aku tak punya celah untuk membantah.
+\
+`"Argh, ampun!@ Mau bagaimana lagi.@ Semalam berisik sekali sampai aku tidak bisa tidur."@
+ld c,"tachi/aki_t04a",crossfade,400
+`"Ah, begitu.@ Nii-san pasti belum terbiasa dengan kamar Nii-san, karena baru saja kembali… Baiklah, kali ini aku akan memaafkannya."@
+`"Tidak, bukan karena aku belum terbiasa dengan kamarnya, tapi[line=2]"@
+br
+cl c,crossfade,400
+` Pokoknya, anjing-anjing liar semalam itu benar-benar berisik.@ Bukan gara-gara kamarnya, tapi gara-gara mereka.
+\

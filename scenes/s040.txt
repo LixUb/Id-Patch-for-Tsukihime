@@ -1,0 +1,383 @@
+play "*1"
+bg "bg/bg_22b",lcartain,800
+` Rupanya Akiha beberapa kali mencoba mengunjungiku saat aku baru dititipkan pada keluarga Arima.@
+` Sayangnya, kami tidak pernah bisa bertemu karena aku harus ke rumah sakit setiap hari.@ Kami putus kontak sama sekali setelah Akiha masuk sekolah berasrama.@
+` Berbeda dengan Akiha, aku dikucilkan dari keluarga utama.@
+` Itu sebabnya aku bisa hidup sebebas ini.@ SMA-ku cuma SMA biasa, dan peluang kami berhubungan nyaris nol.
+\
+` Si tua itu mati, lalu aku menerima kabar yang menyuruhku kembali.@
+` Terus terang, aku sama sekali tidak berniat kembali ke keluarga Tohno.@
+` Tapi Akiha ada di rumah itu.@
+bg #ffffff,crossfade,800
+bg "event/aki_e01",crossfade,800
+` Waktu kami masih anak-anak…
+` Akiha anak yang penurut, selalu tampak ketakutan, seakan terus-menerus menahan sesuatu.@ Ia selalu mengikuti dekat di belakangku, langkah kakinya berderap kecil.@
+` Ia ringkih, dan rambut hitam panjangnya serta pakaian Barat yang mewah membuatnya mirip boneka Prancis.
+\
+` Aku mengkhawatirkannya yang tinggal sendirian di mansion besar itu, setelah si tua tiada.@ Tapi lebih dari apa pun[line=4]aku merasa bersalah, setelah melimpahkan semua tanggung jawab keluarga Tohno padanya dan seenaknya hidup bebas sendirian.
+\
+` Mungkin keputusanku untuk kembali ke mansion adalah semacam permintaan maafku kepada Akiha.@
+bg #000000,crossfade,800
+playstop
+bg "bg/bg_32b",crossfade,800
+` Mansion Tohno besarnya keterlaluan.@
+` Dikelilingi pagar besi, seluruh lahannya bisa dibilang luas secara tidak wajar, begitu besar sampai satu sekolah dasar bisa muat di dalamnya.
+\
+` Tamannya, yang dikelilingi pepohonan, lebih mirip hutan.@ Mansion berada di jantung hutan itu, dan ada beberapa bangunan lain yang terpisah darinya.@
+` Waktu kecil aku tidak berpikir apa-apa soal itu, tapi setelah delapan tahun tinggal di rumah tangga biasa, ukuran yang berlebihan ini terasa nyaris seperti kejahatan.
+\
+` Gerbangnya tidak dikunci.@
+` Kudorong hingga terbuka, lalu berjalan menuju pintu mansion.
+\
+bg #000000,lcartain,800
+bg "bg/bg_48b",lcartain,800
+` Pintu itu menjulang mengintimidasi, seakan menindih setiap tamu.@
+` Di samping pintu ganda dari besi itu ada bel yang tidak serasi.
+\
+`"…… Baiklah."@
+` Sambil menepis rasa gugup, kutekan bel itu.@
+br
+` Tidak ada bunyi "Ding-dong" yang ramah dari bel itu.@
+br
+` Keheningan yang menekan berlanjut beberapa detik.@
+` Lalu, bunyi langkah kaki kecil di balik pintu menandakan ada seseorang.
+\
+play "*3"
+`"Kami sudah menunggu Anda."@
+` Pintu terbuka dengan bunyi berderit.@
+` Di dalamnya terbentang lobi yang kuingat, dan seorang gadis bercelemek.
+\
+bg "bg/bg_33b",lcartain,800
+ld c,"tachi/koha_t03",lshutter,800
+`"Syukurlah.@ Anda terlambat sekali sampai saya mulai khawatir Anda tersesat.@ Tadinya saya berpikir untuk keluar menjemput Anda kalau Anda belum tiba saat matahari terbenam."@
+` Gadis bercelemek gaya zaman dulu itu tersenyum hangat.
+\
+`"Ah, tidak[line=2]itu… eh…"@
+` Aku begitu terpana oleh cara berpakaiannya yang kuno sampai tidak bisa menyusun satu kalimat pun dengan benar.@
+` Mungkin mengira keraguanku sebagai rasa curiga, gadis itu memiringkan kepala sedikit.
+\
+`"Anda Shiki-sama, bukan?"@
+`"Eh[line=2]Iya, tapi tidak usah memanggilku pakai '-sama'."@
+`"Benar Anda, kan?@ Aduh, tolong jangan menakuti saya begitu!@ Saya sudah mulai mengira saya keliru lagi tadi."@
+` Gayanya seperti ibu yang memarahi anaknya.@
+` Meski begitu, ada senyum di wajahnya, dan itu tidak merusak kesan hangat yang dipancarkannya.
+\
+` …… Ia memakai celemek di atas kimono;
+` ia keluar menyambut tamu dan memanggil orang sepertiku dengan '-sama'.@
+` Ini pasti berarti ia…
+\
+`"Um, eh… jangan-jangan kamu salah satu pelayan di sini?"@
+` Gadis itu menjawab pertanyaanku hanya dengan senyuman.@
+`"Mari; Anda pasti lelah.@ Silakan masuk.@ Akiha-sama sudah menunggu Anda di ruang duduk."@
+cl c,lshutter,400
+` Gadis itu cepat-cepat menyeberangi lobi menuju ruang duduk.@
+` Berbalik seakan baru teringat sesuatu, ia membungkuk, dengan senyum penuh di wajahnya.
+\
+ld c,"tachi/koha_t02",crossfade,400
+`"Selamat datang kembali, Shiki-sama."@
+` Salamnya disertai senyum yang bagaikan bunga.@
+` Aku tidak bisa memikirkan balasan apa pun, jadi aku hanya mengikutinya dengan ragu-ragu.
+\
+bg #000000,lcartain,800
+playstop
+!w1000
+bg "bg/bg_34c",lcartain,800
+play "*1"
+` Dituntun gadis itu, aku menuju ruang duduk.@
+br
+` [line=3]Seakan baru pertama kali aku melihatnya.@
+br
+` Entah aku yang sudah lupa selama delapan tahun ini, atau ruangan ini sudah direnovasi sejak itu.@
+` Yang mana pun, sekarang rasanya seperti rumah orang lain, dan itu membuatku tidak tenang.@
+` Saat aku sedang memandang sekeliling ruang duduk, pelayan bercelemek itu membungkuk sekilas.
+\
+`"Saya sudah membawa Shiki-sama."@
+`"Kerja bagus.@ Kamu boleh kembali ke dapur, Kohaku."@
+`"Terima kasih."@
+` Rupanya nama pelayan itu Kohaku.@
+` Kohaku-san membungkuk kecil, seakan berpamitan, lalu meninggalkan ruang duduk.@
+` Tinggallah aku, dan[line=2]dua gadis yang tidak kukenali.
+\
+ld l,"tachi/aki_t01a",lshutter,400
+ld r,"tachi/his_t01",lshutter,400
+!w1000
+cl a,crossfade,400
+ld c,"tachi/aki_t01a",crossfade,400
+`"Sudah lama sekali, Nii-san,"@
+` kata gadis berambut hitam panjang dengan mata yang tajam.
+\
+` …… Seluruh proses berpikirku berhenti seketika.@
+` Pikiranku kosong, dan aku tidak bisa menemukan satu pun kata sapaan.@ Yang bisa kulakukan hanya mengangguk sambil bilang "Ya."@
+br
+` …… Kurasa mau bagaimana lagi.@
+` Akiha yang tidak kulihat selama delapan tahun ini bukanlah Akiha yang kuingat.@ Ia sudah sepenuhnya berubah menjadi nona muda keluarga bangsawan yang anggun.
+\
+`"Nii-san?"@
+` Gadis berambut hitam itu memiringkan kepala sedikit.@
+`"Ah… um."@
+` Menyedihkan, yang bisa kuucapkan cuma bunyi-bunyi yang terdengar bodoh.@
+` Pikiranku jungkir balik berusaha mengenali gadis di hadapanku sebagai Akiha, tapi sepertinya Akiha sudah mengenaliku sebagai kakaknya.
+\
+`"Anda tidak kelihatan sehat.@ Apakah Anda ingin beristirahat dulu sebelum kita bicara?"@
+` Akiha melemparkan lirikan tajam ke arahku.@
+` …… Apa cuma perasaanku ia kelihatan sedang tidak senang?
+\
+`"…… Tidak, aku tidak apa-apa.@ Aku cuma kaget melihat betapa berubahnya kamu, Akiha."@
+`"Orang memang berubah dalam kurun delapan tahun, Nii-san.@ Kita berada pada usia yang penuh perubahan[line=2]atau Nii-san mengira kita akan tetap seperti dulu selamanya?"@
+br
+` …… Apa ini?@ …… Aku bisa merasakan duri dalam kata-kata Akiha.
+\
+`"Tidak, kamu jelas sudah berubah, Akiha.@ Kamu jadi lebih cantik daripada dulu."@
+` Itu bukan rayuan.@ Itu yang benar-benar kurasakan.@
+br
+` [line=3]Lalu.@
+`"Memang.@ Tetapi Nii-san, sebaliknya, sama sekali tidak banyak berubah."@
+` Akiha menjawab dingin dengan mata terpejam.
+\
+`"……"@
+` …… Yah, aku datang dengan sudah siap menghadapi hal semacam ini.@
+` Persis seperti dugaanku.@ Sepertinya Akiha tidak berpandangan baik terhadapku.
+\
+`"Jika Nii-san merasa sehat, mari kita tuntaskan pembicaraan ini.@ Nii-san belum mendengar rincian mengapa dipanggil kembali ke sini, bukan?"@
+`"Aku tidak dengar apa-apa selain 'Kembalilah ke mansion' yang mendadak, walaupun aku tahu si tua itu meninggal dari koran."
+\
+` …… Kalau pimpinan sebuah perusahaan besar meninggal, sudah pasti masuk koran keuangan.@
+` Kabar kematian Tohno Makihisa sampai ke putranya, Tohno Shiki, lewat koran setelah pemakaman.@
+` Meskipun kerabatnya tidak memberitahunya, anak yang dicoret dari keluarga ini bisa tahu soal kematian ayahnya cukup dengan membeli koran seharga seratus yen.@
+` Mungkin sinis bagiku mengatakannya, tapi dunia memang sudah jadi tempat yang praktis.
+\
+ld c,"tachi/aki_t12a",crossfade,400
+`"…… Aku minta maaf.@ Salahkulah Nii-san tidak mendapat kabar tentang Ayah."@
+` Akiha menundukkan kepalanya dengan tenang.@
+`"Tidak apa-apa.@ Bagaimanapun, dia juga tidak akan hidup lagi kalau aku datang.@ Itu bukan sesuatu yang perlu kamu khawatirkan."@
+`"…… Aku minta maaf.@ Agak melegakan mendengar Nii-san berkata begitu."
+\
+` Wajah Akiha serius, tapi ini bukan topik yang terlalu kupedulikan.@
+` Pemakaman adalah upacara supaya mereka yang tidak bisa melepaskan perasaannya pada almarhum dapat mencapai keikhlasan semacam itu.@ Bagi orang sepertiku, yang sudah lama memutus perasaan semacam itu, tidak ada perlunya.
+\
+ld c,"tachi/aki_t01a",crossfade,400
+`"Memanggil Nii-san kembali ke sini adalah gagasanku.@ Aneh rasanya jika putra sulung keluarga Tohno dititipkan pada keluarga Arima selamanya.@
+ld c,"tachi/aki_t04a",crossfade,400
+` Sekarang setelah Ayah wafat, satu-satunya Tohno yang sedarah hanyalah Nii-san dan aku.@ Aku tidak tahu apa yang Ayah pikirkan ketika menitipkan Nii-san pada keluarga Arima, tetapi beliau sudah tidak ada, jadi Nii-san tidak perlu lagi tinggal bersama mereka.@ Itu sebabnya aku meminta Nii-san kembali ke sini."
+\
+`"…… Itu semua bagus, tapi aku kaget kamu bisa membuat para kerabat menyetujui ini.@ Bukannya justru mereka yang sejak awal punya ide menitipkanku pada keluarga Arima?"
+\
+`"Mungkin memang begitu, tetapi sekarang akulah kepala keluarga Tohno.@ Aku menolak setiap usulan dari para kerabat.@
+ld c,"tachi/aki_t01a",crossfade,400
+` Aku ingin Nii-san terus tinggal di sini, tetapi ini tempat yang memiliki aturan.@ Nii-san akan menghindari gaya hidup serampangan yang Nii-san jalani selama ini."
+\
+`"Haha.@ Sayangnya itu tidak akan terjadi, Akiha.@ Tidak mungkin sekarang aku kembali jadi tuan muda yang santun.@ Lagi pula aku tidak mau."@
+ld c,"tachi/aki_t02",crossfade,400
+`"Aku tidak akan meminta lebih, tetapi cobalah untuk[line=2]atau Nii-san mengatakan tidak sanggup melakukan apa yang sudah kulakukan?"@
+` Akiha melontarkan tatapan dingin kepadaku.@
+` Rasanya ia sedang menghantamku dengan dendamnya karena aku meninggalkannya di sini selama delapan tahun terakhir.
+\
+`"…… Baiklah.@ Aku mengerti.@ Akan kuusahakan sebaik mungkin."@
+` Akiha hanya menatapku, seakan tidak begitu percaya.
+\
+ld c,"tachi/aki_t01a",crossfade,400
+`"Nii-san tidak perlu berusaha, asalkan hasilnya ada."@
+` Sikapnya anggun, kata-katanya tanpa ampun.
+\
+`"Mari kembali ke pokok bahasan.@ Saat ini, hanya Nii-san dan aku yang tinggal di sini.@ Aku tidak suka terlalu banyak orang di sekitarku, jadi aku mengeluarkan semua orang."@
+`"Eh?@ Tunggu sebentar, Akiha.@ Kamu 'mengeluarkan semua orang'?"@
+`"Nii-san tentu tidak ingin berpapasan dengan salah satu kerabat kita di mansion, bukan?@ Aku sudah memberhentikan sebagian besar pelayan, tetapi jumlahnya cukup untuk Nii-san dan aku, jadi tidak ada masalah."
+\
+`"Tunggu, 'tidak ada masalah'?@ Kamu bakal diserang di rapat keluarga kalau berbuat begitu!"@
+ld c,"tachi/aki_t02",crossfade,400
+`"Oh, tolong diam.@ Daripada mansion ini dipenuhi orang, bukankah Nii-san akan merasa lebih santai jika hanya kita berdua di sini?"@
+` …… Ugh.@
+` Yah, memang benar aku akan merasa santai, tapi…
+\
+`"Tapi kamu baru saja jadi kepala keluarga, Akiha.@ Kalau kamu seenaknya menyalahgunakan kekuasaan seperti diktator, para kerabat tidak akan tinggal diam.@ Si tua saja tidak melawan pendapat mereka."@
+ld c,"tachi/aki_t01a",crossfade,400
+`"Memang.@ Itulah sebabnya Ayah menitipkan Nii-san pada keluarga Arima.@ Aku, sebaliknya, sudah membenci mereka sejak kecil.@ Aku tidak akan menoleransi rengekan mereka lagi."@
+`"'Tidak akan menoleransi'… dengar, Akiha[line=3]"
+\
+ld c,"tachi/aki_t21",crossfade,400
+`"Ahh, cukup!@ Dengarkan saja!@ Nii-san tidak perlu mengkhawatirkanku!@ Tolong, mulai sekarang khawatirkan saja hidup Nii-san sendiri.@ Sudah kelihatan bahwa ini akan sulit bagi Nii-san dalam banyak hal."@
+` Kata Akiha dengan cemberut, sambil sedikit membuang muka.
+\
+`"Nah, sekarang, jika ada yang tidak Nii-san pahami, tanyakan padanya[line=2]Hisui."@
+cl c,crossfade,400
+ld r,"tachi/his_t01",lshutter,800
+` Ia menoleh ke gadis yang berdiri di sisinya.@
+` Gadis yang dipanggil Hisui itu membungkuk tanpa ekspresi.@
+ld l,"tachi/aki_t04a",crossfade,400
+`"Ini Hisui.@ Mulai sekarang dia akan menjadi pelayan pribadi Nii-san.@ Bisa diterima?"@
+br
+` [line=8]Eh?@
+br
+`"Tunggu… pelayan pribadi?@ Maksudmu…?"@
+`"Dengan kata lain, dia pelayan Nii-san."@
+` Akiha menyatakannya, seakan itu sudah jelas.
+\
+` …… Sulit dipercaya.@
+` Serasi dengan gaya Barat rumah ini, gadis berpakaian pelayan itu berdiri di sana, seolah sudah sewajarnya begitu.@
+`"[line=2]Tunggu.@ Aku bukan anak kecil, tahu.@ Aku tidak butuh pelayan.@ Aku bisa mengurus diriku sendiri."@
+`"Apakah itu termasuk memasak dan mencuci?"@
+` Ugh.@
+` Akiha cukup jitu dalam menunjukkan hal-hal begini.
+\
+ld l,"tachi/aki_t01a",crossfade,400
+`"Bagaimanapun, sekarang setelah Nii-san kembali ke rumah ini, Nii-san akan mematuhi arahanku.@ Aku tidak tahu bagaimana Nii-san hidup di rumah keluarga Arima, tetapi sekarang Nii-san tinggal di rumah keluarga Tohno.@ Tolong terima semua yang diberikan kepada Nii-san."@
+`"Ugh…"@
+` Aku tidak bisa berkata apa-apa, dan mataku beralih ke Hisui.@
+` Seperti yang sudah diduga, ia hanya balas menatapku tanpa ekspresi seperti boneka.
+\
+`"Baiklah, Hisui.@ Tolong antarkan Nii-san ke kamarnya."@
+cl a,crossfade,400
+`"Baik, Nona."
+\
+` Hisui mendekatiku nyaris tanpa terasa kehadirannya, bagaikan bayangan.@
+`"Saya akan mengantar Anda ke kamar, Shiki-sama."@
+` Hisui berjalan menuju lobi.@
+` Sambil menghela napas, aku pun berjalan ke lobi.
+\
+bg #000000,lcartain,800
+bg "bg/bg_33c",lcartain,800
+` Kami memasuki lobi.@
+` Mansion ini terbagi menjadi sayap timur dan barat, dengan lobi di tengahnya.@
+` Lobi itu bagaikan tubuh seekor burung yang sayapnya adalah lorong-lorong yang memanjang diagonal ke timur dan barat.@ Tiap sayap kira-kira seukuran rumah sakit kecil.@
+` Aku ingat rumah ini dibangun simetris, jadi sayap timur dan barat punya denah yang sama.
+\
+`"Kamar Anda ke arah sini, Shiki-sama."@
+` Hisui menaiki tangga.@
+` Sepertinya kamarku ada di lantai dua.@
+br
+` …… Kalau dipikir-pikir, kamar para pelayan seharusnya ada di lantai satu sayap barat, jadi mungkin di situlah kamar Hisui dan Kohaku-san.
+\
+bg "bg/bg_46c",lcartain,800
+` Di luar, matahari sudah terbenam.@
+` Gadis berseragam pelayan itu menyusuri lorong panjang berpenerangan remang tanpa berkata apa-apa.@
+`"…… Rasanya seperti negeri ajaib."@
+` Tanpa sadar, pikiranku terlontar keluar.@
+ld c,"tachi/his_t01",crossfade,400
+`"Anda mengatakan sesuatu, Shiki-sama?"@
+` Hisui berhenti dan menoleh kepadaku.
+\
+`"Tidak, aku cuma bicara sendiri.@ Jangan dipikirkan."@
+`"………"@
+` Setelah menatapku, Hisui membungkuk dan mulai berjalan lagi.
+\
+bg #000000,lcartain,800
+bg "bg/bg_40c",lcartain,800
+`"……"@
+` Kurasa inilah yang disebut 'kehabisan kata-kata'.@
+` Kamar tempat Hisui mengantarku bukan kamar yang dibuat untuk ditinggali seorang anak SMA biasa.
+\
+`"…… Ini kamarku?"@
+ld c,"tachi/his_t01",crossfade,400
+`"Ya.@ Jika Anda tidak berkenan, saya bisa menyiapkan kamar lain untuk Anda."@
+`"Tidak, mana mungkin aku tidak berkenan.@ Ini[line=2]"@
+br
+` Cuma agak[line=2]tidak, benar-benar terlalu mewah buatku.@
+br
+`"Shiki-sama?"@
+`"[line=3]Tidak apa-apa.@ Dengan senang hati kupakai kamar ini."
+\
+`"Ya.@ Kamar ini tidak disentuh sejak delapan tahun yang lalu, jadi saya rasa Anda tidak akan menemukan sesuatu yang kurang memuaskan."@
+`"[line=2]?"@
+br
+` Ada yang agak aneh dengan cara Hisui mengatakannya.@
+` Seakan-akan ia menyiratkan bahwa ini dulu kamarku.@
+`"…… Hei.@ Jangan-jangan ini kamar lamaku?"@
+ld c,"tachi/his_t08",crossfade,400
+`"Begitulah yang diberitahukan kepada saya.@ Apakah saya keliru?"@
+` Hisui memiringkan kepalanya sedikit.@
+cl c,crossfade,400
+` …… Aku merasa lega.@
+` Ternyata gadis ini bisa juga menunjukkan emosi.
+\
+`"…… Yah, mungkin saja, setelah kamu bilang begitu.@ Aku memang samar-samar ingat, jadi pasti begitu."@
+br
+` Aku sama sekali tidak merasakan sesuatu yang akrab dari tempat ini, tapi kurasa memang begitu setelah meninggalkan suatu tempat selama delapan tahun.@
+br
+`"Tapi aku tidak bisa merasa betah di sini.@ Sampai tadi pagi aku tinggal di kamar seluas enam setengah tatami.@ Rasanya seperti menginap di hotel kelas atas."@
+ld c,"tachi/his_t01",crossfade,400
+`"Saya mengerti perasaan Anda, tetapi mohon berusahalah membiasakan diri.@ Mulai hari ini, Anda adalah putra sulung keluarga Tohno, Shiki-sama."
+\
+`"Kamu benar.@ Aku harus berusaha supaya paling tidak dari luar kelihatan seperti itu."@
+` Dengan bunyi bruk, kutaruh tasku di meja dan kuregangkan punggung.@
+br
+` [line=3]Aku merasa agak tertekan dengan semua yang terjadi sejauh ini, tapi kurasa aku tidak punya pilihan selain menyesuaikan diri mulai hari ini.
+\
+`"Shiki-sama, semua barang Anda sudah dibawa kemari.@ Apakah ada lagi yang Anda perlukan?"@
+`"[line=3]Tidak, tidak juga.@ Kenapa tanya?"@
+`"…… Barang yang dikirim sangat sedikit.@ Jika ada yang Anda perlukan, saya bisa menyiapkannya, jadi jangan sungkan untuk meminta."
+\
+`"…… Begitu.@ Tidak, untuk saat ini aku tidak butuh apa-apa lagi.@ Sejak awal barangku memang tidak banyak.@ Barangku cuma tas ini, kacamata ini, dan…"@
+br
+` Buku pelajaran di dalam tasku, dan pita putih yang pemiliknya tak diketahui itu.@ Cuma itu[line=4]
+\
+`"Pokoknya, kamu tidak usah khawatir soal barang.@ Kamar mewah ini sudah lebih dari cukup buatku."@
+`"…… Baiklah.@ Kalau begitu, saya akan datang memanggil Anda satu jam lagi."@
+`"Satu jam?@ Untuk makan malam, maksudmu?"@
+`"Ya.@ Silakan bersantai sampai saat itu."@
+br
+` Seperti yang sudah diduga, Hisui mengatakan semuanya dengan wajah tanpa ekspresi.@
+` …… Tapi sekalipun ia menyuruhku bersantai, bagaimana caranya aku bisa begitu di sini?
+\
+` Jam menunjukkan pukul enam.@
+` Biasanya jam segini aku sedang menonton TV di ruang keluarga, tapi aku sangat meragukan apakah ada benda semacam itu di mansion ini.
+\
+`"Hisui.@ Aku tahu ini hal sepele untuk ditanyakan, tapi apa di mansion ini ada televisi?"@
+`"Televisi…?"@
+` Mata Hisui menyipit sedikit.@
+` …… Aku tahu akulah yang bertanya, tapi itu benar-benar pertanyaan bodoh.@
+` Rasanya ada yang salah dengan menanyakan keberadaan TV di mansion mewah seperti ini.
+\
+` Hisui memasang wajah bingung yang jarang-jarang, dan menatap ke awang-awang.@
+ld c,"tachi/his_t08",crossfade,400
+`"…… Di ruang duduk tidak ada televisi.@ Sebagian tamu memang menggunakannya, tetapi ketika mereka pergi, mereka mengemasnya bersama barang-barang mereka dan membawanya pulang, jadi saya rasa tidak ada yang tersisa."
+\
+`"Tunggu.@ Tamu?@ Seperti siapa?@ Berapa lama?"@
+ld c,"tachi/his_t01",crossfade,400
+`"Kerabat.@ Putra sulung Kugamine-sama dari salah satu cabang keluarga, putri ketiga Touzaki-sama beserta tunangannya, dan putra sulung Kishima-sama datang menginap hampir tiga tahun."@
+`"…… Tiga tahun, ya?@ Hisui, yang begitu namanya benalu, bukan tamu."@
+` Hisui tidak menjawab.@
+` Seperti apa pun orang-orang benalu ini, tampaknya pelayan tidak boleh berkata buruk tentang mereka.
+\
+` Yah, pokoknya, sepertinya para kerabat itu membawa datang, dan membawa pulang, barang mereka sendiri.@
+` Si tua membenci produk budaya modern, menganggap semuanya vulgar.@ Tidak mungkin ia mau menonton TV.@ Akiha, yang dididiknya selama delapan tahun terakhir, mungkin juga sama.
+\
+`"[line=2]Yah, aku juga tidak akan mati tanpanya."@
+` Hisui diam.@
+` …… Layaknya contoh sempurna seorang pelayan, Hisui tidak mengatakan apa pun kecuali ditanya langsung.@
+` Tentu saja, ini agak membuatku murung.@
+` Aku ingin entah bagaimana membuat wajah tanpa ekspresi itu tersenyum, tapi sepertinya mustahil dengan usaha setengah-setengah.
+\
+`"Oh, di lantai satu sayap barat ada perpustakaan, kan?@ Mungkin nanti aku cari bacaan kalau ada waktu luang."@
+` Hisui tidak menjawab.@
+` Ia cuma berdiri di ambang pintu.@ Aku bahkan tidak bisa menebak ke mana ia melihat.
+\
+`"[line=3]Hisui?"@
+` Hisui tidak berkata sepatah pun.@
+` Tiba-tiba, ia menatap lurus ke arahku.@
+br
+`"Saya rasa ada satu di kamar Nee-san."@
+br
+`"Hah?"@
+` Aku sama sekali tidak mengerti apa yang ia bicarakan.@
+`"…… Eh… ada satu apa?"@
+`"Televisi.@ Saya ingat pernah melihat satu di kamar Nee-san."@
+` Kata Hisui, seakan mengingat sesuatu dari bertahun-tahun silam.
+\
+`"Tunggu.@ Nee-san?@ Jangan bilang maksudmu Kohaku-san?"@
+`"Ya.@ Saat ini, yang bekerja di mansion ini hanya Nee-san dan saya."@
+` Setelah ia menyebutkannya, mereka memang mirip.@ Aku cuma tidak bisa menghubungkan mereka sebagai kakak beradik karena Kohaku-san selalu tersenyum hangat, sedangkan Hisui selalu tanpa ekspresi.@
+`"Begitu.@ Kohaku-san memang kelihatan seperti tipe orang yang suka menonton acara variety show."@
+` Tapi aku enggan pergi ke kamar Kohaku-san untuk bilang, "Numpang nonton TV."
+\
+`"Maaf, lupakan saja aku pernah bertanya.@ Lagi pula, mulai sekarang aku tinggal di sini, jadi aku harus mengikuti aturan mansion."@
+` Entah komentar sinis macam apa yang akan kuterima dari Akiha kalau aku mulai menonton televisi.@
+` Sepertinya mulai sekarang aku akan menjalani kehidupan pelajar tekun yang pantas bagi anggota keluarga Tohno.
+\
+`"Baiklah.@ Aku akan di kamar sampai makan malam, jadi datang saja memanggilku kalau sudah waktunya.@ Kamu ada pekerjaan lain, kan, Hisui?"@
+` Hisui mengangguk mengiyakan, lalu berbalik.@
+cl c,lshutter,800
+` Sambil membuka pintu tanpa suara, ia meninggalkan kamar.
+\
+bg #000000,crossfade,800
+playstop
+!w1000

@@ -1,0 +1,20 @@
+playstop
+wavestop
+bg #000000,lcartain,800
+bg "bg/bg_50",lcartain,800
+` Kuputuskan makan di kantin yang ribut dan penuh murid seperti biasa.@
+br
+` Entah kenapa, udon dan soba di sekolah kami lebih enak daripada menu paketnya, jadi tentu saja kuputuskan makan udon.
+\
+` Sambil duduk di meja, aku memakan tanuki udonku.@
+` TV di kantin sedang menayangkan berita.@
+` TV itu dipasang supaya murid bisa menonton rekaman berita pagi saat istirahat siang.
+\
+` Berita sedang menayangkan liputan khusus tentang pembunuhan berantai.@
+` Sudah sebulan penuh sejak pembunuhan itu dimulai, tapi belum ada seorang pun yang tahu siapa pembunuhnya.@
+` Ia iblis pembunuh tak dikenal, tidak meninggalkan jejak dan bertindak tanpa motif.@
+` Identitasnya masih misteri, padahal di kota kecil kita saja sudah ada delapan pembunuhan.@
+` Sungguh sangat menakutkan, kata pembaca berita.
+\
+bg #000000,crossfade,800
+!w2000

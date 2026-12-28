@@ -1,0 +1,89 @@
+play "*3"
+bg "bg/bg_09b",notrans,0
+ld c,"tachi/cel_t08",crossfade,400
+`"Eh?@ Ah, um, aku cuma agak kaget melihat betapa tenangnya kamu menghadapi semua ini, Tohno-kun."@
+`"Masa?@ Yah, keluargaku ketat, jadi aku sudah terbiasa dengan hal begini.@ Yang lebih penting, bukannya Senpai ada yang ingin dibicarakan denganku?"@
+`"Ada.@ Lanjutan obrolan kita saat makan siang."@
+`"…… Obrolan saat makan siang… maksud Senpai soal keluargaku?"@
+` Senpai mengangguk mengiyakan.
+\
+ld c,"tachi/cel_t02",crossfade,400
+`"Kalau kamu tidak keberatan, aku ingin mendengar lebih banyak.@ Aku penasaran karena kita berhenti di tengah jalan."@
+`"…… Bukannya aku keberatan, tapi cerita soal keluargaku tidak begitu menarik.@ Cuma buang-buang waktu."@
+ld c,"tachi/cel_t03",crossfade,400
+`"Aku tidak masalah kalau tidak menarik, aku cuma ingin mendengarnya."@
+`"…… Hmm, Senpai memang nyentrik, ya."@
+`"Mungkin saja," Senpai tertawa.
+\
+playstop
+ld c,"tachi/cel_t01a",crossfade,400
+play "*2"
+`"Baiklah.@ Kita lanjutkan yang tadi.@ Kamu bilang kamu pindah ke rumahmu.@ Maksudnya bagaimana?"@
+` Senpai bertanya, penuh rasa ingin tahu.@
+` …… Yah, obrolan siang tadi pasti terdengar sepotong-sepotong bagi Senpai, karena ia tidak tahu keadaannya sama sekali.
+\
+`"[line=3]Coba kupikir.@ Pada dasarnya, aku ini orang yang sudah dicoret dari keluarga.@
+` Aku terluka parah setelah terlibat kecelakaan lalu lintas waktu berumur sembilan tahun.@
+` Lukanya sendiri entah bagaimana sembuh, tapi setelah itu, aku gampang ambruk karena anemia dan memuntahkan makananku.@ Itu sebabnya aku dititipkan pada kerabatku, keluarga Arima, selama masa pemulihan."@
+ld c,"tachi/cel_t07a",crossfade,400
+`"Eh, jadi dengan kata lain, keluarga Arima adalah orang tua yang membesarkanmu sejak umur sembilan tahun, ya?"
+\
+`"Betul.@ Aku tahu si tua itu membenciku entah kenapa, dan sekali aku dititipkan pada keluarga Arima, aku takkan pernah pulang ke rumah…… pulang ke mansion Tohno, maksudku.@ Makanya, yah, kupikir aku akan terus saja hidup sebagai anak keluarga Arima selamanya.@
+` Begitulah pikirku, tapi belum lama ini si tua itu mati.@ Saat itulah mereka menyuruhku kembali ke mansion, karena si tua sudah tidak ada, dan akhirnya aku setuju."@
+br
+` [line=3]Dan itu, kurang lebih, keadaan rumah tanggaku.@
+br
+` Begitulah kuakhiri ceritaku.@
+` Ciel-senpai mengangguk kecil tanpa bersuara.
+\
+`"…… Boleh aku tanya satu hal saja?"@
+`"Hm?@ Boleh, kalau bisa kujawab.@ Silakan."@
+`"…… Baiklah, aku tanya.@ Apa kamu tidak suka keluargamu yang sebelumnya?"@
+br
+` Keluargaku yang sebelumnya[line=3]keluarga Arima yang membesarkanku sebagai orang tuaku?@
+` Ibu dan ayah yang bukan orang tua kandungku,
+` dan bangunan asing yang tanpa keraguan adalah rumah orang lain.@
+` Tapi terlepas sama sekali dari itu[line=3]
+\
+`"Tidak, aku menyukai mereka.@ Mereka orang-orang yang tidak peduli bahwa aku tidak punya hubungan darah dengan mereka.@ Mereka begitu hangat padaku sampai aku merasa tidak enak karena murung sendirian.@ Dan bahwa mereka menyayangiku apa pun yang terjadi…… menurutku itu bukan hal buruk."@
+` [line=3]Aku disayangi oleh orang-orang ini.@
+br
+` Itu sebabnya, secepatnya, sehari lebih cepat pun tak apa,
+` aku harus benar-benar menjadi keluarga bagi mereka[line=3]
+\
+` Kata-kata itu kuucapkan pada diriku sendiri sejak kecil.@
+` …… Sejak dulu, dulu sekali.@
+` Berulang-ulang aku bersumpah, sampai nyaris pingsan rasanya.
+\
+`"…… Um, persis seperti kata Arihiko, aku tidak punya satu pun keluhan soal keluarga Arima.@
+` Mereka memperlakukanku dengan baik, dan kurasa aku juga membalas kasih sayang mereka.@
+` Di antara kami, sekalipun aku tahu kami cuma bermain keluarga-keluargaan, sekalipun itu semua cuma sandiwara, aku tidak merasakan sakit apa pun."@
+` Tidak, malah aku bahagia.@
+` Boleh dibilang, aku menganggap pasangan Arima dan aku sebagai keluarga inti yang ideal.
+\
+`"[line=3]Tapi ternyata tidak bisa, ya?"@
+`"…… Iya.@ Terlepas dari semuanya, ada garis yang tidak bisa kulewati.@ 'Ini bukan keluargamu yang sebenarnya……' Apa pun yang kulakukan, aku tidak bisa mengusir kata-kata itu dari kepalaku.@
+` Aku tahu seharusnya kuabaikan saja, tapi aku tidak bisa.@
+` Entah bisa disebut pengalaman masa kecil atau tidak, tapi itu sudah menjadi semacam kutukan bagiku.@ Entah bagaimana, di mana pun aku berada, aku merasa seperti orang asing bagi keluargaku."@
+ld c,"tachi/cel_t09",crossfade,400
+` Senpai terdiam.@
+` Menghindari tatapanku, ia mengerutkan bahu seakan merasa bersalah.
+\
+`"Tuh, kan?@ Ternyata membosankan, kan?@ Makanya kubilang cuma buang-buang waktu."@
+ld c,"tachi/cel_t03",crossfade,400
+`"Tidak, itu tidak benar.@ Itu cerita yang sangat berarti."@
+` Senpai memaksakan senyum untuk mencairkan suasana.@
+ld c,"tachi/cel_t02",crossfade,400
+`"Tapi agak mengejutkan, soalnya aku mengira kamu orang yang santai."
+\
+`"Hmm…… yah, pada dasarnya aku memang cukup santai.@ Menikmati masa sekarang sebisa mungkin itu falsafah hidupku.@ Orang lebih bahagia menikmati apa yang akan datang daripada memikirkan yang sudah lewat, kan?"@
+` Yah, sebenarnya itu pendapat yang kuwarisi dari Arihiko.@
+ld c,"tachi/cel_t04",crossfade,400
+`"Menikmati apa yang akan datang?@ Kedengarannya bagus."@
+` Senpai menyeruput tehnya dengan senyum yang sangat lembut.@
+cl a,lshutter,400
+` Aku mengikuti contoh Senpai dan menempelkan bibir ke cangkir.@
+` Dengan satu seruputan, teh yang pahit mengalir membasahi tenggorokanku dengan sedikit saja rasa manis.
+\
+bg #000000,lcartain,800
+playstop

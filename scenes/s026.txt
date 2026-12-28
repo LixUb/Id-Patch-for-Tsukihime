@@ -1,0 +1,85 @@
+bg #000000,lcartain,800
+play "*3"
+!w500
+bg "bg/bg_50",lcartain,800
+` Kantin penuh sesak, seperti biasa.@ Antrean panjang orang yang menunggu pesanan sudah terbentuk.@
+` Sambil melirik para siswa yang memegang kupon makan, aku duduk di meja Arihiko.
+\
+`"Jadi, Arihiko, siapa tamu spesial ini?"@
+`"Emm… aneh.@ Kami janjian ketemu di kantin sini.@ Tunggu, biar kucek dulu."@
+` Arihiko berlari pergi, meninggalkan kare udonnya.@
+`"……"@
+` Pilihanku chikara udon.@
+` Semoga dia kembali sebelum mienya jadi tidak enak.
+\
+bg #000000,lshutter,800
+!w500
+bg "bg/bg_50",lcartain,800
+ld c,"tachi/ari_t03",lshutter,800
+`"Percuma.@ Sepertinya Senpai pergi entah ke mana."@
+`"Hmm?@ Tamumu itu senpai?"@
+`"Iya, cewek yang keren banget.@ Sudah beberapa hari ini kudekati, dan akhirnya dia mau diajak makan siang bareng.@ Katanya hari ini ada orang yang ingin dia beri ucapan terima kasih, jadi dia keliling sekolah mencari orang itu."@
+` *hah*@
+`"…… Sepertinya dia orang yang sibuk."@
+`"Iya.@ Dia agak mirip mobil Penny Racers itu."@
+` Dengan raut kecewa, Arihiko membelah sumpitnya.
+\
+`"Yah, mau bagaimana lagi.@ Pokoknya, itadakimasu."@
+`"Ya, itadakimasu."@
+cl c,crossfade,400
+` Kami mulai menyeruput udon kami.@
+br
+!w1000
+` …… Sebenarnya Penny Racers itu apa, sih?
+\
+bg #000000,lshutter,400
+bg "bg/bg_50",lshutter,400
+`"Jadi, apa alasan sebenarnya?"@
+ld c,"tachi/ari_t04",crossfade,400
+`"Hah?@ Maksudnya?"@
+`"Alasan kamu datang pagi tadi.@ Kamu bukan tipe orang yang datang pagi ke sekolah cuma karena bangun pagi, Arihiko-kun."@
+` Aku menginterogasi Arihiko sambil duduk di sebelahnya, memakan chikara udonku.@
+`"Hmmm."@
+` Arihiko menjawab asal sambil terus menyeruput kuahnya.@
+`"Hari ini kamu pulang ke rumah aslimu, Tohno?"@
+`"Iya… tunggu, apa aku sudah pernah cerita soal itu?"@
+`"Nggak.@ Aku cuma dengar dari Pak Guru."@
+` Arihiko terus melahap kare udonnya tanpa melirik ke arahku.
+\
+`"Kupikir, 'Jangan-jangan Tohno bakal depresi berat!' jadi kuputuskan untuk mengecek."@
+`"…… Begitu.@ Lalu, kesimpulanmu?"@
+`"Lumayan mengecewakan.@ Nggak sepadan sama bangun paginya."@
+cl c,crossfade,400
+`"Kamu benar-benar kebanyakan waktu luang, Arihiko," simpulku, sambil menggigit mochi putih di chikara udonku.@
+` …… Begitulah orangnya Arihiko.@
+` Hari ini adalah hari aku kembali ke rumah keluarga kandungku, pulang dari rumah keluarga angkat yang membesarkanku.@
+` Arihiko pasti mendengarnya entah dari mana, lalu datang pagi ke sekolah karena mengkhawatirkanku.
+\
+`"…… Arihiko, kurasa penampilanmu merugikanmu.@ Dalamnya kamu itu benar-benar perasa."@
+ld c,"tachi/ari_t02",crossfade,400
+`"Heh, heh… Kalau Tohno yang selalu murung itu yang bilang begitu, mungkin aku ini memang asli."@
+` Arihiko menyeruput mienya dengan berisik.@
+ld c,"tachi/ari_t01",crossfade,400
+`"Jadi, bro, sebenarnya ada apa?"@
+`"Maksudmu?"@
+`"Kamu tinggal sama keluarga Arima sejak SD, kan?@ Sudah delapan tahun.@ Ayahmu praktis sudah mencoretmu dari keluarga.@ Kenapa tiba-tiba sekarang memanggilmu pulang?"
+\
+`"Dia tidak 'mencoretku'.@ Dia cuma mengusirku dari rumah, entah bagaimana."@
+`"Tohno-kun, kalau ada keluarga yang mengusir anaknya dari rumah 'entah bagaimana', itu bukan tragedi, itu komedi.@ Tapi saking membosankannya, lucu pun tidak."@
+` Arihiko merentangkan tangan dan mengangkat bahu.@
+` Tidak mau serius, sama sekali, adalah salah satu sifat Arihiko yang gampang dipahami.@
+`"…… Iya, kurasa kamu benar.@ Kalau diusir dari rumah, yang bisa dilakukan memang cuma tertawa."
+\
+`"Terus dia bilang kalimat klise semacam, 'Jangan pernah injakkan kaki di rumah ini lagi!' atau apalah, kan?@ Itu yang orang sebut dicoret dari keluarga.@ Kalau dipikir-pikir, aku belum pernah dengar kenapa kamu dicoret."@
+`"……"@
+` …… Entahlah.@
+` Aku juga ingin tahu itu.@
+`"Yah, kalau nggak mau cerita, nggak usah."@
+cl c,crossfade,400
+` Sambil memegang mangkuknya dengan dua tangan, Arihiko menghabiskan sisa kuah kare panasnya.@
+` Waktu istirahat siang singkat.@
+` Mengikuti Arihiko, aku memutuskan untuk cepat-cepat menghabiskan chikara udonku.
+\
+bg #000000,crossfade,800
+playstop
+!w1000

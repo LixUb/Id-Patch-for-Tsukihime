@@ -1,0 +1,74 @@
+playstop
+waveloop se_11
+bg "bg/bg_40d",notrans,0
+` Lolongan itu terus berlanjut.@
+` Mana mungkin bisa tidur begini.@
+` …… Aku tidak bisa tidur, tapi itu wajar saja.@
+`"…… Aku ngantuk, jadi biar saja."@
+` Kutarik seprai menyelimuti diri, lalu berbaring lurus di tempat tidur.@
+` Anggap saja lolongan itu bunyi biasa, seperti mobil lewat di jalan.
+\
+` *hah*@
+` Hari ini hari yang sangat panjang.@
+` Batinku lelah karena makan malam di mansion yang asing ini dan obrolan dengan Akiha serta yang lain.@ Setelah semua itu, lolongan itu cuma suara latar.@
+` Kupejamkan mata dan aku pun terlelap dengan tenang.
+\
+bg #000000,crossfade,800
+!w3000
+wave se_09
+bg "bg/bg_40d",crossfade,400
+`"[line=3]Nng."@
+` Rasanya barusan aku mendengar sesuatu.@
+` Setengah sadar, kulihat jam.@ Pukul dua lewat sedikit.@
+` …… Sudah sekitar dua jam sejak aku mendengar lolongan anjing.@
+` Lolongannya sudah berhenti.@
+` Mansion begitu sunyi, sampai detak jam terdengar dalam keheningan.
+\
+wave se_08
+`"[line=6]?"@
+` Kudengar lagi.@
+` …… Di dalam mansion… dari lobi?@
+`"[line=5]Jangan-jangan pencuri?"@
+` Bukan tidak mungkin.@
+` Isi mansion ini nilainya luar biasa mahal.@ Ditambah lagi, tidak ada siapa-siapa di sini selain Kohaku-san, Hisui, Akiha, dan aku, jadi sangat tidak aman.@
+`"……"@
+` Aku turun dari tempat tidur, lalu menyelinap keluar kamar tanpa suara.
+\
+bg #000000,lcartain,800
+play "*6"
+bg "bg/bg_46c",lcartain,800
+` Kalau itu pencuri, Akiha dan yang lain dalam bahaya, jadi tidak bisa kubiarkan.@
+` Aku cuma akan mengintip ke lobi dari lantai dua; mestinya cukup aman.
+\
+bg #000000,lcartain,800
+bg "bg/bg_33d",lcartain,800
+` Tidak ada yang aneh di sana.@
+wave se_08
+`"…… !"@
+` Tidak, ada orang.@
+` Sosok yang masuk dari pintu depan dan menyeberangi lobi dengan langkah goyah tak menentu itu[line=3]
+br
+ld c,"tachi/aki_t19b",crossfade,800
+cl a,crossfade,800
+`"Aki… ha?"@
+` Ia tidak menuju kamarnya di lantai dua, melainkan ke lantai satu sayap barat.@
+` Yang ada di sana cuma kamar Kohaku-san dan kamar si tua.
+\
+`"…… Sedang apa dia malam-malam begini?"@
+` Mau bergumam sebanyak apa pun, aku tidak akan mendapat jawaban.@
+` Setelah memandangi lobi beberapa lama, kuputuskan kembali ke kamar.
+\
+bg #000000,lcartain,800
+playstop
+bg "bg/bg_40d",lcartain,800
+` …… Yah, mungkin ada yang harus dia kerjakan, atau dia pergi menemui Kohaku-san.@
+` Tidak enak rasanya mengendap-endap memperhatikannya, dan aku tidak mau menanyai semua yang ia lakukan.@
+`"…… Tidur, tidur.@ Besok sekolah."@
+` Aku membenamkan diri di tempat tidur dan memejamkan mata.@
+br
+bg #000000,crossfade,800
+` [line=3]Saat mulai terlelap,
+br
+` pikiranku terus kembali ke sosok Akiha bermata kosong di lobi itu… dan betapa ada yang terasa tidak beres.
+\
+!w3000

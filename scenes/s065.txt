@@ -1,0 +1,459 @@
+playstop
+wavestop
+bg "bg/bg_06a",crossfade,800
+` Jam pelajaran kelima.@
+` Mengantuk mendengarkan pelajaran sastra klasik, pandanganku melayang ke luar jendela.@
+br
+` [line=4]Dan,
+br
+` seekor gagak bertengger di beranda kelas.
+\
+`"[line=5]"@
+` Bukan gagak biru semalam, cuma gagak hitam biasa.@
+` Dengan mata hitamnya, gagak itu menatap ke dalam kelas lewat kaca jendela.@
+` Memang tidak biasa ada burung bertengger di situ, tapi bukan berarti itu kejadian besar.
+\
+bg #ffffff,crossfade,400
+bg "bg/bg_06a",crossfade,800
+wave se_01
+`"Ah[line=4]"@
+` Tiba-tiba, itu menyerangku.@
+` Penglihatanku perlahan memutih sementara keseimbanganku kacau.
+\
+bg #ffffff,crossfade,400
+bg "bg/bg_06a",crossfade,800
+`"[line=3]"@
+` Pandanganku berayun.@
+` Rasanya ada sesuatu yang menumpuk di belakang kepalaku, dan otakku terasa berat.
+\
+`"…… Gawat."@
+` Aku kenal rasa ini.@ Ini tanda awal serangan anemia.@
+` Darah yang menumpuk di pembuluh otakku membentuk gumpalan hitam dan berkecipak di dalam kepalaku, membuat pandanganku menggelap.@
+br
+` Kalau harus menggambarkannya, rasanya seperti kegelapan mendorong dari otakku ke luar, menuju mataku.
+\
+bg #ffffff,crossfade,400
+bg "bg/bg_06a",crossfade,800
+bg #000000,crossfade,1500
+` [line=3]Ini buruk… Biasanya aku tidak ambruk di tengah pelajaran, tapi…@
+br
+` Meraba-raba di dunia yang gelap, aku mencari tumpuan pada mejaku.@
+br
+` Itu pun percuma…
+` Jemariku tidak bertenaga.@
+` Yang bisa kulakukan sekarang cuma jatuh ke lantai[line=3]
+\
+!w1000
+bg "bg/bg_06a",notrans,0
+play "*3"
+`"Permisi, Sensei."@
+br
+` [line=3]Dan,
+br
+` sesuatu memukul punggungku dengan kasar.
+\
+ld r,"tachi/ari_t04",notrans,0
+`"Tohno kelihatan parah, jadi saya mau bawa dia ke UKS."@
+`"[line=4]Arihiko."@
+br
+` Entah sejak kapan, Arihiko sudah menghampiriku.@
+br
+`"Kamu benar-benar tidak enak badan, Tohno?"@
+` Kudengar suara guru dari mimbarnya.
+\
+`"Tidak, saya rasa saya akan baik-baik sa[line=3]"@
+ld r,"tachi/ari_t01",crossfade,400
+`"Waduh, dia sudah linglung banget.@ Bukannya lebih baik dia pulang cepat?"@
+br
+` …… Arihiko melontarkan pernyataan kurang ajar itu keras-keras.
+\
+`"Begitu.@ Kalau kamu yang bilang, Inui, berarti tidak salah lagi.@ Saya sudah dengar soal kesehatan Tohno dari Kunifuji-sensei.@ Tohno, kalau kamu tidak sehat, kamu boleh istirahat di UKS atau pulang cepat."@
+` …… Ya ampun.@ Aku tidak tahu ada apa dengan beliau.@
+br
+` Sepertinya guru sastra klasik itu percaya penuh pada ucapan Arihiko.
+\
+ld r,"tachi/ari_t04",crossfade,400
+`"Ayo, sekarang kamu boleh pergi.@ Mukamu pucat dan segala macam, tapi nggak bakal ada yang tahu kamu nggak enak badan kalau kamu nggak bilang, tahu."@
+` Arihiko memukul punggungku dengan gusar.@
+`"…… Kalau begitu saya pulang cepat, Sensei."@
+` Guru sastra klasik itu mengangguk khidmat.
+\
+`"…… Maaf sudah membuatmu khawatir, Arihiko."@
+ld r,"tachi/ari_t01",crossfade,400
+`"Nggak usah dipikirin.@ Kita sudah nempel terus sejak SMP; aku bisa tahu kalau kamu mau ambruk gara-gara anemia."@
+cl r,crossfade,400
+` Arihiko berjalan kembali ke tempat duduknya.@
+` Mengucapkan terima kasih lewat tatapan, kuseret tubuhku yang seberat timah keluar kelas.
+\
+bg #000000,lcartain,1500
+bg "bg/bg_01a",lcartain,1500
+` [line=3]Aku meninggalkan sekolah.@
+` Lebih baik kalau aku berbaring di UKS, tapi jam segini, sekolah sudah usai saat aku bangun nanti.@
+` Karena itu, kuputuskan lebih baik berbaring di mansion saja, sekalipun harus memaksakan diri.
+\
+`"…… Fiuh.@ Kurasa sudah agak baikan."@
+` Kuhirup udara luar dan merasa sedikit segar.@
+br
+` …… Ya ampun.@ Aku heran dengan tubuhku sendiri.
+\
+` Delapan tahun lalu.@
+` Harga untuk pulih dari luka yang nyaris mematikan itu adalah jadi gampang terserang anemia mendadak.@
+br
+` Waktu baru keluar rumah sakit, itu terjadi paling tidak sekali sehari.@ Ambruk karena pusing menjadi rutinitas harianku.
+\
+` Setelah beberapa waktu, mungkin karena tubuhku sudah tumbuh, pusing dan anemia yang mendadak itu makin jarang.@
+` Tapi sesekali, masih ada yang memicu serangan pusing, dan aku masih suka kehilangan kesadaran.@
+` Hari ini aku beruntung Arihiko menangkapku.@ Biasanya, aku berakhir pingsan di lantai.
+\
+` *hah*@
+` Sambil menarik napas pelan dan dalam, kuisi paru-paruku dengan udara segar.@
+` Bisa kurasakan darah yang menggenang di pusat kepalaku mulai berpusar lagi, jadi aku beranjak menjauhi sekolah.
+\
+bg #000000,lcartain,800
+bg "bg/bg_25a",lcartain,800
+` Aku berbelok ke jalan utama.@
+` Begitu lewat sini dan keluar dari kawasan permukiman, tinggal jalan lurus ke mansion Tohno.@
+bg #ffffff,crossfade,800
+bg "bg/bg_25a",crossfade,800
+br
+`"[line=2]Agh."@
+` …… Gawat.@
+` Sepertinya aku belum pulih benar.@
+` Saat menempelkan tangan ke dahi, aku sadar suhunya lebih panas dari biasanya.
+\
+`"……"@
+` Tidak ada gunanya memaksakan diri sampai ambruk di pinggir jalan.@
+`"[line=3]Mau bagaimana lagi."@
+` Muak pada diri sendiri, aku bersandar pada pagar pembatas jalan.@
+` Aku akan istirahat sebentar sampai tenang.
+\
+bg #000000,lshutter,800
+bg "bg/bg_25a",lshutter,800
+playstop
+` …… Tidak banyak yang bisa kulakukan, jadi aku cuma memandangi jalanan dengan kosong.@
+br
+` Baru lewat tengah hari di hari kerja, tapi jalanan penuh orang lalu-lalang.@
+` Kerumunan orang berjalan.@
+` Orang-orang tanpa nama dan tanpa kepribadian berjalan lurus, bahkan tanpa melirik orang yang berjalan di samping mereka.@
+` Meskipun begitu banyak orang berkumpul di kerumunan ini, di ruang yang sama ini, mereka hanya melihat satu hal.
+\
+` Setiap orang adalah tokoh utamanya sendiri, jadi mereka menjalani hari hanya dari sudut pandang itu.@
+` Maka, tanpa benar-benar berinteraksi dengan siapa pun, mereka mengakhiri hari masing-masing sendirian.@
+br
+` [line=3]Bisa dibilang, itu hal yang sangat sepi.@
+`"……"@
+br
+` Aku mulai memikirkan hal-hal muram, mungkin akibat demamku.
+\
+`"[line=3]Sebaiknya aku pulang sekarang."@
+` Aku merasa lebih tenang, dan yang kulakukan di sini cuma membuang waktu dengan pikiran tak berguna.@
+` Bangkit dari pagar pembatas, aku melanjutkan perjalanan pulang ke mansion supaya bisa beristirahat.@
+br
+br
+br
+!w1000
+` [line=3]Sampai, aku melihatnya.
+\
+bg #000000,crossfade,800
+bg "event/ark_e01",crossfade,800
+wave se_01
+` Sambil lalu.@
+` Aku cuma melayangkan pandangan sambil lalu ke kerumunan, tapi penglihatanku membeku.@
+br
+` [line=3]Deg.@
+br
+` Rambut emas dan mata merah.@
+` Pakaiannya putih, seakan itu lambang dirinya.
+\
+wave se_01
+br
+` [line=3]Deg.@
+br
+` Nadiku berpacu.@
+` Pembuluh darahku serentak bekerja.@
+` Saraf-sarafku putus, satu demi satu.@ Sumsum tulang belakangku mengamuk, seakan hendak meloncat keluar dari punggungku.
+\
+wave se_01
+br
+` [line=3]Deg.@
+br
+` Gadis yang berjalan di tengah kerumunan itu benar-benar… cantik.@
+`"[line=6]"@
+` Pusing yang tadi sudah jauh kembali lagi.@
+` Kesadaranku berenang, jatuh.
+\
+wave se_01
+br
+` [line=4]Deg.@
+br
+` A-aku tidak bisa bernapas.@
+` Ujung jariku gemetar.@ Darah tidak sampai ke sana.@
+` Sekujur tubuhku dingin, seakan aku mati beku.
+\
+wave se_01
+br
+` [line=4]DEG.@
+br
+` Jantungku berdegup kencang, mendesakku untuk cepat.@
+`"Ah[line=2]ah!"@
+` Aku tidak tahan lagi, dan kata-kata tak jelas lolos dari mulutku.
+\
+wave se_01
+` [line=5]Aku tidak bisa berpikir.@
+` Otakku hanya memberitahuku satu kata.@
+br
+` [line=4]DE-EG.@
+br
+` Hanya satu kata yang berulang di otakku.@
+` Dia.@
+` Gadis itu.@
+` Aku akan[line=4]
+\
+bg #ffffff,crossfade,400
+bg "bg/bg_25a",crossfade,400
+` *hosh* *hosh* *hosh*@
+br
+` Aku mual.@
+` Tidak bisa bernapas.@
+` Sakit kalau bernapas.@
+` Entah kenapa, aku tidak ingat cara bernapas dengan benar.
+\
+wave se_01
+` *hosh* *hosh* *hosh*@
+br
+` Tenggorokanku terbakar.@
+` Mataku serasa mau pecah.@
+` Telapak tanganku basah kuyup.@
+` Aku kedinginan[line=2]tapi bermandi keringat.
+\
+wave se_01
+` *hah* *hah* *hah*@
+` …… Aku harus mengikutinya.@
+` Aku harus mengikuti gadis itu.@
+` Kejar, kejar dia, dan bicara padanya.@
+` Kakiku yang beku mulai bergerak.@
+br
+` Napasku memburu, seperti napas binatang.@
+br
+` Aku mengejar gadis berbaju putih itu.
+\
+wave se_01
+bg "bg/bg_27a",crossfade,800
+ld c,"tachi/ark_t22",crossfade,400
+` *hah* *hah* *hah*@
+br
+` Gadis itu berjalan pelan.@
+` Ia tidak sadar aku mengikutinya.@
+br
+`"Ha[line=4]ah."@
+br
+` Kalau aku berlari menyusulnya sekarang, aku bisa bicara dengannya.@
+` Bicara dengannya, dan menanyakan namanya…
+\
+`"Ha[line=4]ahah, ha."@
+br
+` [line=3]Menanyakan namanya?@
+` Siapa yang kubohongi?@
+` Aku tahu betul bukan itu yang ingin kulakukan.@
+` …… Aku tahu, tapi aku tidak tahu.@
+` Sepertinya aku ingin melakukan hal lain.@
+` Tapi aku tidak bisa merumuskan "apa yang ingin kulakukan" dengan tepat.@
+br
+` Bagian dalam kepalaku berkabut, seperti awan hujan.
+\
+bg "bg/bg_23a",crossfade,800
+ld c,"tachi/ark_t22",crossfade,400
+`"[line=7]"@
+br
+` Tenggorokanku… panas.@
+` Aku tidak bisa bernapas.@
+` Tapi memangnya kenapa?@
+` Wajar saja, kan?@ Aku baru saja melihat wanita sehebat itu… bukankah tidak sopan kalau tidak bergairah?@
+` Menghentikannya dan menanyakan namanya?@
+` Hah!@ Yang benar saja.@ Aku kan bukan anak kecil.@
+` Aku tidak sepenuhnya paham, tapi hanya ada satu hal yang harus kulakukan.
+\
+` Aku berjalan dengan tangan di saku.@
+` Jemariku menyentuh baja.@
+br
+`"Ku[line=4]huhh.@ Hehe."@
+` Beruntung sekali.@
+` Peralatannya lengkap di sini.
+\
+` …… Ia berjalan.@
+` Kubiarkan jarak yang cukup jauh di antara kami.@
+` Supaya ia tidak sadar.@ Supaya orang-orang di sekitar tidak curiga.@
+` Ia dan aku sama sekali orang asing.@
+` Itu sebabnya aku harus berusaha supaya caraku membuntutinya kelihatan wajar.
+\
+bg #000000,crossfade,400
+bg "bg/bg_12a",crossfade,400
+` …… Ia masuk ke sebuah gedung apartemen.@
+` Aku belum masuk, melainkan mengamati dari luar.@
+` Ia naik lift.@
+` Lift berhenti di lantai enam.@
+br
+` Kuperiksa kotak surat bersama di lantai satu.@
+` Ada lima kotak surat untuk lantai enam.@ Kusentuh salah satunya dan terasa sensasi tajam.@
+` Kuendus.@
+` Tidak salah lagi.@
+` Kamarnya yang ketiga di lantai enam.
+\
+br
+br
+` Aku masuk ke lift dan menekan enam.
+\
+bg #000000,crossfade,800
+` Aku bergairah.@
+` Kugenggam erat pisau di saku selagi berada di lift yang sempit.@
+` Ia dekat sekali.@
+` Sedikit lagi, dan aku bisa      dia.@
+` Ah, membayangkannya saja membuatku serasa melayang[line=2]
+` My whole body feels like a sexual organ just before climax.
+\
+` Aku keluar dari lift.@
+` Koridor lantai enam kosong.@
+` Bagus.@
+` Cepat[line=4]cepat!@ Aku ingin melakukannya.
+\
+bg "bg/bg_13a",crossfade,800
+br
+br
+` [line=4]Aku sampai di depan Kamar Tiga.
+\
+` Saat hendak menekan bel, aku berhenti.@
+` Kacamata ini menghalangiku.@
+` Aku tidak bisa melakukan apa yang ingin kulakukan selama memakainya.@
+br
+` [line=3]Ini janji, Shiki.@
+` Jangan pernah memotong garis-garis itu dengan sembarangan[line=3]
+br
+`"……"@
+` Dulu sekali, seorang wanita pernah mengatakan hal seperti itu padaku.@
+` Tapi sekarang, nama maupun wajahnya tak terlintas di benakku.@
+` Perlahan, kulepas kacamataku.
+\
+bg #000000,crossfade,800
+waveloop se_02
+br
+` Aku bisa melihat garis-garis hitam.@
+` Dan bukan cuma itu.@
+` Apa ada yang terjadi pada mataku?@
+` Selain garis-garis terkutuk itu, aku bisa melihat 'titik-titik', seperti lubang hitam.@ Tak terhitung jumlahnya.@
+br
+` Aku sendiri tidak tahu.@
+` Apa yang sedang kucoba lakukan.@
+` Kenapa aku mencoba melakukan ini.@
+br
+` Apa yang[line=5]ingin Tohno Shiki lakukan pada gadis itu?
+\
+br
+` Aku tidak tahu.@
+` Masih tanpa tahu, kutekan bel pintu.
+\
+bg "bg/bg_14d",crossfade,400
+`"Ya[line=3]?"@
+` Kudengar suara di balik pintu, dan pintu terbuka sedikit.@
+` Seketika itu[line=6]aku menyelinap masuk.
+\
+`"Eh[line=4]"@
+` Kata gadis itu.@
+` Tidak, ia mencoba mengatakannya.@
+` Ia takkan pernah menyelesaikan apa yang hendak dikatakannya.@
+` Karena kucincang ia sebelum sempat.
+\
+bg #000000,notrans,0
+bg "bg/ima_14",crossfade,400
+` Seketika itu, aku menyelinap lewat pintu.@
+` Tanpa makan waktu sedetik pun, kutarik pisau menyusuri garis-garis yang menjalar di seluruh tubuh gadis itu.@
+` Menikam.@
+!w500
+` Menyayat.@
+!w500
+` Menusuk.@
+!w500
+` Menghunjam.@
+!w500
+` Membelah berkeping-keping.@
+br
+` Sepenuhnya dan seutuhnya, aku 'membunuhnya'.
+\
+` Garis-garis hitam yang membaginya menjadi tujuh belas bagian.@
+` Menembus leher, belakang kepala, dari mata kanan ke bibir, lengan atas kanan, lengan bawah kanan, jari manis kanan, siku kiri, ibu jari kiri, jari tengah kiri, dada kiri, dari rusuk ke jantung, dari lambung ke perut di dua tempat, selangkangan kiri, paha kiri, kaki kiri, jari kaki kiri, semuanya.@
+` Selagi aku melewatinya,
+` tanpa makan waktu sedetik pun.@
+br
+` Sungguh, dalam sekejap, seluruhnya.@
+br
+` Aku "membongkarnya" menjadi tujuh belas potong daging.
+\
+bg #000000,crossfade,400
+wavestop
+bg "bg/ima_13",crossfade,800
+play "*4"
+`"[line=3]Eh?"@
+` Kudengar suara yang terdengar luar biasa bodoh.@
+` Rasanya suara itu tidak keluar dari tenggorokanku sendiri.@
+br
+` Pusing.@
+br
+` Potongan-potongan tubuh gadis itu tergeletak di depan mataku.@
+` Darah merah menggenangi seluruh lantai kayu, seperti seember air yang terguling.@
+br
+` Bau darah yang menyesakkan.@
+` Sayatannya sangat bersih, jadi isi tubuhnya tidak tumpah.@
+` Hanya warna merah yang merambat di lantai.
+\
+` Aneh.@
+` Tidak ada apa-apa di ruangan ini.@ Tidak ada apa-apa selain potongan tubuh gadis itu yang berserakan dan aku, yang berdiri terpaku.
+\
+`"[line=3]Apa[line=3]"@
+br
+` Lautan darah merah meluas di lantai.@
+` Di tanganku, kugenggam pisauku, senjata pembunuhan itu.@
+br
+`"Dia[line=4]mati."@
+br
+` Tentu saja.@
+` Dia bukan manusia kalau masih hidup.
+\
+`"Ke[line=4]napa?"@
+br
+` Tak ada yang perlu ditanyakan.@
+` Aku baru saja melakukannya dengan tanganku sendiri.@
+` Dengan tanganku sendiri, bersih dan seketika, kucincang gadis yang bahkan tidak kukenal ini.
+\
+br
+`"Aku[line=4]membunuhnya?"@
+br
+` Ya, tidak salah lagi.@
+` Atau aku yang salah?@
+br
+` Tidak ada alasan bagiku untuk berbuat begitu.@
+` Makanya ini kekeliruan.@ Pasti kekeliruan.@
+` Tapi sejak awal aku memang tidak punya alasan.@
+` Makanya ini kekeliruan.@ Pasti kekeliruan.
+\
+monocro #ff0000
+bg #000000,crossfade,400
+bg "bg/ima_13",crossfade,800
+br
+` [line=3]Darah merah mengalir ke seluruh lantai.@
+br
+` Perlahan, noda merah tua itu merayap ke sekitar kakiku.
+\
+`"……… Ah!"@
+` Kaget, kuangkat sepatuku, tapi terlambat.@
+br
+` Seperti ter batu bara, darahnya membentuk benang yang menghubungkan genangan di lantai dengan kakiku.@
+`"[line=9]"@
+` Ini… darah… merah…
+` Warna yang kubenci, bahkan sekarang masih mengalir.@ Semua karena aku mencincangnya.
+\
+`"[line=3]Bukan aku."@
+` Ya.@ Pasti ini kekeliruan.@
+br
+` Kekeliruan.@ Kekeliruan.@ Mungkin kekeliruan, pasti kekeliruan.@
+` Ini.@
+` Ini, Ini, Ini, Ini, Ini Ini Ini Ini Ini Ini[line=4]
+\

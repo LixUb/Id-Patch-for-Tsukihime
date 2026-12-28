@@ -1,0 +1,348 @@
+playstop
+bg #000000,crossfade,1500
+!w2000
+br
+br
+br
+br
+br
+br
+br
+` [line=6]Tiba-tiba, aku terbangun.
+\
+bg "bg/ima_21",crossfade,400
+` Malam yang luas.@
+` Di tengah padang rumput yang membentang sejauh mata memandang, aku menatap bulan dengan kosong.@
+` Tak ada orang lain di sini.@
+` Tak ada tanda-tanda kehadiran manusia; tak ada suara hewan apa pun.@
+` Mungkin karena aku terlalu memaksakan diri beberapa hari terakhir ini.@
+` Aku cuma ingin berbaring tenang dan menyendiri, tapi rupanya aku ketiduran.
+\
+` Kegelapan yang terang.@
+` Mungkin karena bulan menggantung begitu rendah.@
+` Padang rumput yang semalam tampak seperti lautan hitam kini terang, bagaikan semacam panggung.@
+` Tanah lapang yang disinari cahaya bulan yang tajam, begitu tajam.@
+br
+` Menurutku, ini seperti teater di suatu tempat.@
+br
+` Hanya saja, tak ada tirai di sekelilingnya.@
+` Padang yang terhampar luas ini tak punya tirai pepohonan, juga tak ada penonton ataupun kru panggung.
+\
+` Tak ada apa-apa di sini.@
+` Yang ada hanyalah cahaya bulan dan kegelapan putih.@
+` Angin tak bertiup, bahkan rumput pun tak bergoyang.@
+!w1000
+br
+` [line=4]Sunyi sekali.@
+br
+` Aku tertawa pelan, karena semua kehebohan sampai kemarin terasa seperti lelucon saja.@
+` Tidak, kalau bicara soal lelucon,
+` hidupku sampai sekarang begitu bahagia hingga, jika kukenang, rasanya seperti ilusi belaka.
+\
+` Banyak hal telah terjadi.@
+` Banyak hal luar biasa yang terjadi, dan irama hidupku cukup sering berubah.@
+` Yang terduga, dan yang tak terduga.@
+br
+` Semuanya bagaikan ilusi.@
+` Kalau dilihat kembali, sesepele apa pun kelihatannya, semua kebetulan itu saling bertumpuk.@
+` Hari demi hari hanyalah pengulangan, tapi tak ada dua hari yang benar-benar sama.@
+` Kalau begitu, artinya…
+` Mungkin setiap momen itu tak tergantikan, dan takkan pernah bisa kudatangi lagi.
+\
+` Aku teringat banyak hal yang pernah terjadi.@
+` Kenangan itu begitu membuat rindu, sampai aku tersenyum.@
+` Membayangkan saja pengalaman baru yang menantiku di masa depan, yang berbeda dari masa laluku, sudah membuatku pusing.@
+br
+` Sungguh perasaan yang campur aduk.@ Bahagia, bersemangat, dan kekhawatiran yang cukup banyak untuk membuatku sakit kepala.@
+br
+bg #000000,crossfade,400
+` [line=6]Deg.@
+br
+` Jantungku berdetak keras satu kali.
+\
+` Yang menyusul setelahnya adalah anemiaku yang biasa.@
+` Pusingnya berlangsung beberapa saat, tapi akhirnya hilang.
+\
+` Meski luka di dadaku sudah sembuh, anemiaku tidak ikut hilang.@
+` Sepertinya kesehatanku yang rapuh bukan cuma disebabkan oleh luka di dada itu.@
+br
+` …… Yah, tentu saja.@
+` Bisa melihat wujud kematian berarti aku berdiri jauh lebih dekat dengan kematian dibanding orang lain.@
+` Jujur saja, aku tak pernah berpikir akan berumur panjang seperti orang biasa.
+\
+` Deg.@ Suara detak jantungku.@
+` Tidak biasanya aku memikirkan ini, tapi aku bertanya-tanya sampai berapa lama aku bisa terus berlari mengarungi waktu.@
+` Kesimpulannya agak membosankan.@
+br
+` Sebab, sekalipun jantung ini berhenti besok, atau beberapa puluh tahun lagi, tetap saja[line=4]
+\
+`"Hei, kamu.@ Bahaya, lho, tiduran begitu saja."@
+br
+` [line=4]Lalu.@
+br
+` Kudengar suara yang tak asing.
+\
+play "*8"
+bg "event/ao_01",lshutter,400
+`"Eh…?"@
+`"Apa maksudmu, 'eh'?@ Santai sekali kamu, bisa tidur-tiduran di sini tengah malam begini.@ Tadi aku sudah hampir menendangmu, jadi hati-hati saja."@
+` Ia mengatakannya dengan gusar sambil menenteng sebuah koper di satu tangan.
+\
+`"Oh…?@ Menendang?@ Siapa yang mau menendang?"@
+` Aku bangkit duduk.@
+`"Sudah jelas, kan, bodoh?@ Di sini cuma ada kamu dan aku, jadi siapa lagi kalau bukan aku?"@
+` Ia menyatakannya dengan penuh percaya diri sambil bersedekap.@
+`"Ha[line=7]"@
+` Sambil menahan tawa yang hendak tumpah, aku mendongak memandangnya dan bulan.
+\
+`"Sulit dipercaya… Entah kenapa aku merasa akan bertemu denganmu, tapi tak kusangka harinya adalah hari ini."@
+`"Kebetulan sekali.@ Aku juga tidak menyangka akan melihatmu di sini.@
+` Aku dengar kamu ada di sini, tapi kita tak pernah sempat bertemu, kan?@ Jadi kupikir kali ini takdir kita memang tidak bertemu.@ Meski begitu…"@
+`"Kalau kita sampai bertemu, pasti bakal jadi masalah, kan?"@
+`"Benar.@ Bagaimanapun, aku ini anggota Association.@ Hubungan kami dengan The Church tidak bisa dibilang baik."@
+` Ia tertawa tanpa sedikit pun rasa bersalah.@
+` Benar-benar susah menahan tawa.@
+` Aku senang orang ini tidak berubah sedikit pun sejak hari kami bertemu.
+\
+`"Lagi pula, karena sudah tak ada urusan, besok aku mau pergi dari sini.@
+` Soalnya, insiden kali ini sebagian salahku juga, tahu?@ Jadi aku mampir ke sini untuk pemeriksaan terakhir, dan nyaris saja menendang orang biasa."@
+`"Kalau begitu… kita memang ditakdirkan bertemu.@ Jujur, aku sudah merasa kita akan bertemu lagi."@
+` Aku tersenyum.@
+`"Kamu benar.@ Takdir macam ini kusambut dengan senang hati."@
+` Ia membalasku dengan senyum yang sama persis.
+\
+br
+br
+br
+br
+br
+br
+`"Lama tak jumpa.@ Kamu sudah dewasa, Shiki."@
+`"Ya.@ Sensei juga kelihatannya sehat-sehat saja."@
+br
+` Membalas salamnya yang sederhana, aku menatap Sensei kembali dengan sungguh-sungguh.
+\
+bg #000000,crossfade,400
+!w1000
+bg "bg/ima_21",crossfade,400
+` Kami duduk di padang rumput dan mengobrol.@
+` Kami membicarakan hal-hal remeh, persis seperti dulu.@
+` Hanya sebentar saja kami membahas apa yang telah terjadi dan apa yang akan kami lakukan ke depannya.
+\
+`"Sudah waktunya.@ Aku tidak berniat lama-lama di sini.@ Aku akan pergi sebelum fajar, jadi kita harus berpisah di sini."@
+` Sambil berkata begitu, Sensei berdiri.@
+` Aku mencoba berdiri bersamanya… tapi aku ambruk.
+\
+`"…… Shiki?"@
+` Bisa kudengar suaranya.@
+` Aku menarik napas dalam beberapa kali dan berdiri lagi.@
+`"…… Waduh.@ Sepertinya kurang tidur dan kurang istirahat sampai semalam baru terasa sekarang."@
+`"Kelihatannya begitu.@ Pusing itu kelemahan terbesarmu.@
+` Kamu sepertinya tidak terluka.@ Badanmu tidak apa-apa?"@
+`"Ya, terima kasih.@ Tidak seperti Sensei, badanku ini normal."@
+`"Hmm… Kalau kamu bilang begitu."@
+` Ia melirikku penuh arti, lalu menatap lurus ke mataku.
+\
+`"[line=4]Shiki… Kamu tahu umurmu tidak akan lama lagi?"@
+br
+` Kata-katanya gamblang.@
+`"[line=9]"@
+` Aku terkejut.@
+` Bukan isi kata-katanya yang membuatku terkejut, melainkan karena tak kusangka ia akan mengucapkannya.
+\
+`"[line=4]Yah, begitulah… Aku sudah kurang lebih tahu."@
+`"Oh, ya?@ Tapi kamu kelihatan cukup tenang.@
+` Sekarang pun, kamu masih memaksa tubuhmu demi sesuatu yang tak ada hubungannya denganmu.@
+` Susah dipercaya, tapi apa kamu benar-benar tidak takut mati?"@
+` Ia menatapku, agak kesal.
+\
+`"Mana mungkin.@ Kurasa aku lebih takut mati daripada kebanyakan orang."@
+br
+` Tapi… itu urusan masa depan.@
+` Bisa besok, bisa tahun depan, tapi aku tidak bisa terlalu memikirkan masa depan.@
+br
+`"Aku tidak bisa terlalu memikirkan masa depan.@ Aku mendahulukan apa yang ingin kulakukan sekarang."
+\
+`"Begitu, jadi kamu juga bisa melihat kematianmu sendiri.@ Itu sebabnya kamu lebih takut mati daripada orang lain.@
+` Masuk akal… Aku pun bakal gemetaran kalau bisa melihat tiga belas anak tangga menuju tiang gantungan."@
+`"Bukan, bukan begitu.@ Bukan berarti aku bisa merasakan dengan jelas kapan aku akan mati."
+\
+`"Itu hampir sama saja.@ Coba kupikir… boleh aku tanya sesuatu, sekadar untuk referensi?@
+` Kamu jadi punya tubuh yang lebih lemah daripada orang lain.@ Wajar saja kalau kamu mengutuknya dan mencemaskan hidupmu.@
+` Hei, Shiki.@ Apa tidak susah menjalani hidup dengan tubuh seperti itu?"@
+` Sensei menatapku terang-terangan, tapi dengan mata yang tak terbaca.@
+` Itulah mata seorang magus, sisi dirinya yang tidak kukenal.
+\
+`"[line=3]Benar, kan…?@ Kamu tak bisa lagi mendapat kebahagiaan yang 'normal' seperti orang lain.@ Selama kamu punya tubuhmu itu, yang menantimu hanya penderitaan."@
+`"[line=5]Mungkin memang begitu… tapi…"@
+` Menurutku tidak seburuk itu.@
+`"Tapi, mungkin aku ini bahagia.@
+` Soalnya, sampai sekarang rasanya menyenangkan sekali.@ Jadi, ke depannya pun mungkin akan menyenangkan."@
+`"[line=13]"@
+` Terdengar ia tersentak.@
+` Dengan helaan napas panjang, ia kembali menjadi dirinya yang biasa.
+\
+`"Shiki."@
+` Ia tampak sedih saat memanggil namaku.@
+`"Jujur saja, aku memang sedikit menyesal.@
+` Aku merasa waktu itu sudah mengatakan sesuatu yang seharusnya tidak kukatakan padamu."@
+` Aku menatap lurus ke matanya.@
+` Berbeda dengan dulu… Waktu itu aku harus mendongak untuk melihat matanya, tapi sekarang dialah yang mendongak menatap mataku.
+\
+`"Tuhan tidak memberikan kekuatan berlebih tanpa alasan.@ Dan aku pernah bilang, kalau kamu punya kekuatan itu, pasti ada maknanya.@
+` Tapi, tahu tidak, makna itu terserah masing-masing orang untuk menentukannya.@ Tak ada ruang bagi siapa pun untuk ikut campur, apalagi sesuatu yang sesamar tuhan.@
+` Jadi, tidak apa-apa juga kalau kamu tidak melakukan apa-apa.@
+` Sekalipun kamu menyangkal matamu itu dan tidak berbuat apa pun, tetap tidak apa-apa.@
+` Aku menyesali ucapanku, karena… kamu sebenarnya bisa menjalani hidup normal yang lebih cocok untukmu, sebagai Shiki."@
+`"……………… Sensei."
+\
+`"Bukankah tadi sudah kubilang, jalanilah hidupmu dengan hati yang jujur?@ Kamu benar-benar melakukannya, Shiki.@
+` Tapi, itu hal yang sulit dilakukan.@
+` Akan lebih mudah bagimu kalau menyimpang sedikit dari jalanmu, karena matamu menyeretmu ke arah bencana.@
+` …… Ironis, ya, pembunuh yang lebih terampil daripada siapa pun justru paling benci membunuh?@
+` Kalau kamu menjalani hidup normal, atau hatimu melenceng dari jalan yang benar, kamu tidak perlu menanggung rasa sakit sebanyak itu."
+\
+`"Ya… mungkin benar juga, setelah Sensei bilang begitu.@ Kalau aku menyerah, mungkin akan sedikit lebih mudah.@
+` Tapi, itu tidak ada artinya.@ Cuma membuat segalanya sedikit lebih gampang, dan sejak awal aku tak pernah menganggapnya terlalu menyakitkan.@
+` Sensei salah paham.@ Semua yang kulakukan, kulakukan karena aku memang ingin.@ Aku ini bukan orang suci atau semacamnya.@
+` Aku suka diriku apa adanya.@
+` Karena itu… aku senang waktu itu Sensei menyuruhku menjadi dewasa dengan hidup sebagai diriku apa adanya.@
+` Sensei.@ Aku tidak menyesali apa pun, jadi Sensei juga tidak punya alasan untuk menyesal."
+\
+` Aku sungguh-sungguh merasakannya dari lubuk hati, dan aku tersenyum padanya.@
+` Seolah silau oleh cahaya terang, ia menyipitkan mata, lalu memejamkannya sejenak.
+\
+`"[line=5]Begitu, ya……
+` Wah, sepertinya kamu benar-benar sudah jadi pemuda yang hebat."@
+` Tangannya meraih koper.
+\
+`"Ya, kamu baik-baik saja apa adanya, Shiki.@
+` …… Duniaku penuh dengan orang-orang licik, jadi bergaul dengan orang sepertimu membuatnya seimbang.@ Mungkin berat buatmu, tapi kalau kamu tidak keberatan, kurasa tidak apa-apa."@
+br
+` Dengan ucapan "sampai jumpa," Sensei berbalik memunggungiku.
+\
+`"[line=13]"@
+` Aku tak bisa menghentikannya, dan tak ada alasan untuk itu.@
+` Bisa kurasakan, kali ini benar-benar yang terakhir.@
+` …… Yang teringat olehku hanyalah satu hal yang lupa kukatakan.@
+br
+` Hari itu.@
+` Di lautan rumput, seorang teman berharga yang pernah berbicara denganku, yang akan segera menghilang.
+\
+`"[line=13]"@
+` Tak ada angin.@
+` Rumput tak bergoyang, dan satu-satunya yang berubah adalah sosoknya, yang semakin menjauh.@
+` Waktu itu ia tidak tiba-tiba menoleh, dan sekarang pun tidak akan.
+\
+`"[line=6]Sensei."@
+br
+` Aku berseru untuk menghentikannya.@
+` Langkahnya terhenti.@
+`"Apa?"@
+` Ia tidak menoleh.@ Hanya suaranya yang sampai kepadaku.
+\
+`"[line=13]"@
+` Aku tahu apa yang harus kukatakan.@
+` Kata-kata yang selalu ingin kuucapkan.@
+` Hanya saja… kalau kuucapkan, aku benar-benar takkan bisa bertemu dengannya lagi.@
+` Meski begitu[line=3]aku harus mengatakannya.
+\
+` Ia pernah berkata padaku, "Aku cuma bilang, hiduplah jujur pada dirimu sendiri, dan jadilah lelaki dengan cara yang menurutmu benar."@
+` Ia juga mengajariku bahwa penting untuk menerima kesalahanku, dan mampu meminta maaf karenanya.
+\
+` Karena itu.@
+` Karena itu aku harus mengatakannya.@
+br
+br
+br
+br
+`"[line=4]Terima kasih.@ Aku senang bisa bertemu denganmu, Sensei."
+\
+` …… Itulah yang kurasakan semasa kecil.@
+` Kata-kata dari lubuk hatiku yang dulu tak sanggup kuucapkan, karena aku diliputi sedihnya perpisahan.
+\
+` Dilihat dari belakang, sepertinya Sensei terkejut.@
+` Ia berdiri diam, menundukkan kepala, lalu berbalik ke arahku dengan raut wajahnya yang biasa.
+\
+bg #000000,lshutter,400
+bg "event/ao_02",lshutter,400
+!w2000
+`"[line=4]Jaga dirimu, Shiki… Kita bertemu lagi kalau memang sudah takdirnya."@
+` Ia mengatakannya seolah bukan apa-apa, dan angin tiba-tiba berembus kencang.@
+` Wuuusss.@
+` Angin mendesir menembus rumput yang bergoyang, dan cahaya bulan pun lenyap.
+\
+bg #000000,crossfade,400
+` Setelah itu,
+` seakan diculik angin, ia menghilang.
+\
+playstop
+bg "bg/ima_21",crossfade,400
+play "*7"
+`"[line=14]"@
+` Entah kenapa, aku tidak meneteskan air mata.@
+` Aku sedih, dan aku tidak ingin berpisah.@
+` Tapi tidak menangis juga berarti aku sudah tumbuh dewasa sejak saat itu.
+\
+` Padang rumput kembali sunyi.@
+` Saat mendongak, tampaknya bulan akan segera lenyap dari langit.@
+` Segala sesuatu berlalu, sama seperti bulan yang menghilang.@
+` Namun, setelah waktu yang lama, mungkin akan ada kesempatan untuk bertemu lagi.@
+br
+` Maka, bulan malam ini pun menghilang.
+\
+`"[line=4]Kalau begitu…"@
+` Kupejamkan mata sekali saja, seperti menurunkan tirai.@
+` Di langit, fajar kian mendekat.@
+` Sama seperti bulan yang baru saja tenggelam,
+` untuk sementara, tirai diturunkan atas kisah panjang Tohno Shiki[line=4]
+\
+bg #000000,crossfade,400
+bg "bg/ima_01",crossfade,800
+br
+br
+br
+br
+br
+br
+br
+` Langit menjulang tinggi di atas sana.@
+` Aku mendongak, dalam dekapan udara malam yang jernih dan segar.
+\
+br
+br
+br
+br
+` Segalanya tak pasti, bagaikan mimpi di saat terjaga.@
+` Masa lalu hanyalah ilusi.@
+` Ia tak meninggalkan wujud yang bisa diraba, dan kenangan yang paling jelas pun sebenarnya cuma sementara.@
+` Namun, aku percaya bayangan bulan itu takkan pernah pudar.
+\
+bg #000000,crossfade,800
+br
+br
+br
+br
+br
+br
+br
+` Itu pun rapuh.@
+br
+` Meski tahu suatu hari semua akan berakhir, aku tidak peduli.
+\
+br
+br
+br
+br
+` Kenangan akan terus berlanjut.@
+` Aku yakin akhirnya pun akan bahagia.@
+br
+` [line=4]Gerhana bulan masih jauh.@
+br
+` Setiap orang berpacu melewati sisa waktunya, lalu berpulang.@
+!w5000
+\
+playstop
+cl a,notrans,0
+bg "word/fin",crossfade,1500
+wait 3000

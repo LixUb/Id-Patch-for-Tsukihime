@@ -1,0 +1,137 @@
+phase "bg/bg_22b",r,ark,02a,2
+bg #ffffff,crossfade,800
+` Sensei yang memberitahuku.@
+` Mataku bisa melihat titik-titik tempat benda mudah dipatahkan.@
+` Dan kalau 'benda' itu manusia, maka yang akan kulihat adalah titik vitalnya.
+\
+` Garis yang, kalau dipotong, bisa mematahkan sesuatu tanpa usaha sedikit pun.@
+` Dengan garis itu, benda sekeras baja pun bisa dipotong dengan mudah.@
+br
+`"Dengan kata lain, segala yang ada menyimpan takdir untuk 'patah' di dalam dirinya.@ Ini sesuatu yang tak terhindarkan bagi apa pun yang berwujud fisik, Shiki."
+\
+` Begitu kata Sensei.@
+` Waktu itu aku masih anak-anak.@
+` Aku ingat akhirnya memahami maksudnya, lalu ketakutan.
+\
+` Artinya, dunia ini penuh retakan, dan bisa runtuh kapan saja.@
+` Kalau tanah penuh coretan, mungkin saja bumi mulai pecah saat kuinjak.@
+` [line=3]Saat menyadari maksudnya, aku berterima kasih kepada Sensei dari lubuk hati atas kacamata yang ia berikan.
+\
+br
+` Aku takkan sanggup terus hidup kalau harus melihat garis-garis itu setiap saat.@
+` Titik-titik tempat benda mudah dipatahkan.@
+` Tak ada satu pun untungnya bisa melihatnya[line=3]
+\
+bg #000000,crossfade,1500
+!w1000
+bg "bg/ima_03",crossfade,800
+`"[line=3]Selamat pagi."@
+br
+` …… Kudengar suara yang asing.
+\
+`"Sudah pagi.@ Sudah waktunya Anda bangun, Shiki-sama."@
+` …… Sudah, jangan panggil aku Shiki-sama.@
+` Kemarin sudah kubilang, punggungku merinding[line=4]
+\
+bg "bg/bg_40e",crossfade,1500
+ld c,"tachi/his_t01",crossfade,400
+play "*2"
+br
+` [line=3]Aku terbangun.@
+` Hisui berdiri jauh dari tempat tidur, bagaikan patung.@
+`"……"@
+br
+` Di mana aku?@
+br
+`"Selamat pagi, Shiki-sama."@
+` Gadis berseragam pelayan itu membungkuk.
+\
+`"Ah… iya, aku sudah pulang, ya…"@
+` Aku bangkit duduk, memandang sekeliling kamar.@
+cl c,crossfade,400
+` Seketika itu[line=3]
+br
+` [line=3]Pelipisku ditusuk rasa sakit yang tajam.
+\
+`"Hah[line=3]?"@
+`"Apakah Anda mencari kacamata Anda?"@
+` Hisui menyerahkan kacamataku dengan lembut.@
+bg "bg/bg_40a",lshutter,400
+`"[line=3]Fiuh."@
+br
+` …… Aku mengembuskan napas.@
+` Semalam[line=3]Sebelum tidur, rasanya aku melihat garis-garis itu meskipun memakai kacamata.@ Sepertinya cuma khayalanku.
+\
+`"Sstt……"@
+` Mungkin karena tidur di kamar yang asing, pikiranku berkabut.@
+ld c,"tachi/his_t01",crossfade,400
+`"Shiki-sama…?"@
+` Hisui memanggilku.@
+` Kugelengkan kepala, mengusir kantuk.
+\
+`"Selamat pagi, Hisui.@ Terima kasih sudah datang membangunkanku."@
+`"Tidak perlu berterima kasih.@ Sudah tugas saya datang membangunkan Anda, Shiki-sama."@
+` Hisui memberi jawaban datar yang sama sekali tanpa ekspresi.
+\
+` …… Sekalipun dilihat dengan kacamata yang tidak menguntungkan, menurutku paras Hisui cantik.@
+` Mestinya menyenangkan dibangunkan gadis seperti itu setiap pagi, tapi karena Hisui tak pernah tersenyum, aku tidak begitu gembira.@
+br
+` …… Sayang sekali.@
+` Seandainya Hisui punya separuh saja keceriaan Kohaku, ia pasti manis sekali.
+\
+`"[line=3]Apakah Anda memerlukan sesuatu?"@
+` Sadar sedang kupandangi, Hisui balas menatapku lurus-lurus.@
+`"Tidak, tidak ada apa-apa.@ Bangun dengan kamu ada di situ membuatku merasa benar-benar berada di mansion Tohno."@
+` Nah.@ Aku turun dari tempat tidur, lalu merentangkan kedua tangan.@
+br
+` Tiba-tiba, aku sadar sedang memakai piama.
+\
+` [line=3]Eh, aku yakin kemarin, aku…
+\
+`"Hah?@ Kukira semalam aku tidur pakai seragam."@
+`"Ya.@ Karena itu tidak baik bagi kesehatan Anda, Nee-san mengganti pakaian Anda dan sesudahnya membaringkan Anda."@
+` Hisui menjelaskannya seakan itu hal yang sangat wajar.@
+` Begitu.@ Dia mengganti bajuku.@ Memang benar aku bisa masuk angin kalau tidur begitu saja.@
+` Pelayanan penuh perhatian persis seperti yang diharapkan dari seorang pelayan[line=3]Hei, tunggu dulu…!
+\
+`"A[line=6]!?"@
+` Cepat-cepat kuperiksa celana dan pakaian dalamku.@
+` Celanaku celana piama yang masih baru.@ Pakaian dalamku pun baru.
+\
+`"A-a-a-!?"@
+` Aku ingin bilang 'Apa yang kalian lakukan!?', tapi entah bagaimana kata-katanya tersangkut di tenggorokan.@
+` Untuk sekarang aku harus tenang dan berpikir.@
+` …… Coba lihat.@ Pertama-tama, separuh kesalahan ada padaku.@
+` Dan yang mengganti bajuku bukan Hisui, melainkan kakaknya, Kohaku-san.@
+` Salah kalau mengeluh kepada Hisui.
+\
+`"[line=3]Hisui."@
+`"Ya, apa itu?"@
+`"Mulai sekarang kalian tidak usah melakukan hal yang tidak perlu seperti ini.@ Kalau terpaksa, tolong bangunkan aku.@ Aku bisa ganti baju sendiri, jadi aku ingin begitu."@
+` Wajahku merah padam saat mengatakan semua ini.@ Hisui mengangguk patuh tanda mengerti.@
+`"Seragam Anda sudah terlipat dan menunggu di sebelah sana.@ Mohon datang ke ruang duduk setelah berganti pakaian."
+\
+cl c,lshutter,800
+`"………"@
+` Sialan.@ Kok bisa seceroboh itu.@
+` Ketiduran begitu di tempat tidur saja sudah ceroboh, tapi tidak terbangun saat bajuku diganti itu sudah keterlaluan.@
+`"Biasanya aku pasti merasakannya, tapi… mungkin aku memang capek sekali."@
+` Mengeluh pada diri sendiri tidak akan mengubah apa pun.@ Aku tidak bisa terus berdiri di sini bicara sendiri seperti orang bodoh.@ Sebaiknya cepat ganti baju, lalu pergi sarapan.
+\
+` Seragam sekolahku terlipat rapi, dan kemejaku bahkan disetrika.@
+` Enak rasanya saat tangan diloloskan ke lengan baju.@ Rasa segar seperti baju baru.
+\
+`"…… Tidak, telanjang itu tidak ada yang salah, kan?@ Yap."@
+` Memang tidak ada yang salah, tapi mau tak mau aku malu karena bajuku diganti oleh Kohaku-san yang senyumnya hangat itu.@
+` Parahnya lagi, wajah di cermin sesekali tersenyum meskipun merah padam.@
+` …… Kamu benar tidak apa-apa, Tohno Shiki?@
+` Katanya kamu waswas tinggal di sini, dasar amatir.
+\
+bg #000000,lcartain,800
+!w500
+bg "bg/bg_34a",lcartain,800
+` Akiha dan Kohaku-san sedang bersantai di ruang duduk.@
+` Akiha memakai seragam Akademi Putri Asagami, sekolah terkenal untuk gadis muda.@
+` Mereka minum teh bersama dengan anggun, seakan sarapan sudah lama selesai.@
+` Aku[line=4]
+\

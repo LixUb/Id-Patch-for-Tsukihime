@@ -1,0 +1,57 @@
+playstop
+bg "bg/bg_40c",crossfade,800
+waveloop se_11
+` Ditinggal sendirian, aku berbaring di tempat tidur.@
+` Rumah ini, dari delapan tahun lalu…
+` Saudara sedarahku, dari delapan tahun lalu…
+` Rasanya seperti milik orang lain.@
+` *hah*@
+`"…… Akan jadi apa aku sekarang?"@
+` Menggerutu entah kepada siapa, aku tertidur.
+\
+bg #000000,crossfade,1500
+!w3000
+br
+` Auuuuuu.@
+br
+` [line=3]Kudengar suara sesuatu, bergelombang.
+\
+br
+` Auuuuuu.@
+br
+` [line=3]Sesuatu melolong.@ Terlalu tajam dan melengking untuk anjing liar.
+\
+br
+` Auuuuuu.@
+br
+` [line=3]Bergaung di gendang telingaku.@ Apa ia melolong ke bulan?
+\
+br
+` Auuuuuu.@
+br
+` [line=3]Ada yang tidak beres.@ Lolongan buas itu mulai membuat kepalaku sakit.
+\
+br
+` Auuuuuu.@
+br
+` [line=3]Tidak berhenti.
+\
+br
+` Auuuuuu.@
+br
+` Auuuuuu.@
+br
+` Auuuuuuuuuuuuuuuuu[line=3]
+\
+bg "bg/bg_40d",crossfade,400
+`"…… Argh, diam!"@
+br
+` Aku terbangun.@
+` Kudengar gonggongan anjing di luar jendela.@
+` Jam menunjukkan pukul sebelas lewat sedikit.@
+` Ini sudah lebih dari sekadar mengganggu tetangga.@
+`"Sial, mana bisa tidur begini!"@
+` Lolongan anjing itu datang dari suatu tempat di dekat pagar mansion.@
+br
+` …… Kalau begini terus, sepertinya aku tidak bisa tidur lagi.
+\

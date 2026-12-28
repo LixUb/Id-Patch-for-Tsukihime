@@ -1,0 +1,254 @@
+play "*9"
+br
+br
+br
+br
+br
+br
+br
+` [line=7]Tiba-tiba, aku tersentak bangun.
+\
+br
+br
+br
+br
+br
+`[center]Malam gelap gulita.@
+`[center]Dan tak ada siapa-siapa lagi di rumah.
+\
+br
+br
+br
+br
+br
+br
+`[center]Sendirian dalam gelap itu menakutkan.@
+`[center]Jadi, untuk mencari semua orang, aku pergi ke taman.
+\
+bg "bg/ima_02",crossfade,800
+!w1000
+br
+br
+br
+br
+br
+`[center]Taman rumah besar kami adalah hamparan hijau yang luas.@
+`[center]Dikelilingi hutan yang lebat dan rapat.@
+`[center]Pepohonannya menghalangi semua cahaya,
+`[center]nyaris seperti tirai raksasa.
+\
+br
+br
+br
+br
+br
+`[center]Seperti panggung teater di suatu tempat.@
+`[center]Tirai pepohonan itu terbuka dengan suara berdesir.@
+`[center]Hatiku meluap kegirangan,
+`[center]menantikan dimulainya pertunjukan besar.
+\
+br
+br
+br
+br
+br
+`[center]Di kejauhan, kudengar suara yang bergema,
+`[center]dari balik tirai hitam pepohonan.@
+`[center]Di dalam hutan,
+`[center]suara semua orang yang sedang asyik bermain.
+\
+br
+br
+br
+br
+br
+br
+`[center]Tirainya belum juga terbuka.@
+`[center]Tak sanggup menahan diri,
+`[center]aku melangkah ke dalam kegelapan hutan.
+\
+bg #000000,crossfade,1500
+br
+br
+br
+br
+`[center]Kegelapan mengurungku…
+`[center]Hitam yang begitu pekat, sampai menyesakkan…
+`[center]Cahaya bulan yang menenangkan pun tak mampu menjangkau sedalam ini.
+\
+br
+br
+br
+br
+br
+`[center]Udaranya dingin…
+`[center]Dingin musim salju yang begitu menusuk,
+`[center]sampai mataku terasa akan membeku.
+\
+br
+br
+br
+br
+br
+`[center]Sesaat, kurasa kudengar seseorang memanggil namaku,
+`[center]maka aku berjalan semakin jauh ke dalam hutan.
+\
+br
+br
+br
+br
+br
+`[center]Setelah menembus selubung pepohonan,
+`[center]kudapati semua orang menungguku di tanah lapang di tengah hutan.@
+`[center]Tapi, ada yang tidak beres…
+`[center]Semua orang terbaring di tanah…
+`[center]…… Semua orang terbaring di tanah…… dalam potongan-potongan…
+\
+br
+br
+br
+br
+br
+br
+br
+`[center]Tanah lapang itu bermandikan warna merah.
+\
+br
+br
+br
+` [line=3]Aku tidak mengerti.
+\
+br
+br
+br
+br
+br
+br
+`[center]Seorang asing mendekat.@
+`[center]Raut wajahnya seakan berkata ia ingin mencabik-cabikku…
+\
+br
+br
+br
+br
+br
+` [line=3]Aku sama sekali tidak mengerti…
+\
+br
+br
+br
+br
+br
+br
+`[center]Tapi, orang lain, seseorang yang tak kukenal… melangkah ke depanku,
+`[center]dan tercabik-cabik menggantikanku.
+\
+br
+br
+br
+br
+br
+br
+br
+` [line=3]Aku cuma anak kecil, jadi, aku benar-benar tidak mengerti.
+\
+bg "bg/ima_13b",crossfade,400
+br
+br
+br
+br
+br
+`[center]Cipratan.@
+`[center]Sesuatu yang hangat dan basah mengenai wajahku.@
+`[center]Warnanya merah…
+`[center]Cairan merah, merah seperti tomat.
+\
+br
+br
+br
+br
+br
+`[center]Orang yang tercabik-cabik itu,
+`[center]orang yang kupanggil "ibu",
+`[center]tak pernah lagi memanggil namaku.
+\
+br
+br
+br
+br
+br
+br
+br
+br
+br
+` [line=5]Aku benar-benar tidak mengerti.
+\
+br
+br
+br
+br
+br
+br
+`[center]Tapi ini sungguh terlalu kejam…
+`[center]Aku ingin menangis, rasanya hanya ingin menangis.
+\
+bg #000000,crossfade,1500
+br
+br
+br
+br
+br
+br
+`[center]Merah yang hangat mengaburkan pandanganku.@
+`[center]Meresap ke dalam mataku.@
+`[center]Tapi itu sama sekali tak menggangguku.@
+`[center]Bulan yang kesepian mengambang di atasku,
+`[center]menjadi saksi di langit malam.
+\
+bg "bg/ima_01",crossfade,1500
+br
+br
+br
+br
+br
+br
+`[center]Aneh.@
+`[center]Kenapa baru sekarang aku menyadarinya?
+\
+br
+br
+br
+br
+br
+br
+br
+` [line=3]Mimpi buruk yang begitu dingin dan mengerikan.
+\
+br
+br
+br
+br
+br
+br
+br
+`[center]Ya[line=3]aku tidak menyadarinya.
+\
+br
+br
+br
+br
+br
+br
+br
+`[center]Bahwa malam ini…
+\
+br
+br
+br
+br
+br
+br
+br
+`[center]Bulannya begitu[line=6]indah[line=4]
+\
+playstop

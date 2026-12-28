@@ -1,0 +1,247 @@
+bg "bg/bg_04",lshutter,400
+` Sumber bunyi itu segera ketahuan saat aku berjalan ke halaman.@
+` Seorang siswi sedang berjongkok di tengah jalan setapak berjajar pohon, bekerja dengan palu dan paku.
+\
+`"……"@
+` Apa yang dia lakukan?@ Homeroom mulai tinggal beberapa menit lagi.@
+`"[line=3]Mungkin dia tidak punya jam."@
+` Untuk saat ini, cuma itu dugaan terbaik yang bisa kupikirkan.@
+` …… Tapi, sudah melihatnya lalu mengabaikannya begitu saja rasanya agak kejam.@
+` Aku mendekatinya pelan-pelan, berusaha tidak mengagetkannya, lalu bicara.
+\
+bg #000000,lshutter,800
+bg "event/cel_e01",lshutter,800
+play "*3"
+`"Hei, homeroom sebentar lagi mulai."@
+`"Hah?"@
+` Gadis yang berjongkok itu mengangkat wajahnya.@ Pita di seragamnya menunjukkan warna kelas tiga.@
+`"……"@
+` Siswi senior itu menatapku sambil memegang palunya.@
+`"Eh… anu…"@
+` Tatapannya di balik kacamata itu begitu lurus sampai aku merasa seperti tersedot.@
+` Matanya yang serius membuatku ingin minta maaf karena sudah mengganggunya.@
+` Penyangga tanaman di hadapannya sudah lapuk dan tak bisa dipakai lagi.
+\
+` …… Kalau dipikir-pikir, halaman belakang sekolah kami kondisinya sangat tidak terurus.@
+` Penyangga tanaman terbengkalai, dan petak bunga tak dirawat.@
+` Rupanya para guru berniat menyuruh murid kerja bakti besar-besaran di akhir tahun, jadi petugas pemeliharaan tidak mengerjakan apa pun sejak musim panas.
+\
+` [line=3]Aku memahami situasinya dalam sekali pandang.@
+` Gadis berpalu itu sedang memperbaiki penyangga yang rusak, tak peduli seragamnya yang rapi jadi kotor.@ Dahinya berkeringat, dan kelihatannya ia sudah mengayunkan palunya dengan sangat serius.@
+` …… Tapi setahuku, di sekolah ini tidak ada orang yang ditugasi memperbaiki fasilitas umum.@
+`"Anu… Ada apa?"
+\
+` Siswi senior itu bertanya sambil membetulkan kacamatanya yang miring.@
+`"Eh, tidak apa-apa.@ Aku cuma penasaran kamu sedang apa."@
+`"Ah… seperti yang kamu lihat, aku sedang membetulkan penyangganya."@
+` Ya.@ Itu kelihatan.@
+`"Bukan itu maksudku.@ Aku penasaran kenapa kamu melakukan hal seperti ini.@ Bukannya nanti juga diurus petugas pemeliharaan?"@
+`"Ahaha…"@
+` Siswi senior itu tertawa untuk menutupi rasa malunya.
+\
+`"Aku ini tipe orang yang tidak tahan melihat berantakan seperti ini.@ Aku tidak bisa membiarkannya begitu saja."@
+` Sepertinya ia memperbaiki penyangga itu karena tidak sanggup membiarkannya tetap begitu.@
+`"……"@
+` Senpai yang aneh.@
+`"Makanya kamu perbaiki sendiri?@ Kalau tidak suka berantakannya, kenapa tidak usah lewat sini saja?"@
+`"Yah, kelasku di sebelah sana."@
+` Senpai menunjuk kelas di lantai dua yang menghadap halaman.
+\
+`"Tempat dudukku di dekat jendela, jadi gampang sekali melihat halaman… Yah, biasanya aku tahan saja, tapi waktu duduk hari ini, aku kaget melihat semua penyangga di daerah ini rusak."@
+` Wajah Senpai mendung, seakan berkata, "Parah sekali, kan?"@
+` …… Rupanya ia kesal, walaupun tidak kelihatan benar-benar marah.
+\
+`"Kan ada pepatah, 'tempalah besi selagi panas'.@ Aku pinjam peralatan dari kantor tata usaha, dan memutuskan memperbaikinya sendiri."@
+br
+` Dan begitulah, penjelasannya selesai.@
+br
+` Setelah membungkuk, Senpai kembali memaku.
+\
+`"…… Baiklah, aku paham semua itu, tapi bagaimana kalau sampai di sini dulu?@ Homeroom mulai kurang dari lima menit lagi, dan kalau separah ini, bukannya sekolah bakal segera memperbaikinya?"@
+`"Tidak boleh!"@
+` Sambil menggenggam palunya, senpai berkacamata itu menggeleng kuat-kuat.
+\
+`"Dengan taman seperti ini aku tidak akan bisa konsentrasi, sekalipun masuk kelas.@ Pelajaran cuma akan terdengar seperti omong kosong, lalu guru akan bilang, 'Hei, kamu! Lihat apa kamu?' Aku pasti dimarahi!"@
+` Senpai terus menggenggam palu sambil menegaskan maksudnya.@
+`"…… Yah, kurasa guru memang bakal kesal kalau kamu terus melihat ke luar."@
+`"Iya, kan?@ Makanya harus kukerjakan sekarang."@
+` Setelah itu, Senpai memulai lagi perbaikannya, memalu dengan kikuk.@ Jelas ia tidak terbiasa memakai palu.
+\
+bg "bg/bg_04",crossfade,400
+` *Tak* *Tak* bunyi palu saat menghantam kayu.@
+` …… Dilihat-lihat, penyangga yang rusak bukan cuma satu dua.@
+` Aku tidak bisa membayangkan berapa lama ia akan memperbaiki semuanya sendirian.@
+wave se_03
+!w2000
+` Bel mulai berbunyi.@
+`"…… Sepertinya jam pertama sudah mulai."@
+` Aku menyerah, mengingat keadaannya sudah sampai begini.@
+` Aku berjongkok tanpa bicara dan mulai membantu memperbaiki penyangga.
+\
+bg #000000,lshutter,800
+!w1000
+bg "bg/bg_04",lshutter,800
+` Begitu mulai membantu, aku segera sadar bahwa memperbaikinya ternyata tidak terlalu sulit.@
+` Meski siswi senior itu tidak terbiasa memperbaiki barang, ia tetap cukup terampil.@ Ia sudah menguasai caranya, dan pekerjaan berjalan cepat.
+\
+` Gerakan Senpai gesit dan tangkas, dan aku senang memperhatikannya.@ Ia benar-benar cekatan.@
+` …… Tahu-tahu, tinggal satu penyangga lagi yang harus diperbaiki.@
+br
+` Tiga puluh menit telah berlalu.@
+` Aku tidak bisa berlama-lama di sini, dan kalau tinggal satu, Senpai pasti tidak akan kesulitan.
+\
+`"Nah, aku pergi dulu."@
+` Aku berdiri dan menepuk-nepuk debu dari celanaku.@
+` Siswi berkacamata itu juga berdiri dan mulai menatapku.@
+ld c,"tachi/cel_t07a",crossfade,800
+\
+`"…?"@
+` Kalau dipikir-pikir, sebenarnya dia siapa?@
+` Tadi aku tidak memikirkannya karena sibuk, tapi begitu kuperhatikan, aku sadar ia sangat cantik.@
+` Orang secantik ini pasti dikenal semua anak laki-laki.@ Mereka pasti membicarakan "si cantik dari kelas tiga".
+\
+`"Anu… Aku harus pergi.@ Jangan terlalu memaksakan diri, Senpai."@
+ld c,"tachi/cel_t03",crossfade,400
+` Ia mengangguk patuh.@
+` …… Padahal ia lebih tua dariku, tapi rasanya seperti menghadapi orang yang lebih muda.@
+`"Terima kasih sudah membantuku.@ Aku senang kamu melakukannya."@
+` Ia membungkuk sekilas.
+\
+ld c,"tachi/cel_t04",crossfade,400
+`"Nanti saat istirahat siang aku pasti datang menyapa.@ Ah, jangan lupa cuci tangan, Tohno-kun."@
+`"Senpai juga."@
+` Setelah itu, aku melambaikan tangan dan pergi.@
+br
+` …… Tunggu.@
+br
+`"…… Hah?@ Apa kita pernah bertemu, Senpai?"@
+`"Eeeh!?"@
+` Senpai berseru kaget, lalu dengan jail memasang wajah murung.
+\
+ld c,"tachi/cel_t09",crossfade,400
+`"Tohno-kun, kamu sudah lupa padaku?"@
+`"…?"@
+` Lupa?@ Tidak, kurasa tidak.@ Kalau aku pernah bertemu wanita secantik dia, mana mungkin aku lupa…@
+`"…… Anu…"@
+` Ia mendongak menatapku dengan pandangan menuduh.@
+` Mata itu… aku yakin… pernah kuingat dari suatu tempat… bukan?@
+bg #ffffff,crossfade,400
+bg "bg/bg_04",crossfade,400
+ld c,"tachi/cel_t09",notrans,0
+` …… Kalau dipikir-pikir, kami pernah saling menyapa sekali dua kali sebelumnya… kan?
+\
+`"Ciel-senpai… bukan?"@
+` Dengan waswas, kucoba menyebut namanya.@
+ld c,"tachi/cel_t04",crossfade,400
+`"Iya, dan aku senang kamu ingat.@ Kamu kelihatannya tipe yang suka melamun lalu lupa, Tohno-kun."@
+` …… Kurasa aku bukan tukang melamun, tapi kenyataan bahwa aku lupa tidak bisa dibantah.@
+ld c,"tachi/cel_t03",crossfade,400
+`"Kalau begitu, sampai nanti.@ Maaf sudah menahanmu."@
+cl c,crossfade,400
+` Ciel-senpai membungkuk lagi.@ Kupandangi ia pergi, lalu aku berjalan menuju gedung sekolah.
+\
+playstop
+bg #000000,lcartain,800
+bg "bg/bg_06a",lcartain,800
+play "*3"
+` Saat sampai di kelas, sudah masuk jeda setelah jam pertama.
+\
+` Aku menyelinap masuk selagi semua orang sibuk mengobrol.@
+` Mejaku ada di kursi dekat jendela di baris paling belakang, jadi aku bisa mengendap ke sana tanpa menarik perhatian.@
+` Lalu, saat absen di jam kedua, semua orang mungkin akan bilang, "Lho, sejak kapan Tohno di sini?".@
+` Itu keunikan aneh di kelas yang selebihnya membosankan.@
+br
+` [line=4]Tapi sepertinya rencana itu tidak akan berhasil kali ini.
+\
+ld c,"tachi/ari_t01",lshutter,400
+`"Yo, tukang bolos!@ Sama sekali bukan kamu banget, datang telat."@
+`"……"@
+` Aku mendesah.@
+` Rasanya kenyataan dipalu kembali ke dalam kepalaku setelah waktu menyenangkan yang kuhabiskan bersama Senpai.
+\
+ld c,"tachi/ari_t03",crossfade,400
+`"Apa-apaan muka kecutmu itu?@ Telat pas aku justru tepat waktu… maksudmu apa, hah?"@
+`"…… Hei, dengar, aku datang ke sekolah bukan demi kamu, tahu."@
+`"Apa!?@ Tapi aku datang ke sekolah demi kamu!@ Nggak adil banget!"@
+`"……"@
+` Aku kehabisan kata-kata.@
+` Aku bertanya-tanya, seperti sudah berkali-kali sebelumnya, bagaimana aku bisa sampai kenal orang ini.
+\
+` Rambutnya dicat oranye, telinganya ditindik.@
+` Tatapan galaknya seakan berteriak bahwa ia siap berkelahi dengan siapa saja, kapan saja, ditambah pakaiannya yang urakan.@
+` Inui Arihiko adalah satu-satunya berandalan berjiwa bebas di SMA kami yang berorientasi ke perguruan tinggi.
+\
+ld c,"tachi/ari_t01",crossfade,400
+`"Kita ini musuh bebuyutan sejak SMP, kan?@ Kalau kamu pasang muka santai begitu di depan sainganmu, siap-siap saja kena masalah!"@
+` Pokoknya, Arihiko itu orang yang berisik.@
+`"Yo!@ Pagi, Tohno!"@
+` Tahu-tahu, semua orang di kelas menoleh ke arahku dan menyapa.
+\
+`"…… Diam, Arihiko.@ Kamu merusak kesempatanku menyelinap masuk kelas tanpa ketahuan!@
+` Lagi pula, kenapa aku jadi 'saingan'-mu?@ Banyak cowok tangguh lain di sekitar sini, jadi berhenti menggangguku."@
+` …… Yah, dia masih berutang hampir 10.000 yen padaku sejak SMP, jadi kurasa itu memang membuatnya musuhku.@
+ld c,"tachi/ari_t04",crossfade,400
+`"Kenapa kamu jahatnya cuma sama aku, Tohno?@ Ke orang lain kamu kayak orang suci.@ Nggak adil."@
+`"Apa, baru sadar sekarang?@ Hidup memang tidak adil."@
+`"…… Kamu beneran cuma jahat sama aku."@
+` Aku tidak sengaja berusaha keras bersikap dingin pada Arihiko.@ Hubungan kami memang begitu.
+\
+`"Ngomong-ngomong, Arihiko, apa yang dilakukan tukang begadang langganan telat yang baru nongol jam pelajaran kedua, di homeroom begini?@ Ini agak… tidak, sangat aneh."@
+ld c,"tachi/ari_t01",crossfade,400
+`"Ahaha… Aku juga mikir begitu.@ Kayaknya datang tepat waktu itu bukan cuma buat saat aku kebetulan bangun pagi."@
+`"…… Yah, aku tidak akan mengomentari hobimu, tapi yang kutanyakan kenapa kamu bangun pagi."@
+`"Kenapa aku bangun pagi?@ Emm… Kayaknya karena sejak ada heboh-heboh itu aku nggak bisa keluyuran sampai malam, jadi sekarang malam-malam aku beneran tidur.@ Kamu pasti sudah dengar soal pembunuhan berantai itu, kan?"
+\
+cl c,crossfade,400
+` …… Pembunuhan berantai…?@
+br
+`"…… Begitu.@ Kalau dipikir-pikir, aku memang dengar soal semacam itu."@
+` Ada sedikit sesal karena harus diingatkan oleh Arihiko.@
+` Dua tiga hari ini aku sibuk menimbang-nimbang mau kembali ke keluarga Tohno atau tidak, jadi sama sekali tidak mengikuti berita.
+\
+`"Apa namanya tadi?@ Mereka kasih julukan yang seram banget, semacam 'Pembunuhan Berantai Ganjil' atau apalah."@
+ld l,"tachi/ari_t04",notrans,0
+`"Ada lagi.@ Sejauh ini, semua korbannya gadis muda.@ Korban kedelapan baru dua hari yang lalu!@ Dan yang paling parah, mereka semua… tunggu, mereka diapain, ya?"@
+` Arihiko memiringkan kepala, berpikir.@
+`"……"@
+` Bodoh sekali aku bertanya padanya.@
+ld l,"tachi/ari_t02",crossfade,400
+`"Oh iya, ingat sekarang!@ Semua korbannya punya sayatan berbentuk salib di leher!"
+\
+ld r,"tachi/stk_t01",lshutter,400
+`"…… Bukan, Inui-kun.@ Semua yang terbunuh kehilangan banyak darah."@
+`"Oh iya, itu dia.@ Katanya semacam vampir zaman modern atau apalah."@
+`"Hmph.@ Kamu tahu banyak soal ini, ya, Yumizuka-san."@
+`"Tidak juga.@ Kejadiannya di kota ini, jadi masuk berita.@ Mau tidak mau pasti teringat."@
+` …… Begitu.@
+` Kukira kejadiannya di kota tetangga… tapi rupanya sudah pindah ke sini.
+\
+ld l,"tachi/ari_t01",crossfade,400
+`"Yah, pokoknya begitulah ceritanya.@ Aku pun nggak bakal keluyuran malam-malam kalau ada pembunuh berkeliaran.@ Makanya belakangan ini aku bangun jam tujuh."@
+`"…… Apa, cuma itu?@ Alasan yang masuk akal tidak bikin cerita jadi seru.@ Di mana asyiknya?"@
+` Aku duduk sambil meladeni Arihiko.@
+`"Wah, dingin amat.@ Apa, pagi ini kamu sudah pingsan gara-gara anemia?"@
+`"Aku baik-baik saja, terima kasih sudah bertanya.@ Kalau aku anemia dua puluh empat jam sehari, aku sudah mati sekarang."@
+`"Iya, bener juga.@ Kalau kamu bilang nggak apa-apa, ya berarti nggak apa-apa."
+\
+wave se_03
+!w1000
+` Bel berbunyi saat kami masih mengobrol.@
+`"Hei, pelajaran mau mulai.@ Cepat kembali ke tempat dudukmu."@
+`"Iya, oke.@ Oh, ngomong-ngomong, hari ini kita makan siang di kantin, bukan di atap.@ Aku sudah mengundang tamu spesial, jadi nantikan saja!"@
+cl l,lshutter,400
+` Sambil tertawa penuh siasat, Arihiko kembali ke tempat duduknya.@
+`"Sampai nanti, Tohno-kun."@
+`"Ah… iya.@ Maaf sudah menahanmu, Yumizuka-san."@
+cl r,lshutter,400
+` Langkah ringannya mengetuk lantai saat ia kembali ke mejanya.@
+` …… Tapi.@
+` Masih jadi misteri bagiku kenapa ia ikut dalam obrolan kami.@ Ia cuma teman sekelas kami.
+\
+playstop
+bg #000000,lshutter,1500
+!w1000
+bg "bg/bg_06a",lshutter,800
+` Sekarang istirahat siang.@
+` Nah, sebaiknya aku makan siang di mana?
+\

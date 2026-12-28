@@ -1,0 +1,246 @@
+bg "bg/bg_01b",lcartain,800
+` Tidak ada yang perlu kulakukan, jadi aku bergegas meninggalkan sekolah.@
+` …… Kalau dipikir-pikir, sejak upacara penerimaan murid baru aku belum pernah keluar dari sekolah lewat gerbang utama.@
+`"Kurasa mulai sekarang ini jalan pergi-pulang sekolahku, karena aku tinggal di mansion…"
+\
+bg #000000,lcartain,800
+bg "bg/bg_24b",lcartain,800
+` Keluar dari gerbang utama, aku sampai di persimpangan yang menuju kawasan perumahan.@
+` Di titik inilah jalan ke kota dan jalan ke kawasan perumahan, tempat mansion itu berada, berpisah[line=3]
+br
+play "*3"
+ld c,"tachi/stk_t01",lshutter,800
+`"Oh, Tohno-kun."@
+` Tiba-tiba, aku berpapasan dengan Yumizuka.@
+`"Ah… Halo, Yumizuka-san."@
+` …… Mungkin gara-gara godaan Ciel-senpai, tapi aku merasa agak malu.@
+` Yumizuka-san menatapku, bingung.
+\
+`"Eh… Yumizuka-san?@ Ada sesuatu di wajahku?"@
+`"Um, aku penasaran kamu sedang apa di sini, Tohno-kun.@ Bukannya rumahmu ke arah sebaliknya?"@
+`"Ah… Yah, sampai kemarin memang begitu, tapi mulai hari ini aku tinggal di tempat lain.@ Mulai sekarang, aku akan tinggal di tempat di atas bukit di ujung kawasan perumahan itu."@
+ld c,"tachi/stk_t07",crossfade,400
+`"Ah, jadi itu yang kamu bicarakan tadi pagi."@
+` Yumizuka menepukkan kepalan tangan ke telapak tangannya yang terbuka, tanda mengerti.@
+` …… Yah, tanpa bermaksud memuji-muji, gerakan itu kelihatan luar biasa manis.
+\
+`"…… Betul.@ Kurasa tidak ada gunanya menyembunyikannya darimu, karena kamu sudah tahu.@ Hari ini aku meninggalkan waliku, keluarga Arima, dan kembali ke rumah asliku."@
+ld c,"tachi/stk_t13",crossfade,400
+`"Rumah aslimu… Maksudmu mansion Tohno-san?"@
+`"Iya.@ Menurutku itu juga tidak begitu cocok buatku."@
+ld c,"tachi/stk_t01",crossfade,400
+`"Begitu.@ Ternyata kamu memang pangeran di atas bukit.@
+` Tadinya itu rahasia yang cuma diketahui Inui-kun dan aku, tapi sekarang kurasa semua orang akan tahu."@
+` Dengan senyum tipis, Yumizuka melayangkan pandangan ke kejauhan.@
+` Ia memandang ke arah cakrawala, seakan sedang melihat mansion Tohno di kejauhan di puncak bukit.
+\
+`"Tapi apa kamu akan baik-baik saja?@ Sekalipun itu rumahmu, kamu sudah pergi delapan tahun, kan?@ Apa kamu tidak takut, atau khawatir?"@
+`"Iya.@ Sebenarnya aku agak waswas.@ Sejak awal aku tidak pernah suka mansion itu, dan sekarang rasanya juga bakal seperti rumah orang lain.@ Tapi tetap saja[line=3]"@
+br
+` …… Aku tidak bisa hidup tanpa beban sendirian dan membiarkan adikku Akiha di sana seorang diri.@
+` Sewaswas apa pun aku, aku harus kembali ke mansion itu.
+\
+`"[line=3]Bagaimanapun, itu tetap rumahku.@ Kurasa wajar saja kalau aku kembali."@
+`"…… Begitu.@ Ah, maaf sudah menahanmu, Tohno-kun.@ Kamu pasti sedang buru-buru, kan?"@
+`"Tidak, tidak juga.@ Aku cuma jalan santai pulang."@
+`"Ah… begitu."@
+cl a,crossfade,400
+` Entah kenapa, Yumizuka tampak murung dan terdiam.
+\
+`"…… Ada apa, Yumizuka-san?@ Kamu tidak enak badan?"@
+` Aku memecah keheningan,
+` tapi ia terus menunduk tanpa mengangkat kepala.@
+`"……"@
+` Aku tidak bisa meninggalkannya begitu saja, jadi aku tetap berdiri di situ, memandanginya.@
+br
+` [line=3]Lalu.
+\
+ld c,"tachi/stk_t07",crossfade,400
+`"A… anu!"@
+`"Iya, ada apa?"@
+`"Um… eh… aku pulang lewat jalan yang sama denganmu, sampai kita tiba di bukit…"@
+`"Masa?@ Kalau begitu, ayo jalan bareng sampai sebagian jalan."@
+`"…… Eh?"@
+` Mata Yumizuka melebar dan sejenak ia berdiri kaku.@
+`"I… iya!@ Kamu benar.@ Kita pulang lewat jalan yang sama, jadi tidak aneh kalau kita jalan bareng sampai sebagian jalan, kan!?"@
+ld c,"tachi/stk_t03",crossfade,400
+` Ia mengatakan semua itu dengan suara yang kelewat riang, lalu berdiri tepat di sampingku.
+\
+`"Pas sekali waktunya.@ Aku tidak begitu hafal jalanan di sekitar sini, jadi kamu mau menunjukkan jalan?"@
+ld c,"tachi/stk_t07",crossfade,400
+`"Tentu.@ Kalau begitu, kita lewat jalan ini.@ Ini jalan belakang yang tembus sampai ke jalan di bukit."
+\
+cl a,crossfade,400
+bg #000000,lcartain,800
+bg "bg/bg_23b",lcartain,800
+` [line=3]Aku berjalan pulang sambil mengobrol dengan Yumizuka.@
+br
+` Mengobrol dengan Yumizuka bukan sesuatu yang istimewa, tapi menyenangkan dengan cara yang menenteramkan.@
+` …… Terlepas dari apa kata Arihiko, Yumizuka Satsuki punya pembawaan yang lembut, dan aku merasa aman berada di dekatnya.
+\
+ld c,"tachi/stk_t03",crossfade,400
+`"[line=3]Huhu."@
+` Saat kami sedang mengobrol, Yumizuka tiba-tiba tertawa seperti teringat sesuatu.@
+`"Ada apa, tiba-tiba?@ Aku ada bilang yang lucu?"@
+`"Tidak, bukan itu.@ Cuma, mulai besok, aku akan berangkat sekolah lewat rute yang sama denganmu."@
+` Ia tertawa, tampak benar-benar bahagia.@
+` Wajah tersenyum yang polos itu cukup untuk membuatku senang saat memandanginya.
+\
+cl a,crossfade,400
+` …… Sampai sekarang aku tidak menyadarinya.@
+` Sekalipun penampilan dan tingkahnya dikesampingkan, Yumizuka Satsuki itu lumayan manis.@
+` Pelan-pelan aku mulai paham kenapa anak laki-laki di kelas kami begitu heboh soal dia selama ini.
+\
+` Obrolan kami terhenti.@
+` Aku terpesona begitu saja oleh senyum Yumizuka, dan kami berdua terdiam.@
+` Tanpa berkata apa-apa, kami berjalan menuju kawasan perumahan di bawah matahari terbenam.@
+` Tiba-tiba[line=3]
+\
+playstop
+bg "event/stk_e03",crossfade,800
+br
+`"Hei, apa kamu ingat yang terjadi waktu liburan musim dingin kelas dua SMP?"@
+br
+` Yumizuka bergumam.@
+`"……?"@
+` Aku memiringkan kepala.@
+` Liburan musim dingin kelas dua SMP adalah saat aku mendaftar ikut pelajaran tambahan di sekolah karena tidak enak terus berada di rumah keluarga Arima.@
+` Aku cukup mengingatnya, tapi aku masih tidak paham kenapa ia menanyakannya.
+\
+`"Sudah kuduga.@ Orang seperti Tohno-kun tidak mungkin ingat."@
+` Kecewa, bahu Yumizuka merosot.
+\
+`"Di SMP kita ada dua gudang olahraga, ingat?@ Satu gudang baru yang dipakai klub-klub besar, satu lagi gudang lama yang dipakai klub-klub kecil seperti Badminton.@
+` Gudang lama itu ada masalahnya, pintunya tidak pas, jadi sering kali tidak bisa dibuka."
+\
+` Gudang lama… Bangunan beton kecil di belakang gedung olahraga itu…?
+\
+`"Ah, gudang itu.@ Yang tidak dipakai lagi setelah ada murid yang terkurung di dalamnya."@
+`"Iya, yang itu.@ Muridnya anak kelas dua dari klub Badminton."@
+`"[line=4]Ah!"@
+br
+` Iya, memang pernah ada kejadian seperti itu.
+\
+playstop
+play "*7"
+bg #000000,tshutter,800
+monocro #0000ff
+bg "bg/ima_06",bshutter,800
+` Waktu itu awal tahun baru, pada hari musim dingin yang menusuk.@
+` Setelah tiga hari pertama tahun baru lewat, aku mendaftar pelajaran tambahan dan minta tinggal di sekolah untuk bantu-bantu karena tidak enak terus berada di rumah keluarga Arima.@
+` Tapi itu pun cuma sampai pukul lima sore.@
+` Hari sudah gelap, dan aku terpaksa keluar dari kelas karena semua guru mau pulang.
+\
+` Pertengahan musim dingin.@
+` Meskipun baru pukul lima, sekeliling sudah benar-benar gelap.@
+` Prakiraan cuaca meramalkan salju hari itu, dan dinginnya luar biasa menggigit.@
+` Maka, tepat saat kuputuskan untuk langsung pulang, kudengar bunyi gedoran dari gudang lama dan aku pergi memeriksanya.
+\
+` [line=3]Ada orang di dalam?@
+br
+` Aku bertanya, dan terdengar suara beberapa siswi menyahut dari dalam gudang.@
+` Mereka sudah terkurung di sana selama dua jam.@ Saat membereskan peralatan klub, mereka menutup pintu karena kedinginan, dan sekarang pintunya tidak mau terbuka lagi.@
+` Bagaimanapun caranya mereka tidak bisa membuka pintu itu, dan minta aku memanggil guru untuk menolong.
+\
+` …… Tapi semua guru sudah pulang.@ Sekalipun kutelepon mereka sekarang, paling tidak butuh satu jam lagi.@
+` Dingin hari itu benar-benar parah.@
+` Dalam dingin yang sepantasnya menurunkan salju, kupikir kejam membiarkan gadis-gadis itu terjebak di gudang sejam lagi hanya dengan seragam olahraga.
+\
+` Setelah sempat ragu dan memastikan tidak ada orang lain di sekitar, kulepas kacamataku dan kupotong "garis" pada pintu gudang.@
+` Pintunya terbuka, dan sekitar lima siswi, bermata merah karena menangis, berhamburan keluar[line=3]
+\
+bg #000000,crossfade,800
+monocro off
+bg "bg/bg_23b",crossfade,400
+`"…… Kalau dipikir-pikir, memang pernah ada kejadian begitu.@
+` Tapi aku kaget kamu tahu soal itu.@ Kapten klub badminton yang terkurung itu bilang padaku, 'Ini menyangkut kelangsungan hidup klub, jadi jangan bilang siapa-siapa.' Nadanya hampir seperti mengancam."@
+`"Oh, Tohno-kun!@ Kamu sama sekali tidak tertarik tahu siapa yang terkurung di dalam, ya?@
+br
+` Dengar.@ Aku salah satu anggota klub badminton itu."@
+` Yumizuka terdengar merajuk.@
+` Eh… Jadi dengan kata lain…
+\
+bg "event/stk_e03",crossfade,800
+`"[line=3]Aku masih mengingatnya dengan jelas.@ Kalau kupikir sekarang, cuma terkurung di gudang, tapi waktu itu dingin dan gelap, dan aku sangat cemas.@
+` Semua mengira kami akan mati beku seperti itu.@
+` Perutku juga keroncongan kelaparan.@ Aku sudah hampir ambruk."@
+`"Hmm… Pasti berat, ya."@
+` Aku tidak bisa benar-benar ikut merasakannya, jadi kuberi tanggapan setengah hati.@
+` Tak ambil pusing, Yumizuka melanjutkan kenangannya, mengungkit lagi kejadian lama.
+\
+`"Dan tepat saat semua orang menggigil, kamu datang dan bertanya, 'Ada orang di dalam?' dengan suara datarmu yang biasa… terus kaptennya marah dan teriak, 'Masa tidak kelihatan!?'… Kamu ingat?"@
+`"Iya, ingat.@ Ada bunyi keras waktu dia melempar pemukul ke pintu.@ Aku benar-benar kaget."@
+`"Betul itu!" kata Yumizuka sambil tertawa.
+\
+`"Tapi waktu kami dengar semua guru sudah pulang, kami benar-benar putus harapan.@
+` Semenit lagi saja di sana kami sudah tidak tahan, tapi kami harus menghadapi kemungkinan terjebak sampai besok.@
+` Tepat saat kami sedang memikirkan betapa menyedihkannya dunia ini, kamu mengetuk pintu dan bilang, 'Mungkin aku bisa membuka pintunya, kalau kalian bisa merahasiakannya.'"@
+`"Iya.@ Terus kudengar gedoran lagi, dan ada yang bilang, 'Kalau bisa dibuka segampang itu, kami tidak bakal menderita di sini!'.@ Dia benar-benar marah."
+\
+`"Ahaha.@ Iya, kaptennya merasa bertanggung jawab karena kami terkurung, jadi stok sabarnya tidak banyak.@ Tapi tidak lama setelah itu, pintunya terbuka.@
+` Semua senang karena mengira pukulan pemukul si kapten pasti berhasil, lalu berlari keluar, tapi aku memperhatikanmu yang berdiri tanpa tujuan di dekat pintu."
+\
+` Yumizuka menatapku dengan hangat.@
+` …… Tapi itu cuma membuatku serbasalah.@
+` Bagiku itu tidak berarti apa-apa, jadi aku tidak bisa benar-benar menghargai rasa terima kasihnya.
+\
+`"Waktu itu aku menangis hebat.@ Mataku rasanya sampai bengkak, dan kelihatannya parah sekali.@ Menurutmu apa yang kamu katakan waktu melihatku begitu?"@
+`"Entahlah.@ Aku bilang apa?"@
+` …… Aku benar-benar tidak ingat, jadi aku bertanya, seolah itu perbuatan orang lain.@
+` Meski begitu, Yumizuka tetap menatapku dengan gembira.
+\
+`"Kamu menaruh tangan di kepalaku dan bilang, 'Cepat pulang, lalu makan Ozouni'.@ Aku agak malu karena aku menggigil hebat kedinginan."@
+`"……"@
+`"Hmm." Aku mengernyit.@
+` Aku tidak tahu apa maksudku waktu itu.
+\
+`"Kurasa maksudmu supaya aku menghangatkan badan dengan makan Ozouni."@
+`"…… Begitu.@ Waktu itu memang baru lewat Tahun Baru."@
+` …… Kedengarannya memang hal konyol yang bakal kuucapkan.@
+` Setelah diceritakan begini, aku menyesal tidak memilih kata-kata yang lebih bagus.
+\
+`"Waktu itu kupikir, di sekolah banyak orang yang bisa diandalkan, tapi kalau suatu saat aku benar-benar butuh diselamatkan, orang seperti Tohno-kun-lah yang akan menyelamatkanku."@
+`"Kamu berlebihan.@ Begini, itu seperti anak ayam yang mengira manusia pertama yang dilihatnya adalah induknya.@ Aku cuma kebetulan menolongmu."@
+`"Itu tidak benar…!@ Sejak itu, aku benar-benar percaya kamu akan datang menolongku apa pun masalahnya."@
+` Raut wajahnya sangat mantap.
+\
+bg "bg/bg_22b",tshutter,800
+`"Kamu terlalu tinggi menilaiku, Yumizuka-san.@ Aku bukan orang yang seandal itu."@
+ld c,"tachi/stk_t07",crossfade,400
+`"Tidak apa-apa.@ Itu yang kupercayai, jadi biarkan aku terus mempercayainya."@
+` Ia mengatakannya sambil menatap lurus ke arahku, dan aku terlalu malu untuk membantah.
+\
+`"[line=2]Yah, kurasa kamu boleh percaya sesukamu."@
+ld c,"tachi/stk_t03",crossfade,400
+`"Iya, kan?@ Jadi kalau suatu saat aku terjepit, kamu akan datang menolongku, kan?"@
+` Yumizuka bertanya sambil tersenyum.
+\
+` …… Jujur saja, itu agak merepotkan.@
+` Terlepas dari apa yang ia pikirkan, aku bukan tipe orang yang bisa melakukan segalanya.@
+` Bukan… tapi saat ia menghadapku dengan senyum itu, aku tidak ingin menghancurkan kepercayaannya padaku.
+\
+`"Iya.@ Kalau masih dalam kemampuanku, aku akan menolongmu."@
+`"Yap!@ Terima kasih, Tohno-kun.@ Aku tahu agak terlambat mengatakannya, tapi aku benar-benar senang karena ucapanmu padaku waktu itu."@
+cl a,crossfade,400
+` Sambil berkata begitu, Yumizuka tiba-tiba berhenti.@
+` Dengan sendirinya, aku ikut berhenti.
+\
+!w500
+ld c,"tachi/stk_t13",crossfade,400
+`"Aku selalu ingin mengobrol denganmu seperti ini, Tohno-kun."@
+br
+` Di suaranya terselip sedikit nada sendu.@
+` Mungkin karena cahaya merah matahari terbenam, tapi entah bagaimana, Yumizuka tampak kesepian.@
+br
+`"…… Maksudmu?@ Kamu bisa mengobrol denganku kapan saja."@
+`"Tidak, tidak bisa.@ Inui-kun selalu ada di dekatmu, lagi pula… aku tidak bisa menjadi orang sepertimu, Tohno-kun."@
+` Dengan jawaban yang tertahan itu, Yumizuka menjauh dariku.
+\
+ld c,"tachi/stk_t03",lshutter,400
+`"Nah, rumahku ke arah sini, jadi sampai ketemu besok di sekolah."@
+`"Dadah!" Sambil tersenyum, Yumizuka melambaikan tangan dan mulai berjalan menyusuri jalan lain.
+\
+cl a,lshutter,800
+!w500
+bg #000000,lcartain,800
+playstop

@@ -1,0 +1,58 @@
+play "*2"
+wavestop
+bg "bg/bg_34a",notrans,0
+`"Pagi, Kohaku-san.@ Hari ini cerah sekali."@
+ld c,"tachi/koha_t05",lshutter,800
+`"Ya.@ Selamat pagi, Shiki-san."@
+` Kohaku-san menyampaikan salam paginya yang biasa dengan senyum di wajah.
+\
+ld c,"tachi/koha_t03",crossfade,400
+`"Apakah Anda tidur nyenyak semalam?@ Saya khawatir Anda merasa kurang nyaman, karena menginap di mansion yang masih asing."@
+`"Ah, tidak, tidak ada masalah.@ Lagi pula aku dulu tinggal di sini, dan sekarang ada kamu yang menjagaku, Kohaku-san."@
+ld c,"tachi/koha_t05",crossfade,400
+`"Oh, Anda pandai juga, Shiki-san."@
+`"Eh?@ Tidak, aku cuma bilang apa yang kupikirkan… aku pandai soal apa?"@
+` Kohaku-san cuma menatapku sambil tersenyum.@
+cl c,crossfade,400
+` …… Entah kenapa aku malu saat ia menatapku langsung, jadi kualihkan pandangan ke samping.
+\
+br
+` [line=3]Lalu,
+br
+ld c,"tachi/aki_t02",crossfade,400
+` Aku menyadari tatapan lain, yang sudah beberapa lama tertuju padaku tanpa suara.@
+cl c,crossfade,400
+`"Ah… hai."@
+` Aku melambai ringan untuk menyapanya.@
+` Akiha terus menatapku… atau mungkin, melotot lebih tepat.
+\
+`"Yah… um… selamat pagi, Akiha."@
+ld l,"tachi/aki_t18a",crossfade,400
+`"Oh?@ Nii-san tidak perlu memaksakan diri menyapaku.@ Silakan saja abaikan aku.@ Lagi pula, tampaknya Nii-san lebih suka menikmati pagi bersama Kohaku."@
+`"Uuh…"@
+` Kata-kata Akiha menyengat.@
+` …… Bukannya aku berniat mengabaikannya.@ Aku cuma menyapa Kohaku-san…
+\
+ld r,"tachi/koha_t02",crossfade,400
+`"Tolong jangan terlalu menggoda Shiki-san, Akiha-sama.@ Waktu kita tidak banyak, dan Shiki-san belum sarapan."@
+ld l,"tachi/aki_t03a",crossfade,400
+`"Yah, itu salah Nii-san sendiri karena bangun terlambat, bukan?@ Nii-san hanya menerima akibat dari membiarkan semuanya dikerjakan terburu-buru di pagi hari."@
+`"Hmph!" Akiha mendengus.@
+` …… Sepertinya kegagalanku menyapanya adalah satu lagi hal yang tidak ia sukai, selain keberatannya atas kemunculanku yang telat.
+\
+`"Um… Kohaku-san.@ Sarapanku sudah siap?"@
+ld r,"tachi/koha_t03",crossfade,400
+`"Ya, sudah saya tata di ruang makan.@ Silakan dinikmati dengan santai."@
+ld l,"tachi/aki_t18a",crossfade,400
+`"Tidak bisa, Kohaku.@ Nii-san tidak punya waktu untuk sarapan pada jam segini."
+\
+`"Hei, dengar, Akiha.@ Baru jam tujuh, jadi paling tidak aku masih punya waktu segitu.@ Dari sini ke sekolah cuma tiga puluh menit jalan santai, jadi aku bisa santai paling tidak sepuluh menit, kan?"@
+`"Apakah Nii-san mengatakan akan menyelesaikan sarapan hanya dalam sepuluh menit?@ Nii-san bukan anjing kelaparan, jadi jika akan sarapan, aku ingin Nii-san tidak terburu-buru."@
+`"[line=6]"@
+` Kata-kata Akiha memang benar-benar berduri.
+\
+cl a,crossfade,400
+`"Aku bukan anjing, Akiha[line=2]"@
+` Lalu aku teringat.@
+` Omong-omong soal anjing, ada kejadian semalam.
+\

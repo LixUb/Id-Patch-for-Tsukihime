@@ -1,0 +1,281 @@
+bg "bg/bg_06a",lcartain,800
+play "*3"
+` Aku sampai di kelas lebih pagi dari biasanya.@
+` "Fiuh." Aku berjalan ke mejaku di dekat jendela.@
+br
+`"Selamat pagi, Tohno-kun."@
+` Sebuah suara yang tak kukenal menyapaku.@
+`"[line=3]Eh?"@
+` Aku menoleh, bingung.@
+ld c,"tachi/stk_t01",lshutter,400
+`"Tohno-kun, Pak Guru mencarimu.@ Katanya beliau mau bicara soal rumahmu."
+\
+`"Hmm… Rumahku?@ Pasti soal kepindahanku."@
+` …… Seharusnya kemarin urusan administrasinya sudah kuselesaikan.@ Mungkin ada yang lupa kukerjakan.@
+`"[line=5]"@
+` Gadis itu tidak beranjak, tetap berdiri menatapku.@
+`"Eh… Selamat pagi, Yumizuka."@
+`"Iya.@ Selamat pagi, Tohno-kun.@ Ternyata kamu ingat namaku."@
+br
+` Sambil mengembuskan napas lega, Yumizuka Satsuki tersenyum tipis.
+\
+`"Aku bisa ingat nama teman sekelasku sendiri, tahu?@ Cuma, aku memang jarang mengobrol denganmu."@
+ld c,"tachi/stk_t03",crossfade,400
+`"Iya.@ Aku agak gugup mau mengajakmu bicara."@
+` Yumizuka tersenyum lagi.@
+` Ia tampak senang karena sesuatu.@
+cl c,crossfade,400
+`"……"@
+` Yumizuka terus menatapku seakan ingin mengatakan sesuatu lagi.@
+` …… Jujur saja, aku tidak begitu mengenalnya.@ Meski sekelas, berapa kali kami pernah bicara bisa dihitung.
+\
+` Tapi Yumizuka Satsuki adalah pusat perhatian.@
+` Ia sering jadi bahan obrolan anak laki-laki, dan di kalangan anak perempuan pun tak ada gosip buruk tentangnya.@ Singkatnya, ia tipikal idola kelas.@
+br
+` Wajar saja, ia selalu dikerumuni orang.@ Ia kebalikan total dari penyendiri seperti aku.@
+` Aku mungkin masih bisa ingat nama 'Yumizuka Satsuki', tapi tak ada alasan baginya untuk mengingat nama 'Tohno Shiki'.@ Sepertinya hari ini ada kebetulan-kebetulan merepotkan yang sedang bekerja.
+\
+ld c,"tachi/stk_t01",crossfade,400
+`"Tohno-kun.@ Anu… Boleh aku tanya?"@
+`"Kalau bisa kujawab, tanya sebanyak apa pun boleh."@
+`"Anu… anu… Maaf kalau ini urusan pribadi, tapi… tadi kamu bilang mau pindah… Apa kamu mau pindah ke tempat yang jauh?"@
+` Suaranya mengecil di ujung, seolah sulit untuk menanyakannya.@
+` Ia menautkan kedua tangannya supaya berhenti gelisah.
+\
+`"Aku tahu ini mendadak, tapi… apa kamu akan pindah sekolah?"@
+`"Ah, bukan, bukan.@ Aku pindah tempat tinggal, bukan pindah sekolah.@ Lagi pula rumah baruku masih di kota ini, jadi bukan masalah besar."@
+`"Oh… syukurlah."@
+` Yumizuka mengembuskan napas lega.@
+`"…?"@
+` Aneh sekali.@ Kenapa urusan sepele seperti aku pindah rumah bisa membuatnya bereaksi begitu?
+\
+`"Tapi… kamu akan meninggalkan keluarga Arima?"@
+`"Iya.@ Aku senang tinggal bersama mereka, tapi aku tidak bisa menumpang selamanya."@
+br
+` …… Hah?@
+` Bagaimana Yumizuka bisa tahu itu?@ Seharusnya tak ada orang di sekolah ini yang tahu aku tinggal bersama keluarga Arima, kecuali satu orang…
+\
+`"Yo, Tohno!"@
+` Suara lantang tanpa beban terdengar dari pintu kelas.@
+` Seolah sudah diatur, muncullah orang yang menjadi temanku sejak SMP.@
+cl c,crossfade,400
+ld c,"tachi/ari_t01",lshutter,400
+`"Hei, bukannya itu Yumizuka!@ Jarang-jarang nih lihat kamu ngobrol sama Tohno."@
+`"…… Pagi, Inui-kun." Yumizuka membuang muka sambil menjawab tanpa semangat.@
+` …… Kurasa ia bukan tipe yang bisa menanggapi baik orang seperti dia.
+\
+`"Tohno lagi godain cewek?@ Ada apa nih sebenarnya?@ Kukira kamu nggak tertarik sama cewek?"@
+` Arihiko meneriakkan leluconnya keras-keras.@
+`"Dasar bodoh, berhenti menyebar kebohongan.@ Aku ini cowok normal!@ Tentu saja aku tertarik pada perempuan."@
+ld c,"tachi/ari_t02",crossfade,400
+`"Oh, ya?@ Bagus deh, bro!@ Tapi zaman sekarang, cewek lebih terhibur kalau seleramu malah aneh.@ Tapi ya cuma terhibur, nggak bakal lanjut ke mana-mana!"@
+` Tawa riangnya yang tak ada habisnya menggema di kelas pagi itu.
+\
+` …… Aku menghela napas lagi.@
+` Sekali lagi aku bertanya-tanya, seperti sudah berkali-kali sebelumnya, bagaimana aku bisa sampai kenal orang ini.@
+br
+` Rambutnya dicat oranye, telinganya ditindik.@
+` Tatapan galaknya seakan berteriak bahwa ia siap berkelahi dengan siapa saja, kapan saja, ditambah pakaiannya yang urakan.@
+` Inui Arihiko adalah satu-satunya berandalan berjiwa bebas di SMA kami yang berorientasi ke perguruan tinggi.
+\
+`"Apa harus seberisik itu pagi-pagi begini?@ Aku lagi suntuk gara-gara macam-macam, jadi hari ini jangan dekat-dekat aku, ya?"@
+` Aku mengibaskan tangan untuk mengusirnya.@
+ld c,"tachi/ari_t04",crossfade,400
+`"Suntuk?@ Kenapa, bro?@ Lagi 'datang bulan', ya?"@
+`"…… Tunggu, kutarik ucapanku.@ Bukan cuma hari ini, jauhi aku seumur hidup.@ Suntukku cuma bakal makin parah kalau ada kamu."@
+cl c,crossfade,400
+` Tanpa menggubris Arihiko, aku menuju mejaku.@
+` Setelah menaruh tas dan duduk, aku meregangkan punggung.
+\
+ld c,"tachi/ari_t01",crossfade,400
+`"Hei, jangan main cuek begitu dong, Tohno.@ Sikap asalmu itu bisa nyakitin orang, lho."@
+`"Oh, baru tahu aku.@ Apa tidak ada cara untuk membunuh mereka saja sekalian?@ Kalau kamu bisa kasih tahu caranya, balas budinya akan kucoba padamu."@
+ld c,"tachi/ari_t03",crossfade,400
+`"…… Dingin amat, bro.@ Pagi ini kamu agak lebih jahat dari biasanya, ya?"@
+`"Kan sudah kubilang aku lagi suntuk?@ Orang lain lain soal, yang jelas aku tidak akan berbaik hati padamu."
+\
+` Arihiko mendesah.@
+`"…… Kenapa kamu jahatnya cuma sama aku, Tohno?@ Ke orang lain kamu kayak orang suci.@ Nggak adil."@
+`"Apa, baru sadar sekarang?@ Dunia memang tidak adil."@
+`"…… Kamu beneran cuma jahat sama aku."@
+br
+` Arihiko mendesah berlebihan sekali lagi.@
+` Aku tidak sengaja berusaha keras bersikap dingin pada Arihiko.@ Hubungan kami memang begitu.
+\
+`"Jadi, Arihiko, apa yang dilakukan tukang begadang langganan telat yang baru nongol jam pelajaran kedua, di homeroom begini?@ Ini agak… tidak, sangat aneh."@
+ld c,"tachi/ari_t02",crossfade,400
+`"Haha… Aku juga mikir begitu.@ Kayaknya datang tepat waktu itu bukan cuma buat saat aku kebetulan bangun pagi."@
+`"…… Yah, aku tidak akan mengomentari hobimu, tapi yang kutanyakan kenapa kamu bangun pagi."@
+ld c,"tachi/ari_t01",crossfade,400
+`"Kenapa aku bangun pagi?@ Emm… Kayaknya karena sejak ada heboh-heboh itu aku nggak bisa keluyuran sampai malam, jadi sekarang malam-malam aku beneran tidur.@
+` Kamu pasti sudah dengar soal pembunuh berantai itu, kan?"
+\
+`"…… Begitu.@ Kalau dipikir-pikir, aku memang dengar soal semacam itu."@
+` Ada sedikit sesal karena harus diingatkan oleh Arihiko.@
+` Dua tiga hari ini aku sibuk menimbang-nimbang mau kembali ke keluarga Tohno atau tidak, jadi sama sekali tidak mengikuti berita.
+\
+`"Apa namanya tadi?@ Mereka kasih julukan yang seram banget, semacam 'Pembunuhan Berantai Ganjil' atau apalah."@
+ld c,"tachi/ari_t04",crossfade,400
+`"Ada lagi.@ Sejauh ini, semua korbannya gadis muda.@ Korban kedelapan baru dua hari yang lalu!@ Dan yang paling parah, mereka semua… tunggu, mereka diapain, ya?"@
+cl c,crossfade,400
+` Arihiko memiringkan kepala, berpikir.@
+`"……"@
+` Bodoh sekali aku bertanya padanya.
+\
+ld l,"tachi/ari_t01",crossfade,400
+`"Oh iya, ingat sekarang!@ Semua korbannya dipotong-potong, terus disusun membentuk pola atau apalah!"@
+ld r,"tachi/stk_t01",crossfade,400
+`"…… Bukan, Inui-kun.@ Semua yang terbunuh kehilangan banyak darah."@
+`"Oh iya, itu dia.@ Katanya semacam vampir zaman modern atau apalah."@
+`"Hmph.@ Kamu tahu banyak soal ini, ya, Yumizuka-san."@
+`"Tidak juga.@ Kejadiannya di kota ini, jadi masuk berita.@ Mau tidak mau pasti teringat."@
+` …… Begitu.@
+` Kukira kejadiannya di kota tetangga… tapi rupanya sudah pindah ke sini.
+\
+`"Yah, pokoknya begitulah ceritanya.@ Aku pun nggak bakal keluyuran malam-malam kalau ada pembunuh berkeliaran.@ Makanya belakangan ini aku bangun jam tujuh."@
+`"…… Apa, cuma itu?@ Alasan yang masuk akal tidak bikin cerita jadi seru.@ Di mana asyiknya?"@
+ld l,"tachi/ari_t04",crossfade,400
+`"Wah, dingin amat.@ Apa, pagi ini kamu sudah pingsan gara-gara anemia?"@
+`"Aku baik-baik saja, terima kasih sudah bertanya.@ Kalau aku anemia dua puluh empat jam sehari, aku sudah mati sekarang."@
+`"Iya, bener juga.@ Kalau kamu bilang nggak apa-apa, ya berarti nggak apa-apa."
+\
+wave se_03
+!w1000
+` [line=3]Lalu…
+br
+` Bel berbunyi, memotong obrolan kami.@
+br
+`"Hei, pelajaran mau mulai.@ Cepat kembali ke tempat dudukmu."@
+` Dengan "Oke," Arihiko kembali ke tempat duduknya.@
+cl l,lshutter,800
+`"Sampai nanti, Tohno-kun."@
+`"Ah… Iya.@ Maaf sudah menahanmu, Yumizuka-san."@
+cl r,lshutter,800
+` Langkah ringannya mengetuk lantai saat ia kembali ke mejanya.
+\
+bg #000000,lshutter,800
+playstop
+bg "bg/bg_06a",lshutter,800
+` Jam pelajaran kedua usai.@
+` Wali kelas kami, yang juga guru matematika, memanggilku sambil keluar.@
+`"Tohno, berkasmu ada yang belum lengkap.@ Tolong mampir ke kantor tata usaha."@
+` Mestinya tidak lama, jadi aku akan ke sana sebelum jam ketiga mulai.@
+` Kantor tata usaha ada di lantai satu.@
+` Kelas dua ada di lantai tiga, tapi aku bisa kembali sebelum jam ketiga mulai kalau berlari.
+\
+bg #000000,lcartain,800
+bg "bg/bg_11a",lcartain,800
+` [line=5]Aku berlari.
+\
+bg #000000,lcartain,800
+bg "bg/bg_07a",lcartain,800
+` [line=5]Dan berlari.
+\
+bg #000000,lcartain,800
+bg "bg/bg_10a",lcartain,800
+` [line=5]Dan berla…
+wave se_10
+quakex 2,250
+bg #000000,notrans,0
+` …!?@
+` Benturan itu menjatuhkanku ke lantai, gedubrak!@ Kepalaku membentur sesuatu, dan dunia berputar di depan mataku.
+\
+`"Aduuh… Aduduh…"@
+` Kudengar suara di dekatku.@ Suara perempuan yang belum pernah kudengar.@
+` Sepertinya aku menabrak seseorang.@
+`"Maaf, kamu tidak apa-apa?" Aku masih belum bisa melihat sekeliling dengan jelas, tapi aku meminta maaf pada orang yang kutabrak.
+\
+`"Iya, aku tidak apa-apa… Kamu sendiri?@ Tidak apa-apa?"@
+` Tak ada sedikit pun nada menyalahkan dalam suara lembut itu.@
+` Aku tidak tahu siapa dia, tapi sepertinya ia mencemaskanku.@
+`"Ah… Iya, aku juga tidak apa-apa."@
+` Aku menggelengkan kepala lalu berdiri.@
+` Akhirnya, aku bisa melihat dengan jelas.
+\
+bg "bg/bg_10a",crossfade,800
+play "*2"
+ld c,"tachi/cel_t01a",crossfade,400
+`"Kamu benar tidak apa-apa?@ Dahimu bengkak, lho."@
+`"Eh…?"@
+` Terasa nyeri menusuk saat kucoba menyentuhnya.@
+` …… Persis seperti katanya, di dahiku sedang tumbuh benjolan yang luar biasa.
+\
+ld c,"tachi/cel_t09",crossfade,400
+`"Maafkan aku.@ Aku tidak memperhatikan jalan.@ Dahimu pasti sakit sekali, ya?" Siswi itu memandang wajahku dengan raut menyesal.@
+` Dari cara bicaranya yang formal, kukira ia anak kelas satu, tapi dari warna pitanya, ternyata ia kelas tiga… dengan kata lain, senpai-ku.@
+`"Tidak, tidak apa-apa, sungguh.@ Aku yang salah.@ Maaf sudah menabrak, Senpai."@
+` Aku membungkuk.
+\
+ld c,"tachi/cel_t12",crossfade,400
+`"Ah, kalau dipikir-pikir, kamu benar.@ Kamu tidak boleh berlari di lorong, tahu.@ Ada orang-orang seperti aku yang melamun sambil memandang ke halaman."@
+`"Iya, aku akan lebih hati-hati… Senpai tidak apa-apa?"@
+ld c,"tachi/cel_t03",crossfade,400
+`"Iya, aku cuma jatuh.@ Soalnya kamu menabrak dinding karena berusaha tidak menabrakku, Tohno-kun."@
+`"Masa?@ Pantas saja aku lihat bintang-bintang."@
+` Aku beruntung cuma dapat benjolan setelah menabrak dinding secepat itu.
+\
+`"Maaf soal itu, tapi melamun di lorong juga bahaya, Senpai."@
+ld c,"tachi/cel_t01a",crossfade,400
+`"Iya, aku akan lebih hati-hati."@
+` Senpai tersenyum dan mengangguk.@
+br
+`"……"@
+` Senyum yang tulus.
+\
+`"Eh… permisi, aku sebaiknya pergi."@
+` Sambil menepuk-nepuk debu dari celanaku, aku mulai berjalan ke kantor tata usaha.@
+ld c,"tachi/cel_t07a",crossfade,400
+` Tapi siswi senior itu terus memperhatikanku dari balik kacamatanya.@
+`"……"@
+` Tunggu, sebenarnya dia siapa?@
+` Perhatianku teralihkan karena menabraknya, tapi kalau dipikir-pikir, ia cantik.@
+` Kalau secantik ini, anak-anak laki-laki pasti sudah membicarakan "si cantik berkacamata dari kelas tiga".
+\
+`"Anu… Aku pergi dulu.@ Senpai juga sebaiknya kembali ke kelas.@
+` Ah, kalau ada yang sakit, datang saja ke kelasku.@ Aku Tohno dari Kelas 2-3.@ Aku akan bertanggung jawab."@
+` Ia mengangguk.@
+` …… Padahal ia lebih tua dariku, tapi rasanya seperti menghadapi orang yang lebih muda.
+\
+ld c,"tachi/cel_t01a",crossfade,400
+`"Baiklah.@ Kalau ada apa-apa, aku akan datang ke kelasmu saat istirahat siang.@ Ingat, Shiki-kun, kamu tidak boleh berlari di lorong."@
+`"Iya, tapi Senpai juga jangan melamun di lorong."@
+` Setelah itu, aku melambaikan tangan dan pergi.
+\
+br
+br
+br
+` [line=4]Tunggu.@
+br
+` Shiki-kun?@ Aku belum memberitahukan nama depanku padanya.@
+` Kalau dipikir-pikir… tadi ia juga menyebut namaku, kan…?
+\
+`"…… Hah?@ Apa kita pernah bertemu, Senpai?"@
+`"Eeeh!?"@
+` Senpai berseru kaget, lalu dengan jail memasang wajah murung.@
+ld c,"tachi/cel_t10a",crossfade,400
+`"Kamu jahat sekali, Tohno-kun!@ Kamu sudah lupa padaku?"@
+`"[line=4]?"@
+` Lupa?@ Tidak, kurasa tidak.@ Kalau aku pernah berurusan dengan wanita secantik dia, mana mungkin aku lupa…
+\
+`"…… Anu…"@
+` Ia mendongak menatapku dengan pandangan menuduh.@
+` Mata itu… aku yakin… pernah kuingat dari suatu tempat… bukan?@
+bg #ffffff,crossfade,400
+bg "bg/bg_10a",notrans,0
+` …… Kalau dipikir-pikir, kami pernah saling menyapa sekali dua kali sebelumnya… kan?
+\
+`"Ciel-senpai… ya?"@
+` Kusebut namanya dengan waswas.@
+ld c,"tachi/cel_t04",crossfade,400
+`"Iya, dan aku senang kamu ingat.@ Kamu kelihatannya tipe yang suka melamun lalu lupa, Tohno-kun."@
+` …… Kurasa aku bukan tukang melamun, tapi kenyataan bahwa aku lupa tidak bisa dibantah
+`"Kalau begitu, sampai jumpa.@ Kita bertemu lagi saat istirahat siang."@
+` Ciel-senpai membungkuk lagi.@ Aku memandanginya berjalan menyusuri lorong.
+\
+bg #000000,lcartain,1500
+playstop
+!w2000
+bg "bg/bg_06a",lshutter,800
+` Sekarang istirahat siang.@
+` Nah, sebaiknya aku makan siang di mana?
+\

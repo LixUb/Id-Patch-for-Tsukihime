@@ -1,0 +1,508 @@
+phase #000000,r,others,pro,0
+bg #ffffff,crossfade,800
+bg "bg/bg_51",crossfade,800
+wait 1000
+bg "bg/bg_51b",crossfade,800
+waveloop se_11
+` Saat sadar, aku sedang terbaring di ranjang rumah sakit.@
+` Tirai di jendela dekatku bergoyang lembut.@
+` Di luar hari begitu cerah,
+` dan angin kering menandakan berakhirnya musim panas.
+\
+`"Halo, Tohno Shiki-kun.@ Selamat atas kesembuhanmu."@
+br
+` Pria tua yang tak kukenal itu mengulurkan tangan untuk bersalaman.@
+` Kacamata berbingkai persegi dan senyum hangatnya sangat cocok dengannya.@
+` Pakaian putihnya yang rapi juga pas sekali untuknya.
+\
+`"Kamu mengerti apa yang kukatakan, Shiki-kun?"@
+`"…… Tidak.@ Kenapa aku ada di rumah sakit?"@
+`"Kamu tidak ingat, ya?@ Kamu mengalami kecelakaan mobil saat sedang berjalan.@
+` Dadamu tertusuk pecahan kaca, dan kecil kemungkinan kamu akan selamat."@
+` Sungguh tak pantas diucapkan seorang dokter, tapi ia mengatakannya sambil tetap tersenyum riang.
+\
+br
+br
+br
+br
+br
+br
+` [line=6]Tidak enak.@
+`     Rasanya tidak enak sekali.
+\
+`"…… Aku capek.@ Boleh aku tidur?"@
+`"Ya, kamu harus istirahat.@ Kamu harus fokus memulihkan diri, dan jangan memaksakan diri."@
+` Dokter itu masih tersenyum.@
+` Jujur saja, aku sudah tidak tahan melihat senyum itu…
+`"Boleh aku tanya sesuatu, Dokter?"@
+`"Ada apa, Shiki-kun?"@
+`"Kenapa badan Dokter penuh coretan?@ Dan ada retakan di seluruh dinding… Kenapa dindingnya retak-retak?"@
+br
+` Senyumnya lenyap hanya sekejap, lalu langsung kembali ke wajahnya.@ Ia berbalik dan pergi.
+\
+`"[line=3]Rupanya memang ada kerusakan otak.@ Hubungi Dr. Ashiya di bagian neurologi.@ Aku juga curiga matanya mungkin mengalami kerusakan.@ Gunakan siang ini untuk memeriksa matanya."@
+br
+` Dokter itu berbisik kepada perawat supaya aku tidak mendengarnya.
+\
+bg #000000,lshutter,1500
+bg "bg/bg_51b",lshutter,800
+`"……… Aneh.@ Badan semua orang penuh coretan."@
+` Garis-garis hitam zigzag yang berantakan, menjalar di seluruh lantai, dinding, langit-langit…
+` Aku tidak mengerti artinya, tapi melihatnya saja membuatku mual.@
+`"…… Itu apa, ya."@
+` Ranjang ini juga penuh dengan coretan garis.@
+` Saat kusentuh garis itu dengan jari, ujung jariku melesak masuk ke dalam retakan.@
+`"[line=3]Oh!"@
+` Sepertinya aku bisa menjangkau lebih dalam dengan benda yang lebih tipis, jadi kutelusuri garis itu dengan pisau buah yang tergeletak di meja samping ranjang.
+\
+` Aku sama sekali tidak mengeluarkan tenaga, tapi pisau itu tenggelam ke dalam ranjang sampai ke gagangnya.@
+` Karena seru, kuseret pisau itu sepanjang garis coretan.@
+br
+` BRUK!@
+br
+` Dengan bunyi berat, ranjang itu patah menjadi dua dengan rapi.@
+`"Kyaaaah!"@
+br
+` Gadis di ranjang sebelahku menjerit.@
+` Para perawat berlari menghampiri dan merebut pisau itu dariku.
+\
+bg #000000,crossfade,1500
+bg "bg/bg_55b",crossfade,1500
+`"Bagaimana caramu mematahkan ranjang itu, Shiki-kun?"@
+br
+` Para dokter tidak bertanya kenapa, tapi anehnya terus mendesak soal BAGAIMANA aku melakukannya.
+\
+`"Aku menelusuri garis itu, lalu patah.@ Hei, kenapa sih rumah sakit ini penuh retakan?"@
+`"Sebaiknya kamu hentikan itu, Shiki-kun.@ Tidak ada retakan seperti itu di mana pun.@
+` Sekarang katakan, bagaimana caramu mematahkan ranjang itu?@ Cerita saja, aku janji tidak akan marah."@
+`"[line=3]Sudah kubilang, aku cuma menelusuri garisnya pakai pisau…"@
+`"…… Begitu.@ Baiklah, obrolan ini kita lanjutkan besok."@
+br
+` Dokter itu pergi.@
+` Pada akhirnya, tak seorang pun percaya pada ceritaku.
+\
+wavestop
+bg #000000,lcartain,800
+bg "bg/ima_06",lcartain,800
+` Asalkan kujalankan pisau di sepanjang coretan itu, aku bisa memotong apa saja dengan rapi.@
+` Aku tidak perlu mengerahkan tenaga sama sekali.@
+` Semudah menggunting kertas.@
+` Ranjang, kursi, meja, dinding, lantai.@
+br
+` ……Belum pernah kucoba, tapi mungkin… tidak, pasti, manusia pun bisa.
+\
+` Tapi sepertinya tak ada orang lain yang bisa melihat garis-garis ini.@
+` Garis hitam yang cuma bisa dilihat olehku.@
+` Meski masih anak-anak, lama-lama aku mulai paham apa sebenarnya garis-garis itu.@
+` Mungkin itu seperti jahitan.@
+` Seperti jahitan yang menyatukan luka terbuka setelah operasi, kurasa itu adalah titik-titik lemah.@
+` Lagi pula, tak mungkin aku bisa memotong benda seperti itu hanya dengan tenaga anak kecil.@
+br
+` [line=4]Ya, sampai sekarang aku tidak tahu.@
+br
+` Bahwa dunia ini diselimuti garis-garis ini, "breaking lines" yang mengikat segalanya menjadi satu.
+\
+` Tak ada orang lain yang bisa melihatnya.@
+` Itu sebabnya mereka baik-baik saja.@
+` Tapi aku bisa melihatnya.@
+` Aku takut… takut sekali, sampai bicara pun tidak bisa…@
+` Seolah cuma aku satu-satunya yang jadi gila.
+\
+` Mungkin… itu sebabnya?@
+` Kenapa bahkan setelah dua minggu, tak ada yang percaya pada ceritaku.@
+` Bahkan setelah dua minggu, tak ada yang datang menjengukku.@
+br
+` Bahkan setelah dua minggu,
+` aku masih hidup sendirian di dunia yang dikelilingi jahitan hitam…
+\
+bg #000000,crossfade,1500
+` Aku harus keluar… Aku tidak mau berada di kamar ini lagi.@
+` Aku tidak mau tinggal di tempat yang penuh jahitan.@
+` Karena itu kuputuskan untuk kabur, melarikan diri ke tempat yang tak ada siapa-siapa.@
+br
+` Tapi luka di dadaku masih sakit, dan aku tidak bisa pergi jauh.@
+` Saat itulah aku sadar.@
+` Aku sedang berdiri di padang rumput di luar kota... Aku benar-benar tidak pergi jauh sama sekali.
+\
+`"…… *uhuk*"@
+br
+` Dadaku sakit… dan aku merasa sedih sekali… Aku jatuh berlutut dan terbatuk.@
+br
+` *uhuk* *uhuk*@
+br
+` Tak ada siapa-siapa di sini.@
+` Tenggelam di lautan hijau pada akhir musim panas ini,
+` rasanya aku akan segera menghilang.@
+br
+` Tapi sebelum itu.@
+br
+`"Hei, kamu.@ Bahaya, lho, duduk di tempat seperti itu."
+\
+bg "bg/cmo_01",lshutter,400
+play "*7"
+br
+` Kudengar suara perempuan dari belakangku.
+\
+`"Eh………?"@
+`"Apa maksudmu, 'eh'?@ Kamu itu sudah bocah cebol, jadi tidak kelihatan kalau duduk di rumput.@ Tadi aku sudah hampir menendangmu, jadi hati-hati."@
+` Ia menunjukku dengan agak gusar.@
+` …… Aku jadi sedikit kesal.@
+` Soalnya, aku duduk di baris keempat dari depan, jadi menurutku aku tidak sependek itu.@
+`"Menendang?@ Siapa yang mau menendang?"@
+`"Sudah jelas, kan, bodoh?@ Di sini cuma ada kamu dan aku, jadi siapa lagi kalau bukan aku?"@
+` Ia menyatakannya dengan penuh percaya diri sambil bersedekap.
+\
+`"Yah, kurasa sudah takdir kita bertemu di sini, jadi mau mengobrol sebentar?@ Namaku Aozaki Aoko.@ Namamu siapa?"@
+` Ia mengulurkan tangan dengan keceriaan seperti kepada teman lama.@
+` Aku tidak punya alasan menolak, jadi kusebutkan namaku Tohno Shiki dan kubalas menggenggam tangannya yang sejuk.
+\
+bg #000000,lshutter,800
+bg "bg/cmo_02",lshutter,800
+` Mengobrol dengannya seru sekali.@
+` Ia tidak mengabaikan omonganku cuma karena aku anak kecil.@
+` Sebaliknya, ia mendengarkan… ia mendengarkan apa yang ingin kukatakan, seperti seorang teman.
+\
+` Kami membicarakan banyak, banyak sekali hal.@
+br
+` Tentang keluargaku.@ Bahwa keluargaku keluarga lama yang terpandang dengan aturan tradisional yang sangat ketat, juga ayahku yang sama ketatnya.@
+` Tentang adik perempuanku Akiha… Akiha yang pendiam dan selalu membuntutiku.@
+` Tentang rumah besar kami dan tamannya yang luas, dan bagaimana aku dan Akiha bermain bersama teman-teman kami.@
+br
+` [line=3]Aku menceritakan banyak hal kepadanya, nyaris dengan menggebu-gebu.
+\
+`"Oh, sudah jam segini.@
+` Maaf, Shiki.@ Ada urusan yang harus kuurus, jadi sampai di sini dulu."@
+` Ia bangkit untuk pergi.@
+` …… Dadaku sesak, dan aku merasa sedih, membayangkan akan sendirian lagi.@
+bg "bg/ima_05",crossfade,800
+br
+`"Sampai besok.@ Kutunggu kamu di sini, ya?@ Kamu kembali saja ke kamarmu dan turuti kata doktermu."@
+`"Oh…"@
+` Ia berbicara begitu santai, begitu wajar, sambil berlalu pergi.
+\
+`"…… Sampai besok."@
+` Besok, kami akan bisa mengobrol lagi seperti hari ini.@
+` Aku senang.@
+` Itu pertama kalinya aku benar-benar merasakan sesuatu sejak terbangun setelah kecelakaan.
+\
+bg #000000,crossfade,800
+` Sejak hari itu, pergi ke padang rumput setiap siang menjadi bagian dari rutinitasku.@
+` Ia marah kalau kupanggil "Aoko".@
+` Entah kenapa, sepertinya ia membenci namanya sendiri.@
+` Setelah berpikir-pikir, kuputuskan bahwa ia tampak seperti orang yang sangat terhormat, jadi aku mulai memanggilnya "Sensei".
+\
+` Sensei mendengarkan dengan serius apa pun yang kukatakan, dan selalu mengusir kecemasanku hanya dengan satu patah kata, tanpa gagal.@
+` …… Aku terpuruk akibat kecelakaan itu, tapi perlahan, berkat Sensei, aku mulai kembali menjadi diriku yang dulu.@
+` Coretan hitam yang menakutkan itu pun tidak terasa begitu menakutkan lagi saat mengobrol dengan Sensei.@
+` Aku tidak tahu siapa dia atau dari mana asalnya... mungkin ia benar-benar seorang guru.@
+br
+` Tapi aku tidak peduli, itu sama sekali tidak penting.@
+` Karena, bersama Sensei itu menyenangkan.@
+` Hanya itu yang penting… dan itu saja sudah lebih dari cukup.
+\
+bg #000000,crossfade,400
+bg "bg/cmo_02",crossfade,400
+`"Hei, Sensei.@ Lihat, aku bisa apa!"@
+br
+` Suatu hari aku ingin mengejutkannya, jadi dengan pisau buah yang kubawa dari rumah sakit, kutebang sebatang pohon yang tumbuh di padang itu.@
+` Seperti sebelumnya, kujalankan pisau di sepanjang garis mirip coretan itu, dan memotongnya dengan rapi di bagian pangkal.@
+bg #000000,lshutter,400
+`"Hebat, kan?@ Aku bisa memotong apa saja dengan gampang, asalkan di tempat yang coretannya kelihatan.@ Tidak ada orang lain yang bisa, kan?"@
+`"Shiki…!"@
+br
+` Ia menampar wajahku.
+\
+bg "bg/cmo_03",lshutter,400
+`"Sen… sei?"@
+`"…… Yang barusan kamu lakukan itu sangat gegabah."@
+` Sensei menatapku dengan sorot mata yang keras dan tajam.@
+br
+` …… Aku tidak tahu kenapa,
+` tapi aku sadar baru saja melakukan sesuatu yang jelas tidak boleh kulakukan.@
+br
+` Dengan raut Sensei yang galak dan rasa perih di pipi tempat ia menamparku,
+` aku merasa sangat, sangat sedih.
+\
+`"…… Aku… minta maaf."@
+` Tanpa sadar, aku menangis.@
+`"[line=5]Shiki."@
+br
+bg #000000,crossfade,400
+` Lalu, rasa hangat yang lembut menyelimutiku.@
+br
+`"…… Tidak perlu minta maaf.@
+` Memang benar kamu melakukan sesuatu yang membuatku harus marah, tapi itu jelas bukan salahmu."@
+` Sensei berjongkok dan memelukku.
+\
+`"Tapi tahu tidak, kalau tidak ada yang memberitahumu sekarang, suatu hari kamu akan berbuat kesalahan yang tak bisa ditarik kembali.@
+` Karena itu aku tidak akan minta maaf… kamu boleh membenciku sepuasmu, kalau memang itu yang kamu rasakan."@
+`"…… Tidak, aku tidak benci Sensei."@
+`"…… Sungguh?@ Aku senang kamu merasa begitu… Kurasa sudah takdir kita berdua bertemu seperti ini."@
+` Sensei mulai bertanya tentang coretan yang bisa kulihat.@
+` Saat kuceritakan tentang garis-garis itu, garis hitam bergerigi yang entah kenapa hanya bisa kulihat, pelukan Sensei semakin erat.
+\
+`"…… Shiki, yang kamu lihat itu adalah sesuatu yang seharusnya tidak pernah dilihat, oleh siapa pun, atau apa pun.@
+` Segala yang ada memiliki titik tempat ia paling mudah dipatahkan.@ Kita, yang suatu hari akan hancur, tidak sempurna karena alasan itu.@
+` Matamu punya kemampuan untuk melihat takdir segala hal… dengan kata lain, kamu bisa melihat masa depan."@
+`"…… Melihat…… masa depan?"@
+`"Benar.@ Kamu bisa melihat kematian.@
+` …… Kamu tidak perlu tahu lebih dari itu.@
+` Kalau suatu hari nanti kamu kebetulan menempuh jalan itu, prinsip-prinsipnya akan menjadi jelas bagimu sebagai sesuatu yang dibutuhkan."
+\
+`"…… Sensei.@ Aku benar-benar tidak mengerti…"@
+`"Bagus, yang penting sekarang kamu tidak mengerti.@
+` Aku cuma ingin kamu tahu bahwa kamu tidak boleh memotong garis-garis itu karena iseng atau untuk bercanda, paham?@
+` [line=3]Kalau kamu melakukannya, matamu akan mulai menganggap enteng nyawa orang lain, dan itu hal terburuk yang mungkin terjadi."@
+`"…… Baiklah.@ Aku tidak akan melakukannya kalau Sensei bilang begitu.@ Lagi pula, itu membuat dadaku agak sakit.@ …… Maaf, Sensei.@ Aku tidak akan pernah melakukannya lagi."@
+`"…… Anak pintar, Shiki.@ Jangan pernah lupakan perasaan yang kamu alami di sini hari ini.@ Kalau kamu tetap seperti itu, aku yakin kamu akan menemukan kebahagiaan."@
+br
+` Sensei akhirnya melepaskanku.
+\
+bg "bg/ima_05",crossfade,400
+`"Tapi Sensei, aku melihat garis-garis itu dan jadi khawatir.@
+` Begitu kutelusuri, pasti langsung terpotong, kan?@ Berarti tidak aneh kalau benda-benda di sekitarku bisa hancur kapan saja."@
+`"Kamu benar.@ Setidaknya soal itu aku bisa membantumu… Sepertinya memang itu alasanku ada di sini."@
+` Sensei menghela napas, lalu menghadiahiku senyum hangat.@
+`"Shiki, besok akan kuberikan hadiah yang sangat istimewa.@ Akan kukembalikan hidupmu yang lama, yang kamu jalani sebelum kecelakaan."
+\
+bg #000000,crossfade,800
+!w2000
+bg "bg/cmo_01",lshutter,800
+` Keesokan harinya.@
+` Tepat hari ketujuh sejak aku bertemu Sensei, ia datang ke padang rumput sambil membawa koper besar di satu tangan.
+\
+`"Nih.@ Kalau kamu pakai ini, coretan aneh itu tidak akan kelihatan lagi."@
+` Yang ia berikan padaku adalah sebuah kacamata.@
+`"Tapi mataku baik-baik saja."@
+`"Pakai saja.@ Lensanya tidak ada minus atau apa pun."@
+` Sensei memakaikannya dengan paksa.@
+` Tiba-tiba[line=3]
+\
+`"Wah!@ Luar biasa!@ Ini hebat sekali, Sensei!@ Coretannya tidak kelihatan lagi, sama sekali tidak!"@
+`"Tentu saja.@ Susah payah aku mencuri Mystic Eye Killer dari kakak perempuanku untuk membuat mahakarya Aozaki Aoko ini!@ Jadi rawat baik-baik, atau kamu akan tahu akibatnya, mengerti?"@
+`"Iya!@ Akan kurawat baik-baik!@ Sensei hebat sekali!@ Sensei membuat semua garis mengerikan itu hilang begitu saja!@ Seperti sihir!"@
+br
+`"Tentu saja, aku ini kan sorceress."@
+br
+` Sambil tersenyum bangga padaku, Sensei meletakkan kopernya di tanah.
+\
+`"Tapi ketahuilah, Shiki.@ Garis-garis itu tidak hilang.@ Kamu cuma tidak bisa melihatnya.@ Begitu kacamatanya kamu lepas, kamu akan bisa melihatnya lagi."@
+`"[line=3]S-sungguh?"@
+`"Ya.@ Itu satu-satunya hal yang tidak bisa diperbaiki.@ Pilihanmu hanyalah terus menjalani hidup dan berusaha sebaik mungkin dengan mata yang kamu miliki sekarang."@
+`"……… Tidak.@ Aku tidak mau mata yang menakutkan ini.@ Kalau aku memotong garis itu lagi, aku akan melanggar janjiku pada Sensei."@
+`"Oh, maksudmu janji untuk tidak memotong garis lagi?@ Dasar, kamu boleh melanggar janji itu kapan pun kamu mau."@
+`"…… Sungguh?@ Tapi Sensei bilang itu sesuatu yang tidak boleh kulakukan."
+\
+`"Ya, memang.@
+` Tapi itu anugerahmu, Shiki.@ Terserah kamu mau menggunakannya bagaimana.@ Tak seorang pun selain dirimu yang berhak menghakimimu.@
+` Tapi dari semua kemampuan yang bisa dimiliki seseorang, kemampuanmu luar biasa unik.@
+` Kalau kamu punya kekuatan seperti itu, berarti ada makna di balik kenapa kamu memilikinya.@
+` Tuhan tidak memberi kita kekuatan tanpa alasan.@
+` Bisa dibilang kamu diberi 'Mystic Eyes of Death Perception' karena suatu hari akan tiba saatnya kamu membutuhkannya.@
+` Karena itu kamu tidak boleh hidup dengan menyangkal keberadaannya."@
+` Sensei berjongkok supaya mata kami sejajar.
+\
+bg #000000,lshutter,1500
+bg "bg/cmo_04a",lshutter,1500
+`"Tapi tahu tidak, karena itulah kamu tidak boleh lupa.@
+` Kamu anak yang sangat baik dan jujur, Shiki.@
+` Selama kamu tetap seperti dirimu sekarang, matamu takkan pernah mendatangkan keburukan."
+\
+`"Tapi, aku tidak menyuruhmu menjadi orang suci.@
+` Aku cuma bilang, hiduplah jujur pada dirimu sendiri, dan jadilah lelaki dengan cara yang menurutmu benar.@
+` Karena kamu bisa menerima kesalahanmu dan mampu meminta maaf, aku tahu sepuluh tahun lagi kamu akan menjadi lelaki yang hebat."@
+br
+` Sambil berkata begitu,
+` Sensei berdiri, dan meraih kopernya.
+\
+`"Oh, tapi harus kukatakan, kecuali dalam keadaan luar biasa, jangan lepas kacamata itu.@
+` Kekuatan istimewa menarik kekuatan istimewa lainnya.@
+` Lepaslah kacamata itu hanya kalau kamu memutuskan tidak ada jalan lain, dan saat itu pun, perhatikan bagaimana kamu menggunakan kekuatanmu.@
+` Kekuatan itu sendiri tidak jahat.@ Yang jahat semata-mata ada di hati orang yang memegang kekuatan itu.@ Mau untuk kebaikan atau kejahatan, semuanya tergantung padamu dan pilihan yang kamu buat."@
+br
+` Ia mengangkat kopernya.@
+br
+` [line=3]Sensei tidak berkata apa-apa lagi setelah itu,
+` tapi jauh di dalam hati, aku tahu kami harus berpisah.
+\
+`"[line=3]Tidak mungkin, Sensei.@ Aku tidak bisa… Aku tidak akan mengerti kalau sendirian.@
+` Sebenarnya, aku sangat ketakutan sebelum bertemu Sensei.@ Aku bisa kembali menjadi diriku cuma karena Sensei ada bersamaku…
+` …… Aku tidak bisa.@
+` Bahkan dengan kacamata ini pun, kalau Sensei pergi, aku tidak bisa…!"@
+`"Jangan bicara begitu, Shiki.@ Kalau kamu mengatakan kebohongan yang kamu sendiri tidak percaya, kamu cuma akan membuat yang mendengarnya sedih."@
+` Sensei mengangkat alisnya dengan tidak senang dan menyodok dahiku.
+\
+`"[line=3]Kamu sendiri tahu, kan?@
+` Sekarang kamu sudah baik-baik saja.@ Jadi jangan bicara yang bodoh-bodoh dan menyerah pada dirimu yang akhirnya kamu temukan.@ Hanya kamu yang bisa memilih menjadi dirimu, tak ada orang lain yang bisa melakukannya untukmu."@
+br
+` Sensei berbalik.
+\
+`"Nah, inilah perpisahan.@
+` Dengar, Shiki.@ Hidup itu tidak mudah; hidup setiap orang adalah jalan berbatu yang berat dan panjang, penuh dengan lubang jebakan.@
+` Kamu punya kekuatan lebih dari siapa pun untuk mengatasinya, jadi kuatkan dirimu."@
+` Sensei akan pergi.@
+` Aku sedih, tapi aku teman Sensei, jadi aku harus melepasnya dengan baik.
+\
+`"Ya.@ Selamat tinggal, Sensei."@
+`"Bagus… Begitu, Shiki.@ Peganglah keyakinan itu, dan selalu hidup jujur pada dirimu sendiri.@
+` Kalau kamu menemui kesulitan, tenanglah dan pikirkan baik-baik.@ Oke?@ Jalan keluar pasti akan muncul kalau kamu begitu.@
+` Semuanya akan baik-baik saja.@ Kamu akan bisa mengatasinya, meskipun sendirian."@
+` Sensei tertawa gembira.
+\
+bg "bg/cmo_04b",crossfade,1500
+wait 2000
+bg "bg/ima_03",lshutter,800
+` Angin bertiup.@
+` Padang rumput bergoyang serempak.@
+` Sensei sudah tidak ada.@
+br
+`"…… Selamat tinggal, Sensei."@
+br
+` Setelah mengucapkannya, aku benar-benar merasa takkan bertemu dengannya lagi.@
+` Yang tersisa hanyalah kata-katanya yang banyak dan kacamata misterius ini.@
+` Hanya tujuh hari, tapi ia mengajariku hal-hal yang lebih berharga daripada apa pun.
+\
+` Saat berdiri seorang diri di sana, kurasakan air mata menggenang di mataku.@
+br
+` [line=3]Ya ampun, bodoh sekali aku.@
+br
+` Aku cuma bisa mengucapkan selamat tinggal.@
+` Aku bahkan tidak sempat mengucapkan sepatah pun terima kasih kepadanya.
+\
+bg #000000,crossfade,1500
+` Tak lama setelah itu aku keluar dari rumah sakit.@
+` Sesudahnya, aku tidak kembali ke keluarga Tohno, melainkan dibawa untuk tinggal bersama kerabatku.@
+` Tapi tidak apa-apa.@
+` Tohno Shiki akan baik-baik saja, meskipun sendirian.@
+` Aku akan menjalani hidup baru bersama keluarga baruku.@
+br
+` Dan begitulah, musim panas kesembilan Tohno Shiki berakhir.@
+` Musim gugur yang baru tiba, dan kurasa aku menjadi sedikit lebih dewasa……
+\
+playstop
+bg #000000,crossfade,1500
+!w2000
+phase "bg/bg_06a",r,ark,01a,1
+br
+br
+br
+` [line=5]Musim gugur.@
+br
+` Sisa-sisa terakhir musim panas menghilang hari ini, sebuah Kamis di pertengahan Oktober.@
+` Inilah hari ketika aku, Tohno Shiki, pulang ke rumah.@ Sudah delapan tahun sejak aku pergi.
+\
+!w1000
+bg #ffffff,crossfade,800
+bg "bg/ima_03",crossfade,800
+play "*2"
+`"Shiki, cepat.@ Nanti kamu terlambat ke sekolah."@
+` Kudengar suara Keiko-san melayang dari dapur.@
+br
+`"Iya, aku berangkat~!" balasku.@
+br
+` Aku mengatupkan kedua tangan di kamar yang sampai sekarang menjadi kamarku di rumah keluarga Arima.@
+br
+`"Aku berangkat.@ Terima kasih sudah membiarkanku tinggal bersamamu delapan tahun ini."@
+` Plok Plok.@ Aku menangkupkan tangan, berdoa.@
+` Lalu, sambil menyambar satu-satunya tasku, kutinggalkan kamar yang sudah begitu akrab itu.
+\
+bg "bg/bg_57",lshutter,800
+` Aku melewati pintu masuk rumah keluarga Arima, lalu berbalik menghadapnya.@
+`"Shiki."@
+` Keiko-san, yang datang ke pintu untuk mengantarku, memanggil namaku dengan muram.@
+`"Sampai nanti.@ Jaga diri, Bu."@
+` Sungguh ucapan yang aneh.@ Aku tidak akan kembali.@
+` Takkan pernah lagi aku melewati pintu ini sebagai anggota keluarga Arima.
+\
+`"Terima kasih sudah merawatku.@ Tolong sampaikan salamku pada Ayah juga."@
+` Keiko-san hanya mengangguk.@
+` Delapan tahun[line=3]mata orang yang selama ini menjadi ibuku tampak begitu sedih.@
+` Rasanya belum pernah aku melihatnya seperti itu.@
+`"Ibu yakin kamu akan mengalami masa sulit di rumah keluarga Tohno.@ Tolong jaga dirimu.@ Badanmu lemah; jangan memaksakan diri."@
+`"Aku tidak akan kenapa-kenapa.@ Setelah delapan tahun, aku sudah sesehat orang lain.@ Aku jauh lebih tangguh daripada kelihatannya."@
+`"Mungkin kamu benar.@ Tapi… keluarga Tohno itu berbeda dari orang lain.@ Ibu khawatir mereka akan terlalu berat untukmu."
+\
+` Aku paham maksud Keiko-san.@
+` Rumahku mulai hari ini adalah sebuah mansion, pemandangan yang langka di zaman sekarang.@
+` Bukan cuma rumahnya yang hebat, keluarganya pun sangat terpandang.@ Konon mereka memegang investasi besar di banyak perusahaan.@
+` Lebih dari itu, itulah rumah asliku.@ Keluarga Arima hanya mengasuhku.@
+`"Tapi, sudah diputuskan."@
+` Ya, ini sesuatu yang sudah diputuskan.@
+`"Baiklah, aku berangkat.@ Terima kasih sudah merawatku."@
+` Kuulangi kata-kata itu untuk terakhir kali, lalu kupunggungi rumah yang sudah begitu kukenal selama delapan tahun ini.
+\
+bg #ffffff,crossfade,800
+bg "bg/ima_05",crossfade,800
+` …… *hah*@
+` Aku meninggalkan rumah keluarga Arima dan mulai berjalan ke sekolah dengan hati berat.@
+br
+` [line=3]Delapan tahun yang lalu.@
+` Aku pulih dari luka parah yang biasanya berarti kematian.@ Lalu aku dititipkan kepada keluarga Arima, cabang dari keluarga Tohno.@
+` Aku tinggal bersama orang tua kandungku di mansion Tohno sampai usia sembilan tahun, lalu tinggal bersama keluarga Arima selama delapan tahun sampai sekarang, kelas dua SMA.
+\
+` Aku menjalani hidup normal sebagai anak angkat.@
+` Sejak bertemu Sensei[line=3]keadaan luar biasa yang Sensei sebutkan saat berpisah tidak pernah terjadi, dan kacamata itu menyembunyikan "garis-garis" dariku selama kupakai.@
+` Hidup Tohno Shiki adalah hidup yang damai.@
+` Mengalir berkelok dengan tenang…
+` …… sampai beberapa hari yang lalu.@
+` Hari ketika kepala keluarga Tohno mengirim kabar kepadaku.@
+` "Kembalilah ke Mansion Tohno."@
+` Keluarga yang sampai sekarang mengucilkanku.
+\
+bg "bg/bg_23a",lshutter,800
+` *hah*@
+` Aku menghela napas lagi.@
+` Jujur saja, bahkan sebelum kecelakaan itu pun, aku tak pernah akur dengan keluarga Tohno.@
+` Mungkin sebagai anak kecil aku tidak pernah suka tata krama yang dituntut keluarga itu.@
+` Barangkali itu sebabnya aku tidak berkata apa-apa saat si tua itu bilang aku akan tinggal bersama keluarga Arima.
+\
+` Kurasa hasilnya baik.@
+` Aku akur dengan orang tua angkatku, Keiko-san dan Fumio-san.@ Mereka seperti orang tua kandungku sendiri.@
+br
+` Aku menjalani hidup normal dalam keluarga Arima yang penuh kasih layaknya anak kandung, persis seperti yang selalu kuinginkan.@ Aku tidak menyesal tinggal di sana.@
+` …… Kecuali satu hal.@
+` Adik perempuanku, yang setahun lebih muda dariku, tetap tinggal bersama keluarga Tohno.
+\
+`"Akiha… Pasti sekarang dia membenciku."@
+` Itu wajar saja.@
+` Ia harus tinggal di mansion itu seorang diri, di bawah pengawasan terus-menerus si tua keras kepala itu.@
+` Aku bisa dengan mudah membayangkan apa pendapat Akiha tentang aku, orang yang berhasil lolos.@
+` Aku menghela napas lagi.@
+` Mau bagaimana lagi.@
+` Yang akan terjadi, terjadilah.@
+` Hari ini, sepulang sekolah, aku akan kembali ke rumah asliku.@ Entah apa yang akan terjadi.
+\
+`"Tapi untuk sekarang, ada masalah yang lebih mendesak."@
+` Jam tanganku menunjukkan pukul 7:45.@
+` Homeroom dimulai pukul delapan tepat, dan siapa pun yang belum di kelas pada jam delapan dianggap terlambat.@
+` Sambil mendekap tas, aku mulai berlari sekencang-kencangnya ke sekolah.
+\
+bg #000000,lcartain,800
+bg "bg/bg_05a",lcartain,800
+` *hosh*… *hosh*… *hosh*…@
+` Aku berhasil sampai di sekolah dalam waktu kurang dari sepuluh menit.@
+` Aku masuk lewat gerbang belakang, setelah mencetak prestasi yang bakal membuat pencari bakat atletik berlarian kalau mereka tahu.@
+`"…… Kalau dipikir-pikir, hari ini juga terakhir kalinya aku masuk lewat gerbang belakang."@
+` Rumah keluarga Arima dan Tohno berada di sisi berlawanan dari sekolah, rumah Arima di belakang sedangkan rumah Tohno di depan.@
+` Jelas, ke depannya aku akan lewat gerbang depan.
+\
+`"Padahal aku cukup suka suasana sepi di belakang sini."@
+` Entah kenapa, gerbang belakang sekolah kami tidak begitu populer.@
+` Hanya sekitar sepuluh orang, termasuk aku, yang benar-benar memakainya.@ Siang maupun malam di sini sunyi dan nyaris tak ada orang.@
+br
+` Klang!@ Kling, Kling, Klang!@
+br
+` …… Seperti kubilang, cukup sunyi.@
+` Bunyi palu bercampur kicauan burung di kejauhan sampai ke telingaku.@
+`"Bunyi palu… Hah?"
+\
+` Klang!@ Kling!@ Klong!@
+br
+` Dentang yang setengah berirama terdengar dari salah satu sudut halaman.@
+`  "…………"@
+` Apa itu?@
+` Homeroom mulai kurang dari sepuluh menit lagi.@
+` Aku tak punya waktu untuk berhenti mencari tahu, tapi aku penasaran juga.@
+` Sekarang ini[line=3]
+\
+playstop

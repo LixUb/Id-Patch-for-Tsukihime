@@ -1,0 +1,407 @@
+bg #000000,crossfade,800
+bg "bg/bg_11a",crossfade,800
+play "*3"
+` Saat istirahat siang, lorong penuh sesak.@
+` Para siswa menuju kantin atau tempat favorit mereka, menenteng makan siang.@
+` Terbawa arus orang, aku menimbang-nimbang mau ke kantin atau ke toko.@
+`"……"@
+` Aku agak heran sendiri melihat betapa santainya aku.
+br
+` Kalau punya waktu untuk dibuang, lebih baik aku ke kantin tempat Arihiko berada.@
+` Aku mulai berjalan menuju kantin.@
+` Di tengah jalan, wajah yang tak asing melambai dan berlari menghampiriku.
+\
+ld c,"tachi/cel_t03",lshutter,800
+`"Syukurlah!@ Aku dari tadi mencarimu, Tohno-kun."@
+`"Oh… Ciel-senpai.@ Halo."@
+br
+` [line=3]Entah kenapa aku merasa malu, dan membalas sapaannya yang tidak biasa.@
+br
+ld c,"tachi/cel_t02",crossfade,400
+`"Iya, halo… Yah, kita sudah bertemu sekali hari ini, jadi kurasa kurang pas kalau bilang 'halo'."@
+` Senyum kecil mengembang di wajah Senpai, seakan ia menemukan sesuatu yang lucu.@
+`"Eh… ah… Iya, setelah kamu bilang begitu, kurasa kamu benar."@
+` Aku mengalihkan pandangan dan menjawab setengah hati, makin lama makin malu.
+\
+br
+` [line=3]Aneh.@
+` Seharusnya aku sudah terbiasa bicara dengan Senpai seperti ini, tapi entah kenapa aku jadi malu.
+\
+ld c,"tachi/cel_t03",crossfade,400
+`"…… Tohno-kun?@ Apa kamu ada urusan mendesak?@ Kamu kelihatan agak gelisah."@
+`"Eh… Tidak, bukan begitu…"@
+` …… Memang tidak ada, tapi entah kenapa setiap gerak-geriknya terasa asing.@ Aku tidak bisa tenang.@
+`"…… Tidak apa-apa.@ Yang lebih penting, Senpai bilang tadi mencariku.@ Ada perlu apa denganku?"@
+ld c,"tachi/cel_t04",crossfade,400
+`"Yah, aku ingin berterima kasih soal tadi pagi, makanya aku mencarimu."@
+`"Soal tadi pagi… Ah, maksudmu yang di halaman?"@
+ld c,"tachi/cel_t01a",crossfade,400
+`"Tentu saja.@ Maaf kalau tanya, tapi apa kamu mau makan siang?"
+\
+` Aku menghela napas.@ "Yah, orang biasanya makan siang saat jam makan siang."@
+ld c,"tachi/cel_t03",crossfade,400
+`"Bagus!@ Kalau begitu kita bisa makan bersama.@ Aku traktir sebagai ucapan terima kasih untuk tadi pagi.@ Ayo ke kantin."@
+`"Eh… ?"@
+` Senpai tersenyum.@ Ia menyambar pergelangan tanganku, lalu mulai berjalan.@
+cl c,lshutter,400
+` Anak kelas tiga seperti Senpai berjalan di lorong kelas dua saja sudah cukup aneh, tapi ini malah menarik lebih banyak perhatian lagi.@
+` Tatapan para siswa di lorong tertuju pada Senpai dan aku, dan mulai terdengar bisik-bisik.
+\
+`"Tu… tunggu sebentar!@ Tidak usah, kamu tidak perlu…!"@
+` Aku cepat-cepat melepaskannya dari lenganku.@
+`"Yang kulakukan tadi pagi cuma iseng.@ Kamu tidak perlu berterima kasih."@
+` Aku mundur menjauhi Senpai, sadar betul betapa merahnya wajahku.
+\
+ld c,"tachi/cel_t03",lshutter,400
+`"Tidak perlu sungkan begitu.@ Kerja keras harus diberi imbalan.@ Jadi tolong, biarkan aku mentraktirmu."@
+cl c,crossfade,400
+` Senpai mencengkeram lenganku lagi.@
+`"Bukan itu maksudku.@ Maksudku-"@
+` Aku tidak sanggup bilang bahwa aku malu bersamanya karena kami begitu mencolok.@
+ld c,"tachi/cel_t12",crossfade,400
+`"Ayo, nanti tidak kebagian tempat duduk kalau tidak buru-buru.@ Detailnya kudengarkan setelah kita sampai di kantin."@
+cl c,lshutter,400
+` Senpai mulai berjalan, menarik lenganku dengan sekali sentak.
+\
+`"……"@
+` Kalau aku bertanya lagi, orang-orang di lorong bakal makin memandangi kami.@
+` Aku tidak tahu apa rencana Senpai, tapi aku menurut saja mengikutinya ke kantin.
+\
+bg #000000,lcartain,800
+bg "bg/bg_50",lcartain,800
+` Hampir semua kursi di kantin sudah terisi.@
+` Aku menghabiskan sekitar sepuluh menit di lorong, mula-mula melamun, lalu mengobrol dengan Senpai.@
+` Jadi kursi kosong di kantin bisa dibilang tidak ada.
+\
+ld c,"tachi/cel_t01a",lshutter,400
+`"Biar aku yang antre, Tohno-kun, jadi tolong carikan tempat duduk.@ Ada makanan yang tidak kamu suka?@ Kalau ada, sekarang saatnya bilang."@
+`"Eh, tidak, tidak ada.@ Aku tidak pilih-pilih makanan."@
+ld c,"tachi/cel_t04",crossfade,400
+`"Baiklah.@ Aku tidak akan lama."@
+cl c,lshutter,400
+` Senpai ikut antre bersama yang lain.@
+`"……"@
+` Sepertinya satu-satunya pilihanku adalah menerima dengan patuh bahwa ia akan mentraktirku.
+\
+`"…… Tapi sudah tidak ada kursi."@
+` Aku memandang sekeliling kantin yang ramai.@
+` Jam segini dua kursi saja tidak bakal ketemu, apalagi dua kursi yang berseba[line=3]itu dia.@
+br
+` Aku mendesah.@
+` Di sana, jelas sekali, ada meja dengan bukan cuma dua, bukan tiga, tapi empat kursi kosong.@
+` Hanya ada satu siswa yang duduk di meja itu, dan sepertinya ia melihatku saat aku sedang mencari tempat duduk.
+\
+`"Yo, Tohno!"@
+` Siswa yang melambai-lambai heboh itu adalah teman sekelasku tersayang yang rambutnya dicat oranye.@
+`"……"@
+` Kepalaku sakit.@
+` Tapi tidak ada tempat duduk lain; mau tak mau aku membalas lambaiannya dan berjalan ke meja tempat temanku duduk.
+\
+bg #000000,lcartain,400
+bg "bg/bg_50",lcartain,400
+ld c,"tachi/ari_t01",lshutter,400
+`"Kamu telat.@ Sudah kubilang cepat karena hari ini aku mengundang tamu spesial.@ Ngapain saja kamu dari tadi?"@
+` Arihiko mulai mengomel begitu kami berhadapan.@
+`"Iya, kalau dipikir-pikir, kamu memang bilang begitu.@ Jadi, siapa orangnya?"@
+`"Hah… soal itu… Kemarin dia janji mau datang, tapi tadi pagi dia membatalkan.@ Katanya ada orang yang ingin dia beri ucapan terima kasih atau apalah, jadi istirahat siang ini dia sibuk."@
+cl c,crossfade,400
+` Arihiko mendesah sambil memakan chikara udonnya.
+\
+`"Orang yang ingin dia beri ucapan terima kasih?"@
+` Kata-kata itu menarik perhatianku.@
+`"Arihiko… tamu spesial itu jangan-jangan anak kelas tiga, ya?"@
+ld c,"tachi/ari_t03",crossfade,400
+`"Waduh!?"@
+` Badan Arihiko tersentak kaget.@
+`"Cewek berkacamata yang lumayan energik?"@
+`"Waduuuh!?"@
+` Arihiko mulai gemetaran.@
+` …… Para siswa di meja sekitar kami berdiri seakan bersiap kabur.@
+`"…… J… Jangan-jangan kamu cenayang…?"@
+` Arihiko menunjukku dengan ngeri.
+\
+cl c,crossfade,400
+`"Tidak, bukan berarti aku cenayang, itu-"@
+ld l,"tachi/cel_t04",lshutter,400
+`"Maaf sudah menunggu.@ Syukurlah kamu dapat tempat duduk, Tohno-kun."@
+` Itu dia.@
+` Senpai datang sambil tersenyum, membawa nampan perak.
+\
+ld r,"tachi/ari_t03",crossfade,400
+`"……!"@
+` Mata Arihiko terbelalak kaget.@
+ld l,"tachi/cel_t01a",crossfade,400
+`"Hah?@ Inui-kun?@ Kebetulan sekali!"@
+` Masih tersenyum, Senpai duduk.@
+`"Ah… eh…"@
+` Arihiko menjawab dengan suara tercekat.@
+`"Silakan, Tohno-kun.@ Makanlah sampai kenyang!"@
+` Bahkan sampai sekarang pun, aku masih tak bisa menepis senyumnya.@
+`"Ah… baiklah.@ Kalau begitu, terima kasih makanannya."@
+` …… Menganggap enteng tatapan bengong Arihiko, aku duduk.@
+` Senpai duduk di depanku sementara Arihiko di sebelahku.
+\
+`"Itadakimasu."@
+` Sambil menangkupkan tangan dengan tepukan, aku melihat nampan yang dibawa Senpai.@
+br
+` Dan menunya adalah: nasi kari, nasi kari, dan kare udon.@
+`"……"@
+` Aku tidak paham.
+\
+`"Ehm… Senpai?"@
+`"Iya?@ Ada apa, Tohno-kun?"@
+`"Eh… soal ini… ada apa ini sebenarnya?"@
+ld l,"tachi/cel_t12",crossfade,400
+`"Maksudmu?@ Ini makan siang, kan?@ Memangnya kelihatan seperti apa lagi?"@
+`"'Apa lagi', katamu… tapi yang kulihat cuma kari."@
+ld l,"tachi/cel_t04",crossfade,400
+`"Iya, ini kari."@
+` Senpai tertawa gembira.@
+` …… Masalahnya, semuanya kelihatan seperti kari.
+\
+`"…… Ada tiga piring."@
+ld l,"tachi/cel_t01a",crossfade,400
+`"Tentu saja.@ Kamu anak laki-laki, jadi makanmu banyak.@ Aku cukup satu saja, jadi silakan ambil yang mana pun kamu suka."@
+`"Ah… Baik.@ Kalau begitu, aku ambil nasi kari dan kare udon."@
+` Pilihan yang satunya sama saja neraka.@
+ld l,"tachi/cel_t03",crossfade,400
+`"Pastikan dihabiskan, Tohno-kun.@ Lagi pula, kamu tidak pilih-pilih makanan, kan?"@
+`"……"@
+` Tak ada secuil pun permusuhan dalam senyum Senpai, dan ini juga bukan semacam lelucon.@
+` Niatnya benar-benar baik.
+\
+`"…… Iya.@ Itadakimasu."@
+` Dengan putus asa aku menyendok nasi kari itu.@
+br
+` [line=3]Lalu,
+br
+ld r,"tachi/ari_t02",crossfade,400
+`"Tohno-kun!"@
+` Dari sebelahku terdengar jeritan orang mati yang bangkit kembali.@
+`"Sampai kapan kamu mau mengabaikan sahabatmu tersayang ini!?"@
+` Siku Arihiko menghunjam sisi perutku dengan bunyi bug.
+\
+ld l,"tachi/cel_t01a",crossfade,400
+`"Eh…?@ Inui-kun, kamu kenal Tohno-kun?"@
+`"Kenal nggak?@ Kami ini sahabat sejak SMP!"@
+` Sahabatku menggebrak meja untuk menegaskan.@
+`"Sungguh?@ Orang yang membantuku tadi pagi itu Tohno-kun."@
+`"Oh, ya?@ Kalau kamu sebut namanya, sudah kubawa dia ke sini… Jadi, orang ini melakukan sesuatu buatmu?"@
+`"Iya, dia membantuku memperbaiki penyangga."@
+ld r,"tachi/ari_t03",crossfade,400
+`"Hah?@ Dia membantumu memasang penyangga di tulang keringmu?"@
+` Arihiko mengernyit curiga.@
+` …… Yah, kurasa membantu orang memasang penyangga di kakinya memang agak aneh.
+\
+ld l,"tachi/cel_t10a",crossfade,400
+`"Bukan, memperbaiki penyangga tanaman.@ Tolong jangan bikin aku marah saat sedang makan."@
+` Ciel-senpai jadi marah.@
+` Sepertinya ia orang yang tidak pernah membosankan untuk diperhatikan.@
+ld r,"tachi/ari_t01",crossfade,400
+`"Memperbaiki penyangga…?@ Ah, penyangga di halaman!@ Kamu begitu lagi?@ Kamu benar-benar suka hal begituan, ya, Senpai, tapi mending kamu berhenti saja.@ Kalau kamu terus begitu, guru-guru bakal mulai mengharapkan kamu yang mengerjakannya."@
+ld l,"tachi/cel_t03",crossfade,400
+`"Tidak apa-apa, aku melakukannya karena suka.@ Tapi jangan bicara begitu soal para guru, tahu.@ Mereka sungguh peduli pada sekolah."
+\
+cl a,crossfade,400
+` …… Aku kesulitan mengikuti obrolan mereka.@
+`"Senpai, jangan bilang kamu biasa melakukan hal semacam itu?"@
+ld r,"tachi/ari_t01",crossfade,400
+`"Iya.@ Masa kamu nggak tahu, Tohno?@ Ciel-senpai itu saking serbabisanya sampai dijuluki 'Shadow President' OSIS."@
+`"Tidak, aku bertanya pada Senpai.@ Tunggu, sudahlah… apa pula itu 'Shadow President'?"@
+`  "Apa dia kuat?" tanyaku lewat tatapan.@
+`  "Iya," jawab Arihiko dengan anggukan berlebihan.
+\
+ld r,"tachi/ari_t04",crossfade,400
+`"Dia hebat banget, beda jauh sama OSIS yang cuma OSIS di nama doang.@
+` Dia anak kelas tiga yang bakal menyelesaikan apa saja kalau kamu minta.@ Bahkan punya klub penggemar di antara anak kelas satu!@ Dan kalau ada apa-apa, semua guru mengandalkan dia.@ Nggak ada satu pun guru yang protes soal apa yang dilakukan Senpai."@
+` Arihiko berbicara dengan bangga seolah sedang membicarakan dirinya sendiri.@
+`"Wah… Ciel-senpai memang luar biasa.@ Guru-guru pun mengandalkanmu."@
+` Aku menatap Senpai dengan kagum.
+\
+ld l,"tachi/cel_t11",crossfade,400
+`"Ah, iya.@ Eh… terima kasih."@
+` Wajah Senpai jadi merah padam karena malu.@
+cl a,crossfade,400
+` Senpai mengaduk-aduk nasi karinya dengan sendok.@
+` Kurasa itu untuk menutupi rasa malunya, tapi itu mengingatkanku pada musuh yang harus kuhadapi.@
+` Nasi kari saja tidak masalah, tapi sesudahnya kare udon sudah menanti.@
+` Dokterku memperingatkanku supaya tidak makan terlalu banyak, tapi kurasa dalam situasi ini tak ada lagi yang bisa kulakukan.@ Maka aku mulai menyantap nasinya.
+\
+` *nyam* *nyam*@
+` Setelah memutuskan untuk berusaha menghabiskan satu piring dengan cepat, kupusatkan seluruh konsentrasiku pada nasi.@
+br
+` Sementara itu, entah kenapa Senpai dan Arihiko mulai membicarakan rumah mereka masing-masing.@
+` Aku sudah tahu Arihiko tidak tinggal bersama orang tuanya, tapi rupanya Senpai juga tinggal sendiri.@
+` Tampaknya apartemen Senpai cukup dekat dari sekolah.@ Kira-kira di antara jalan utama dan taman.
+\
+ld c,"tachi/cel_t03",crossfade,400
+`"Hmmm… Jadi, Tohno-kun, kamu tinggal di mana?"@
+`"Hah?"@
+` Aku sedang makan tanpa bicara ketika Senpai, sambil mengintip wajahku, mengajukan pertanyaan yang sama sekali tidak nyambung.@
+`"Di mana…?@ Kenapa tanya, Senpai?"@
+ld c,"tachi/cel_t08",crossfade,400
+`"Kamu sudah dengar di mana aku tinggal, kan, Tohno-kun?@ Menurutku tidak adil kalau aku tidak tahu di mana rumahmu."@
+`"Tidak adil?@ Senpai mengkhawatirkan hal yang aneh-aneh."
+\
+`"Tidak aneh.@ Kalau aku tidak tahu di mana kamu tinggal, aku tidak bisa menjengukmu kalau terjadi sesuatu, kan?"@
+` Aku berhenti menyantap nasi kari.@
+` Rasanya baru saja ada ucapan yang seharusnya kusambut dengan gembira.@
+`"Eh… Menjenguk?@ Maksudmu kamu akan datang menjengukku kalau aku masuk angin atau semacamnya?"@
+ld c,"tachi/cel_t04",crossfade,400
+`"Tidak.@ Untuk saat ini aku tidak punya rencana berkunjung."@
+` Sambil tersenyum, Senpai langsung menjawab, seakan menyatakan hal yang sudah jelas.
+\
+cl a,crossfade,400
+`"……"@
+` Sepertinya kegirangan tadi terlalu dini.@ Senpai tampaknya tidak punya maksud apa-apa.@
+br
+` Aku paham sekarang… dia memang begitu orangnya.
+\
+`"…… Kurasa aku harus memberitahumu.@
+` Ya, rumahku juga dekat, cuma empat puluh menit jalan kaki.@ Ada kawasan perumahan di atas bukit, kan?@ Jalan sedikit lebih jauh lagi, sudah sampai."@
+ld r,"tachi/ari_t01",crossfade,400
+`"Oh iya.@ Kamu pindahan hari ini, kan?"@
+` Arihiko menepuk meja.@
+` Senpai memiringkan kepalanya sedikit.@
+ld l,"tachi/cel_t07a",crossfade,400
+`"Pindahan?@ Tohno-kun, memangnya kamu murid pindahan?"@
+`"Hah?"@
+` Senpai mengajukan pertanyaan yang aneh.@
+` Arihiko bertemu pandang denganku.
+\
+cl r,crossfade,400
+`"Eh, dengar… Aku sudah di sini sejak kelas satu.@ Kita kenal sejak saat itu, kan?@ Kenapa sekarang bertanya apa aku murid pindahan?"@
+ld l,"tachi/cel_t08",crossfade,400
+`"Tapi Tohno-kun, kamu kemarin pindah, jadi[line=2]"@
+`"Pindah rumah tidak otomatis membuatmu jadi murid pindahan.@ Aku cuma ganti alamat, bukan ganti sekolah.@ Selama ini aku tinggal bersama kerabat di kota sebelah.@ Aku cuma kembali ke rumah asliku, itu saja."@
+` Senpai, yang berwajah terkejut, tampaknya mengerti.
+\
+ld l,"tachi/cel_t01a",crossfade,400
+`"Begitu, kamu cuma pindah tempat tinggal.@ Jadi, sekarang kamu tinggal di pinggiran kota."@
+`"Iya.@ Tempat yang mencolok di atas bukit itu… Aku pindah ke sana hari ini."@
+ld l,"tachi/cel_t09",crossfade,400
+`"Haah… jangan-jangan itu mansion Tohno-san?" tanya Senpai agak ragu.@
+` Rumah bergaya Barat di puncak bukit itu mungkin dipandang istimewa oleh penduduk kota ini.@
+` Aku sudah delapan tahun tidak ke sana, tapi dalam ingatanku pun, mansion Tohno itu besarnya tidak masuk akal.
+\
+`"Iya, betul.@ Menurutku itu juga bukan tempat yang cocok buatku, tapi sudah terlambat karena aku sudah selesai pindah."@
+ld r,"tachi/ari_t04",crossfade,400
+`"Hmm… Kamu kelihatan tidak begitu senang."@
+`"Bukan hal baik, bukan juga hal buruk.@ Aku sendiri tidak begitu paham."@
+ld r,"tachi/ari_t01",crossfade,400
+`"Yah, sekalipun itu rumahmu, sudah delapan tahun, kan?@ Aku bisa paham kalau kamu merasa canggung.@ Mungkin untuk sementara bakal terasa seperti rumah orang lain."@
+`"Apa iya begitu… Aku belum pulang, jadi tidak tahu.@ Yah, aku agak tenang, karena selalu punya tempat pengungsian di rumahmu."
+\
+ld r,"tachi/ari_t03",crossfade,400
+`"Enak saja.@ Rumahku bukan tempat pengungsianmu.@ Kalau kamu datang pas liburan, kakakku memperlakukanmu lebih baik daripada aku!"@
+`"……"@
+` Itu mungkin cuma karena kelakuan Arihiko parah, tapi aku menahan diri tidak mengatakannya demi mencegah obrolan ini makin memburuk.@
+br
+` [line=3]Jujur saja, tidak enak rasanya kalau rumahku dijadikan topik obrolan.
+\
+ld l,"tachi/cel_t02",crossfade,400
+`"Wah… Kalian berdua benar-benar akrab." Senpai mengamati Arihiko dan aku.@
+ld r,"tachi/ari_t01",crossfade,400
+`"Mana ada!@ Aku sama Tohno nggak bakal pernah saling tolong, sesusah apa pun kami.@ Dengan kata lain, kami ini musuh, mademoiselle."@
+` Kata Arihiko dengan nada muak.@
+` Aku sendiri juga sudah mulai muak dengan gaya sok asingnya itu.
+\
+ld l,"tachi/cel_t01a",crossfade,400
+`"Tapi hubungan kalian sebaik itu sampai Tohno-kun pernah menginap di rumahmu, kan?@ Bukannya itu artinya kalian akrab sekali?"@
+ld r,"tachi/ari_t04",crossfade,400
+`"Kamu salah, Senpai.@ Si Tohno sialan itu terlalu sungkan sama orang tua asuhnya, jadi dia datang ke rumahku tiap liburan.@ Dia sungkan karena mereka yang mengurusnya.@
+` Makanya dia datang ke rumahku, yang kebetulan punya kamar kosong.@ Karena tampangnya lumayan, kakakku jadi suka sama dia, dan dia tanpa malu menginap di tempat kami tanpa bayar sepeser pun!"@
+` Kepalan tangan Arihiko bergetar, seakan berkata "tak termaafkan!"@
+ld l,"tachi/cel_t07a",crossfade,400
+`"…… Mengurus, Tohno-kun?"
+\
+ld r,"tachi/ari_t03",crossfade,400
+`"Ah…"@
+` Arihiko membekap mulutnya.@
+`"…… Maaf.@ Harusnya aku mikir dulu sebelum ngomong."@
+`"Tidak apa-apa.@ Kamu tidak mengatakan hal buruk."@
+` Aku terus makan tanpa melihat ke arah Arihiko.@
+ld r,"tachi/ari_t01",crossfade,400
+`"Masa?@ Iya, kamu benar.@ Kalau kamu protes soal itu, bakal ada hukumannya."@
+` Arihiko mengangguk-angguk setuju pada dirinya sendiri.@
+` Optimismenya yang luar biasa itu sungguh membuatku iri.
+\
+ld l,"tachi/cel_t09",crossfade,400
+`"Maaf, Tohno-kun.@ Um… apa kamu tidak akur dengan keluargamu yang sebelumnya?"@
+`"Bukan, bukan begitu.@ Dia tidak ada masalah sama keluarga Arima.@ Oh, keluarga Arima itu keluarga yang mengurusnya.@ Mereka orang-orang yang baik banget, dan sejauh yang kulihat, mereka keluarga yang bahagia.@
+` Biarpun begitu, dia menolak jadi anak angkat mereka, dan kabur ke rumahku tiap liburan.@ Ya ampun… sebenarnya kamu nggak puas soal apa, sih?"@
+ld r,"tachi/ari_t04",crossfade,400
+`"Tidak ada yang membuatku tidak puas.@ Cuma, aku sudah menerima begitu banyak dari mereka, aku tidak mau jadi beban lebih jauh lagi."@
+cl a,crossfade,400
+` Aku menghabiskan nasiku sambil menjawab.@
+` Sekarang, tinggal kare udonnya…
+\
+`"Tidak apa-apa, Senpai.@ Maaf sudah membuatmu mendengarkan hal yang membosankan."@
+ld l,"tachi/cel_t08",crossfade,400
+`"Eh, sama sekali tidak.@ Aku yang minta maaf sudah menanyakan hal yang aneh."@
+` Senpai memaksakan diri terlihat ceria.@
+` Topik ini mungkin tidak masalah bagi teman lama seperti Arihiko, tapi urusan rumit begini pasti cuma merepotkan bagi Senpai.@
+` Dan seakan membuktikan dugaanku, Senpai duduk dengan canggung.
+\
+ld r,"tachi/ari_t01",crossfade,400
+`"Ah, Senpai… maaf, tapi ada urusan pribadi yang mau kubicarakan sama Tohno.@ Bisa tinggalkan kami?"@
+` Arihiko tanpa beban mengajukan permintaan yang sekurang ajar itu.@
+` Bukankah kalimat itu cara tidak langsung… tidak, cara langsung untuk bilang 'Kami tidak butuh kamu, Senpai, jadi pergi sana…'?@
+`"Dasar bodo[line=3]Kamu ini ngomong apa!?@ Hal begitu bisa kita bicarakan di mana saja!@ Lagi pula Senpai masih menghabiskan[line=2]"@
+br
+` [line=3]Makan siangnya.@
+br
+` Meskipun sambil terus mengobrol dengan Arihiko, Senpai ternyata sudah menghabiskan nasinya.
+\
+ld l,"tachi/cel_t01a",crossfade,400
+`"Tidak, aku mengerti.@ Kalau begitu, aku permisi."@
+cl l,lshutter,400
+` Senpai membungkuk sekilas lalu pergi.@
+br
+` Tinggal Arihiko dan aku di meja.
+\
+` Aku mendesah.@
+`"Yah, sepertinya Senpai juga merasa serbasalah, jadi ada baiknya, tapi kamu benar-benar keterlaluan tadi, Arihiko."@
+cl a,crossfade,400
+ld c,"tachi/ari_t04",crossfade,400
+`"Hmm… Yah, mau bagaimana lagi.@ Pokoknya, kurasa aku yang ambil peran jadi cowok yang akhirnya dia benci."@
+` *sluurp* *sluurp* *sluurp*@
+` Arihiko menyeruput chikara udonnya.@
+` Sepertinya sudah dingin selagi kami mengobrol dengan Senpai.@
+`"…… Maaf.@ Tadinya kamu lagi berusaha mendekati Senpai, kan?"
+\
+ld c,"tachi/ari_t01",crossfade,400
+`"Tentu.@ Dia mungkin cewek nomor satu di sekolah kita.@
+` Tapi kalau dia tipe yang mempermasalahkan hal begituan, ya berarti nggak layak diperjuangkan.@ Oh, iya, aku memang beneran ada urusan pribadi mau kubicarakan sama kamu."@
+`"…?"@
+` Suara Arihiko berubah serius.@
+` Aku membelah sumpit dan mulai memakan udonku.@
+`"Ada apa?@ Kenapa tiba-tiba serius?@ Kuberitahu dari sekarang, aku tidak punya uang.@ Mulai hari ini, aku akan hidup sebagai pelajar tanpa sepeser pun."
+\
+ld c,"tachi/ari_t04",crossfade,400
+`"Bukan itu, sialan.@ Yang mau kutahu ini; sebenarnya ada apa denganmu, Tohno?"@
+`"Maksudmu?"@
+`"Kamu di rumah keluarga Arima sejak SD, kan?@ Aku nggak tahu kenapa, tapi sudah delapan tahun.@ Ayahmu praktis sudah mencoretmu dari keluarga.@ Kenapa dia tiba-tiba memanggilmu pulang?"@
+` …… Begitu.@
+` Dengan caranya sendiri yang aneh, Arihiko mengkhawatirkanku.
+\
+`"Dia tidak 'mencoretku'.@ Dia cuma mengusirku dari rumah, entah bagaimana."@
+ld c,"tachi/ari_t03",crossfade,400
+`"Tohno-kun, kalau ada keluarga yang mengusir anaknya dari rumah 'entah bagaimana', itu bukan tragedi, itu komedi. 'Oh, ini lelucon pesta!' Tapi saking membosankannya, tidak lucu."@
+` Arihiko merentangkan tangan dan mengangkat bahu.@
+`"…… Iya, kurasa kamu benar.@ Kalau diusir dari rumah, yang bisa dilakukan cuma tertawa."
+\
+ld c,"tachi/ari_t04",crossfade,400
+`"Terus dia bilang kalimat klise semacam, 'Jangan pernah injakkan kaki di rumah ini lagi!' atau apalah, kan?@ Itu yang orang sebut 'dicoret dari keluarga'.
+` Kalau dipikir-pikir, aku belum pernah dengar kenapa kamu dicoret."@
+`"……"@
+` …… Entahlah.@
+` Aku juga ingin tahu itu.@
+cl a,lshutter,400
+`"Yah, kalau nggak mau cerita, nggak usah."@
+` Sambil memegang mangkuknya dengan dua tangan, Arihiko menghabiskan sisa chikara udonnya.@
+` Waktu istirahat siang singkat.@
+` Mengikuti Arihiko, aku memutuskan untuk cepat-cepat menghabiskan kare udonku.
+\
+bg #000000,lcartain,800
+playstop
