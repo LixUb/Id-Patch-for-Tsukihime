@@ -1,0 +1,137 @@
+monocro off
+play "*1"
+wavestop
+bg "bg/bg_31a",notrans,0
+`"Aku[line=3]"@
+br
+` Tidak mungkin aku bisa membantunya.@
+` Anjing hitam itu saja sudah nyaris membunuhku.@ Kalau ikut dengannya, aku pasti mati.@
+br
+`"[line=3]Aku tidak bisa melakukan hal seperti itu.@ Itu bunuh diri."@
+` Aku berhasil melotot kepadanya dan menjawab dengan gemetar.
+\
+ld c,"tachi/ark_t06",crossfade,400
+` Ia menatapku dengan tidak senang.@
+`"Bunuh diri?@ Kenapa?@ Dengan kemampuan membunuhmu, kukira tidak ada yang perlu kamu takutkan."@
+`"Itu lain.@
+` Maaf, tapi aku cuma pelajar biasa, bukan semacam monster seperti vampir.@ Pelajar biasa tidak bisa bekerja sama dengan orang sepertimu."@
+ld c,"tachi/ark_t01a",crossfade,400
+`"Oh?@ Apa pelajar biasa biasanya mencincang gadis yang bahkan tidak mereka kenal?"@
+`"[line=4]Ah."@
+` Aku melemah mendengar komentarnya.
+\
+`"…… Tapi itu kasus khusus.@ Aku belum pernah merasa begitu sebelumnya, dan selama ini hidupku normal[line=3]"@
+playstop
+`"Aahh sudah, diam!"@
+ld c,"tachi/ark_t23",lshutter,400
+wave se_01
+`"Eh[line=3]"@
+` Pupil di mata merah itu membuka.@
+` Seketika, hawa yang dipancarkannya berubah.@
+br
+` Rasa mencekamnya sulit dipercaya.@
+` Kurasa jantungku bisa berhenti berdetak cuma karena pelototannya.
+\
+monocro #ff0000
+`"Jangan salah paham.@ Kamu membunuhku.@ Aku menyelamatkanmu dan tidak mencabut kepalamu sekarang juga cuma karena kamu mungkin berguna."
+\
+br
+wave se_01
+` Leherku kebas, seperti ada yang pelan-pelan membenamkan bilah ke dalamnya.@
+`"[line=5]"
+\
+wave se_01
+` Tenggorokanku, yang tadi begitu panas, cepat mendingin.@
+` Udara yang kuhirup terasa berat.@
+` Seakan udara di sekitar sini membeku… kurasakan sensasi mencengkeram yang nyaris membuatku ambruk.@
+wave se_01
+` Perasaan tertindas yang penuh keputusasaan, seakan dunia itu sendiri memelototiku.@
+br
+wave se_01
+` Semua rasa berat itu memadat dan menghantam otakku seperti peluru.
+\
+bg #ffffff,crossfade,400
+wave se_01
+`"Ah[line=5]eh?"@
+br
+` Semuanya memutih.@
+` Rasa yang menjijikkan.@ Sakit, seperti ada yang melubangi tengkorakku dan menuangkan alkohol ke dalamnya.@
+` Cuma itu cara menggambarkan sensasi ini.
+\
+wave se_01
+`"Gah[line=7]"@
+br
+` Berteriak pun aku tidak bisa.@
+` Bunyi yang bocor dari mulutku bukan lagi ucapan manusia.
+\
+wave se_01
+`"A[line=3]guhh."@
+br
+` Jantungku serasa pecah berantakan.@
+` Ingatanku hancur.@
+` Ia cuma memelototiku, tapi rasanya ia merogoh ke dalam tengkorakku dan meremas-remas otakku dengan tangan telanjang.@
+wave se_01
+` Kalau ini berlanjut, aku akan jadi kosong[line=4]
+\
+wave se_01
+`"Henti[line=4]kan."@
+br
+` Hanya itu yang bisa kuucapkan sebelum kehilangan kewarasan.@
+` Tiba-tiba[line=3]rasa terterobos di dalam kepalaku lenyap.
+\
+monocro off
+play "*1"
+bg "bg/bg_31a",crossfade,400
+`"Hha[line=3]aghh."@
+` Terbebas dari hawa yang menindas itu, kupeluk diriku sendiri.@
+br
+` [line=3]Aku masih hidup.@
+br
+` Aku tidak mati.@
+` Aku masih hidup dan bernapas.@
+br
+` [line=3]Rasanya aku mau menangis.@
+` Merasakan haru sedalam ini atas hal sesederhana itu adalah sesuatu yang belum pernah kualami sampai sekarang[line=3]
+\
+ld c,"tachi/ark_t01a",crossfade,400
+`"Bagaimana?@ Mungkin sekarang kamu agak lebih paham posisimu."@
+`"[line=7]"@
+` …… Kamu kira aku bisa memahaminya?@
+` Yang bisa kulakukan cuma mendongak, gemetar, dan menggertakkan gigi.
+\
+ld c,"tachi/ark_t06",crossfade,400
+`"Pilihannya cuma dua.@ Kamu bekerja sama denganku, atau tidak.@
+` Gampang, kan?@ Yang kutanyakan cuma apa kamu mau hidup atau mati."@
+`"H[line=6]"@
+` Suaraku tidak keluar dengan benar.@
+` Hanya naluri dasar untuk bertahan hidup yang menolongku menghindari kematian dengan mengangguk sebagai jawaban.
+\
+ld c,"tachi/ark_t01a",crossfade,400
+`"Baiklah.@ Kalau begitu kontrak kita terjalin."@
+` Ke mana perginya semua amarah dari sesaat tadi?@
+` Berbicara dengan nada ceria, ia mengulurkan tangannya kepadaku.
+\
+`"Kurasa akhirnya aku bisa memperkenalkan diri.@
+br
+` Aku Arcueid[line=3]hmm…… nama belakangku panjang sekali, jadi untuk sekarang Arcueid saja.@ Aku vampir jenis True Ancestor.@ Kalau kamu?"@
+` Aku menghela napas berat mendengar perkenalannya yang tiada duanya.@
+` …… Itu helaan napas pasrah, bukti bahwa aku sudah memutuskan menerima situasi tak masuk akal ini.
+\
+`"Aku Tohno Shiki.@ Sayangnya, aku cuma pelajar biasa.@ …… Sudah kubilang tadi, tapi aku benar-benar tidak akan banyak berguna."@
+` Sambil menggenggam tangannya[line=3]tangan Arcueid, aku berdiri.@
+` Ia memandangiku lama sekali, lalu mengulurkan tangannya lagi.@
+ld c,"tachi/ark_t09",crossfade,400
+br
+`"Senang berkenalan denganmu, Shiki.@
+` Kamu harus bertanggung jawab karena sudah membunuhku."@
+` Arcueid menyeringai sambil mengulurkan tangan kirinya.
+\
+` …… Ada bermacam-macam tanggung jawab di dunia ini, tapi mungkin ini yang pertama dan terakhir kalinya orang bertanggung jawab dengan menolong orang yang dibunuhnya.
+\
+`"…… Sialan!@ Terserah kamu saja."@
+` Tapi tidak ada lagi yang bisa kulakukan.@
+` Dengan enggan kuulurkan tangan kiriku dan menjabat tangan wanita berbaju putih yang mengaku vampir itu.
+\
+bg #000000,lcartain,1500
+!w1500
+playstop

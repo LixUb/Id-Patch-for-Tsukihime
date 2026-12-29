@@ -1,0 +1,16 @@
+monocro off
+play "*2"
+wavestop
+bg "bg/bg_34a",notrans,0
+`"Akiha.@ Soal Kohaku-san…"@
+ld c,"tachi/aki_t01a",notrans,0
+`"Ya?@ Ada apa dengan Kohaku?"@
+`"Dia orang yang baik sekali, ya?@ Barusan aku dimarahi dia di koridor.@ Katanya, 'Anda tidak akan tumbuh kalau tidak sarapan!'"@
+ld c,"tachi/aki_t04a",crossfade,800
+`"Hmmm.@ Kedengarannya memang seperti ucapannya.@ Apakah Nii-san menyukai Kohaku?"
+\
+`"Eh[line=3]Bukan, bukan itu maksudku.@ Aku cuma kaget karena waktu di rumah keluarga Arima aku tidak pernah dimarahi begitu.@ Berkat dia, sepertinya mulai sekarang aku tidak bakal bisa melewatkan sarapan."@
+`"Memang benar.@ Bagaimanapun Nii-san mengidap anemia, jadi melewatkan sarapan tidak baik bagi Nii-san."@
+` Pusingku sebenarnya tidak begitu terkait dengan pola makan, tapi aku mengangguk patuh saja.@
+cl c,notrans,0
+\

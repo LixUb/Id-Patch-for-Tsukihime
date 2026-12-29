@@ -1,0 +1,491 @@
+phase "bg/bg_20a",r,ark,03a,3
+bg #ffffff,crossfade,1500
+play "*2"
+bg "bg/bg_18a",crossfade,1500
+`"[line=6]Nn."@
+` Sinar matahari yang masuk lewat jendela membangunkanku.@
+` …… Mungkin hujannya sudah berhenti; tidak terdengar lagi.@
+` Sepertinya langit di luar mendung.@ Sinar mataharinya tidak bisa dibilang terang.@
+br
+`"…… Eh?"@
+br
+` Kupandangi sekeliling.@
+` …… Ini jelas bukan kamarku.
+\
+ld c,"tachi/cel_t01a",lshutter,400
+`"Ah, selamat pagi.@ Tidurmu nyenyak semalam, Tohno-kun?"@
+`"Ah[line=8]!"@
+br
+` Sekarang aku ingat.@
+` Ini kamar Senpai.@ Aku meminjam tempat tidurnya semalam[line=4]
+br
+`"Ah[line=3]iya, selamat pagi, Senpai."@
+` Jadi malu luar biasa, aku melompat turun dari tempat tidur.
+\
+`"Eh… maaf soal kemarin.@ Aku sudah menyusahkanmu macam-macam, dan[line=3]"@
+ld c,"tachi/cel_t03",crossfade,400
+`"Ya, kamu berutang satu padaku."@
+` Senpai menjawab sambil tersenyum.@
+` …… Bagaimana bilangnya… Ia tampak sangat dewasa.
+\
+`"P-pokoknya, terima kasih.@ Aku pulang sekarang."@
+ld c,"tachi/cel_t12",crossfade,400
+`"Oh, sungguh?@ Baru hampir jam enam, Tohno-kun."@
+`"Iya, tapi kemarin aku tidak minta izin menginap di luar, jadi kalau tidak buru-buru pulang ke mansion, tidak bisa ditebak apa yang bakal Akiha katakan."@
+ld c,"tachi/cel_t01a",crossfade,400
+`"Ah, adik perempuanmu.@ Yah, aku sudah meneleponnya, jadi mestinya tidak apa-apa."@
+` Senpai menyampaikan pernyataan yang mengguncang bumi itu dengan santai.@
+`"Ap[line=3]Senpai menelepon rumahku?"
+\
+ld c,"tachi/cel_t02",crossfade,400
+`"Ya.@ Kupikir tidak pantas kalau aku tidak mengabari mereka bahwa kamu menginap.@ Apa itu masalah?"@
+`"Ap[line=6]!"@
+` Aku kehabisan kata-kata.@
+` Ciel-senpai menelepon rumahku berarti ada gadis yang menelepon rumahku dan bilang, "Tohno-kun menginap di tempatku."@
+` Itu… yah[line=3]
+\
+`"[line=3]Iya, itu masalah.@ Masalah besar."@
+` Kalau Akiha yang mengangkat teleponnya, ia bakal mengira aku semacam playboy.@
+` Mengingat kerasnya keluarga Tohno, aku bahkan tidak mau membayangkan apa yang terjadi kalau ia tahu soal hal semacam itu.@
+ld c,"tachi/cel_t09",crossfade,400
+`"…… Tohno-kun… sebegitu tidak sukanyakah kamu menginap di rumahku?"@
+`"Ah, bukan, bukan begitu.@ Cuma… rumahku ketat sekali.@ Sama sekali bukan karena aku tidak suka Senpai[line=3]"@
+` Gelagapan, aku mencoba menjelaskan salah paham itu.
+\
+cl a,crossfade,400
+` Senpai memejamkan mata dengan sedih.@
+` …… Apa karena semalam aku begitu merepotkannya?@ Aku merasa tidak enak sekali melihatnya memasang raut begitu.@
+`"Sungguh, bukan begitu.@ Aku benar-benar berterima kasih padamu, Senpai.@ Aku sudah jauh lebih baik, dan kalau semalam kamu tidak ada untukku, aku tidak tahu apa yang bakal terjadi padaku…!"
+\
+ld c,"tachi/cel_t04",crossfade,400
+`"[line=3]Ya, kamu benar.@ Kamu kelihatan sudah kembali normal.@ Aku tidak tahu apa yang terjadi semalam, tapi aku senang kamu merasa lebih baik."@
+br
+` Tiba-tiba, Senpai menyunggingkan senyum paling lebar yang mungkin bisa diberikan orang.
+\
+`"[line=4]Eh?"@
+ld c,"tachi/cel_t01a",crossfade,400
+`"Aku cuma bercanda.@ Aku pun tidak akan menelepon rumahmu langsung.@ Aku minta Inui-kun menelepon rumahmu dan bilang semalam kamu menginap di tempatnya.@ Mestinya tidak ada masalah dengan itu, kan?"@
+`"…… Iya, mestinya tidak masalah… tapi leluconmu tadi agak jahat, Senpai.@ Kukira jantungku mau berhenti."@
+ld c,"tachi/cel_t03",crossfade,400
+`"Ya, aku memang lumayan jahil.@ Orang yang disukai itu yang dijahili, kan?"@
+`"…… Eh?"@
+` [line=3]Orang yang disukai?@ Berarti maksudnya[line=3]
+\
+ld c,"tachi/cel_t01a",crossfade,400
+`"Tapi memang benar kamu harus cepat pulang.@ Tolong tunggu sebentar."@
+cl a,crossfade,400
+` Senpai mengaduk-aduk lacinya mencari sesuatu.@
+ld c,"tachi/cel_t04",crossfade,400
+`"Ini, Tohno-kun.@ Hadiah kecil untukmu."@
+` Sambil berkata begitu, Senpai menyerahkan sebuah cincin yang kelihatan tua.@
+`"…… Hadiah kecil… ini apa, Senpai?"@
+ld c,"tachi/cel_t01a",crossfade,400
+`"Jimat pelindung.@ Kamu sepertinya sering melamun sampai membahayakan, jadi tolong simpan."@
+`"Ah… iya[line=3]apa pun yang diberikan padaku kuterima, tapi… baiklah.@ Akan kurawat baik-baik."@
+` Kuterima cincin itu dan kumasukkan ke saku.
+\
+ld c,"tachi/cel_t04",crossfade,400
+`"Baiklah.@ Sampai ketemu di sekolah."
+\
+bg #000000,lcartain,800
+playstop
+br
+` [line=3]Senpai melepasku dengan senyuman.@
+br
+` Tapi itu senyum yang mungkin takkan pernah kulihat lagi.@
+` Wanita yang kubunuh mungkin sudah ditemukan, dan polisi mungkin sudah ada di mansion.@
+` …… Tapi aku tidak bisa lari dari itu.@
+` Yang bisa kulakukan hanyalah berterima kasih kepada Senpai dan kembali ke mansion Tohno.
+\
+bg "bg/bg_33a",lcartain,1500
+br
+br
+br
+br
+br
+br
+br
+` Langsung ke hasilnya, mansion itu tetap seperti biasanya.@
+!w500
+\
+ld c,"tachi/koha_t02",lshutter,400
+play "*2"
+`"Ah, selamat datang kembali, Shiki-san."@
+` Saat aku masuk lobi, Kohaku-san menyambutku dengan senyuman.@
+`"Ah… iya, aku pulang.@ Um, Kohaku-san?"@
+`"Ah, apakah Anda mau sarapan?@ Sebentar lagi saya siapkan, jadi mohon tunggu di ruang duduk.@ Akiha-sama baru saja selesai."@
+cl a,lshutter,400
+` Kohaku-san melangkah kecil-kecil ke ruang duduk.
+\
+` …… Terlalu damai.@
+` Mungkin mayatnya belum ditemukan.@
+`"…………"@
+` Untuk saat ini, aku menuju kamarku untuk ganti baju.
+\
+bg "bg/bg_40a",lcartain,800
+` Hisui ada di kamarku saat aku kembali.@
+ld c,"tachi/his_t01",lshutter,400
+`"[line=3]Selamat pagi, Shiki-sama.@ Rupanya Anda sudah kembali."@
+`"Iya, baru saja.@ …… Dengar, Hisui, apa aku punya seragam cadangan?@ Yang kupakai ini basah kuyup kena hujan kemarin."@
+`"…… Baik.@ Akan segera saya siapkan."@
+cl a,lshutter,400
+` Hisui membungkuk, lalu meninggalkan kamar tanpa suara.@
+` Setelah berganti dengan seragam yang dibawakan Hisui, aku menuju ruang duduk.
+\
+bg #000000,lshutter,800
+bg "bg/bg_34a",lcartain,800
+` Akiha yang tampak kecewa duduk di sofa di ruang duduk.@
+ld c,"tachi/aki_t01a",lshutter,400
+`"[line=3]Oh, selamat pagi, Nii-san.@ Rupanya Nii-san sudah kembali."@
+` Suara Akiha mengandung duri yang penuh tuduhan.@
+`"…… Iya, selamat pagi.@ Pagi ini kamu kelihatan agak cemberut, Akiha."
+\
+ld c,"tachi/aki_t18a",crossfade,400
+`"Ya, aku tidak tahu bahwa Nii-san cukup sering bermalam di tempat lain.@ Aku lebih heran daripada marah."@
+` Akiha melotot kepadaku.@
+`"…… Uhhh."@
+` Memang benar aku bermalam di tempat lain, jadi aku tidak bisa membantah.
+\
+ld c,"tachi/aki_t03a",crossfade,400
+`"Yah, kurasa mau bagaimana lagi jika Nii-san tidak enak badan.@ Yang bernama Inui-san itu teman Nii-san sejak SMP, bukan?"@
+`"Iya… Begitu, jadi dia yang meneleponmu."@
+` …… Tiba-tiba aku merasa waswas.@
+` Apa persisnya yang dia katakan waktu menelepon rumahku……?
+\
+ld c,"tachi/aki_t21",crossfade,400
+`"Lagi pula, sekalipun Nii-san harus pulang cepat dari sekolah, Nii-san bisa saja meneleponku dan aku akan mengirim mobil untuk menjemput.@
+` Aku tidak tahu mengapa Nii-san begitu sungkan, tetapi Nii-san adalah putra sulung keluarga Tohno.@ Tolong manfaatkan semua yang tersedia…… Lagi pula, badan Nii-san lebih lemah daripada orang normal."@
+`"[line=4]Ah."@
+` Oh iya, kemarin aku pulang cepat dari sekolah.
+\
+`"Ambruk karena anemia hanya gara-gara kehujanan… apakah Nii-san tidak enak badan?@ Perlukah aku meminta dokter keluarga memeriksa Nii-san dan mulai sekarang mengantar jemput Nii-san ke sekolah dengan mobil?"@
+`"………"
+\
+` Begitu.@ Jadi itu alasan aku konon menginap di rumah Arihiko.@
+`"Itu tidak perlu kamu khawatirkan, Akiha.@ Aku ke rumah sakit sebulan sekali seperti seharusnya.@ Mengantarku ke sekolah dengan mobil cuma bakal bikin badanku makin tumpul.@ Kamu tidak perlu sesensitif itu soal badanku, walaupun aku senang kamu mengkhawatirkanku."@
+ld c,"tachi/aki_t16a",crossfade,400
+`"…… Itu tidak benar.@ Aku sama sekali tidak mengkhawatirkan Nii-san."@
+` Akiha diam-diam menghindari menatapku.
+\
+`"Shiki-san, sudah siap!"@
+` Kudengar suara Kohaku-san dari ruang makan.@
+`"Oke, aku mau isi perut dulu."@
+ld c,"tachi/aki_t21",crossfade,400
+`"Oh, Nii-san!@ Tolong jangan berbicara dengan cara yang tidak beradab begitu!"@
+` Akiha melontarkan tatapan tajam.@
+`"…… Ah, kamu sudah bersikap normal lagi.@ Begitulah seharusnya kamu, Akiha.@ Kamu tidak perlu mengkhawatirkanku, jadi santai saja."@
+ld c,"tachi/aki_t05a",crossfade,400
+`"[line=3]Nii-san keras kepala sekali!@ Aku tidak mengkhawatirkan Nii-san!"@
+` Akiha cepat-cepat membuang muka.@
+` Sambil memandangnya dengan senyum samar, aku pergi ke ruang makan.
+\
+bg #000000,lcartain,800
+!w1000
+bg "bg/bg_48a",lcartain,800
+ld c,"tachi/his_t01",lshutter,400
+`"Mohon berhati-hati."@
+` Sambil mengucapkan hal yang sama seperti biasanya, ia terus menatapku.@
+`"Shiki-sama, apa yang terjadi pada Anda semalam?"@
+`"…… Tidak ada yang khusus.@ Aku ambruk karena anemia waktu mulai kehujanan.@ Mulai sekarang aku akan hati-hati."@
+`"Saya tidak menyalahkan Anda, Shiki-sama, tetapi pagi ini Anda kelihatan memaksakan diri.@ Mohon berhati-hati di perjalanan."
+\
+bg #000000,lcartain,800
+bg "bg/bg_32a",lcartain,800
+` Hisui membungkuk dalam-dalam dan mengantarku pergi.@
+br
+` …… Ya ampun.@
+` Aku berusaha bersikap sewajar mungkin, dan meskipun tidak ketahuan oleh Akiha dan Kohaku-san, sepertinya tidak mempan pada Hisui.@
+`"…… Apa Hisui mengkhawatirkanku, ya."@
+` Susah dibilang kalau ia selalu tampak tak acuh begitu.@
+` Lagi pula hari ini mungkin hari sekolah terakhirku.@
+` Akan kujalani seperti biasa, supaya tidak ada penyesalan[line=4]
+\
+bg #000000,lcartain,1500
+playstop
+bg "bg/bg_24a",lcartain,1500
+` Bagaimanapun perasaanku, pagi selalu sama.@
+` Saat mendekati sekolah, aku mulai melihat makin banyak murid berseragam.@
+` Hari ini Sabtu, tepat sebelum hari libur.@
+` Langkahku goyah saat memikirkan bahwa ini mungkin hari sekolahku yang terakhir untuk selamanya.@
+br
+` Tapi tetap, setenang mungkin, aku menyusuri jalan yang sudah begitu akrab selama dua tahun terakhir.@
+` Sekolah tinggal sedikit lagi setelah aku melewati persimpangan ini.
+\
+` Lampu berubah merah, dan aku berhenti di depan penyeberangan.@
+br
+` Pagar sekolah ada di seberangnya.@
+` Karena ini jalur anak sekolah, trotoarnya dilindungi pagar pembatas.@ Sekarang pun, murid-murid di depanku sedang menuju gerbang sekolah.@
+` Jam segini, di seberang tidak ada siapa-siapa selain murid sekolah kami.
+\
+` …… Mestinya tidak ada orang selain murid.@
+` Tapi di sela mobil yang melaju, rasanya aku sekilas melihat seseorang berbaju putih.
+\
+bg "event/ark_e02",lshutter,800
+`"[line=5]Ap……"@
+br
+` Ia ada di sana.@
+br
+` Berpakaian putih, dengan rambut emas sebahu.@
+` Alis panjang ramping dan mata merah.@
+` Aku cuma pernah melihatnya sekali, tapi tidak mungkin aku salah mengenalinya.@
+`"[line=6]"@
+` Tapi itu mustahil.@
+` Kemarin aku sendiri yang membunuhnya, mencincangnya berkeping-keping.
+\
+` Lampu berubah hijau.@
+` Murid-murid di sekitarku berjalan ke seberang.@
+` Cuma aku di antara mereka yang berdiri di sana, terpaku.
+\
+` Ia duduk di pagar pembatas, kakinya berayun santai,@
+` seakan sedang menunggu seseorang.@
+` Aku tidak tahu sudah berapa lama ia menunggu, tapi raut wajahnya tidak muram.@
+br
+` [line=3]Siapa yang ia tunggu?@
+br
+` Ia gelisah tak sabar, seakan sedang menunggu kekasihnya.
+\
+br
+br
+br
+br
+br
+br
+br
+` [line=3]Firasatku buruk.
+\
+`"Ah[line=5]"@
+` Gadis berbaju putih itu melihat ke arahku.@
+` Mungkin cuma kebetulan.@
+br
+` Ia cuma orang asing yang mirip dengannya.@ Ia pasti sedang menunggu orang lain.@
+` Kalau bukan, berarti saat ini pun pasti mimpi buruk.@
+` Bagaimanapun, aku telah benar-benar membunuhnya dengan tanganku sendiri[line=4]
+\
+` Tapi ia melihat ke arah sini sambil tersenyum.@
+` Tampak sangat puas karena telah menemukan orang yang membunuhnya, senyumnya seakan berkata, "akhirnya kamu datang[line=4]"@
+bg "bg/bg_24a",lshutter,800
+` Sambil melambai akrab dan tersenyum, ia melompat turun dari pagar pembatas.@
+` Rambutnya berkibar saat ia berjalan menghampiriku.@
+`"[line=7]Jangan datang."@
+` Ini… mimpi buruk.@
+` Lampu berubah merah.
+\
+`"[line=7]Jangan dekati aku."@
+` Ia bahkan tidak kelihatan peduli, berjalan lurus menyeberang sementara mobil-mobil berlalu.@
+br
+` Jarak kami tinggal beberapa meter.
+\
+`"…… Kubilang jangan datang[line=4]!!!"@
+` Kenyataan di depan mataku tidak berubah sekalipun aku berteriak.@
+` Sambil menjerit dengan suara yang bahkan tidak kupahami sendiri, aku lari dari gadis berbaju putih itu.
+\
+bg "bg/bg_23a",lcartain,800
+waveloop se_02
+` Aku lari.@
+` Aku lari sekuat tenaga.@
+` Tanpa peduli rasa malu, kuterobos orang-orang yang lewat, berlari sekencang-kencangnya di atas aspal.@
+bg #ffffff,crossfade,400
+br
+` *hah* *hah* *hah* *hah*@
+br
+` Napasku kacau, dan jantungku menjerit.@
+` Tapi aku tetap lari.@
+` Rasanya aku akan gila kalau tidak.
+\
+` Kulihat ke belakang.@
+` Gadis berbaju putih itu berjalan ke arahku.@
+` Ia jelas-jelas mengikutiku.@
+` Gadis yang kubunuh sedang mengejarku.@
+` Itu alasan yang lebih dari cukup bagiku untuk lari.
+\
+bg "bg/bg_25a",lcartain,800
+` *hah* *hah* *hah* *hah*@
+br
+` Jantungku serasa mau meledak, tapi kuabaikan dan terus lari.@
+` Saat menoleh, gadis itu masih ada.@
+` Dengan langkah-langkah ringan itu, ia mengikutiku yang melarikan diri.@
+br
+` *hah* *hah* *hah* *hah*@
+br
+` Kepalaku terkulai.@
+` Lenganku berat.@
+` Kakiku serasa mau copot.@
+` Tapi meski begitu,
+` aku berlari sekuat tenaga, namun tetap tidak bisa lolos dari orang yang cuma berjalan mengejarku[line=2]!
+\
+bg #000000,lcartain,800
+bg "bg/bg_30a",lcartain,800
+` *hah* *hah* *hah* *hah*@
+br
+` Napasku tak terkendali.@
+` Kurasa aku sudah berlari beberapa kilometer.@
+` Tapi tetap saja, saat menoleh, ia selalu ada, berjalan ke arahku.@
+` Dengan wajar, seperti sedang jalan-jalan santai, ia mengikuti tepat di belakangku.
+\
+` *hah* *hah* "…… Haha, hahaha!"@
+br
+` Tidak lucu, tapi aku mulai tertawa.@
+br
+`"Haha, hahaha, ahahahahahaha!"@
+br
+` Aku tidak bisa berhenti tertawa.@
+` Tapi tetap saja aku lari.@ Tubuhku memprotes bahwa aku akan mati kalau lari lebih jauh, tapi aku terus lari.
+\
+` Alasannya sederhana.@
+` Kalau ia menangkapku, ia pasti membunuhku.@
+` Kutanya diriku apa dasarku, berusaha menepisnya sebagai khayalan belaka.@ Tapi sekalipun aku mencoba menenangkan diri, akulah yang paling tahu bahwa itu benar.@
+br
+` Tidak ada alasan, tidak ada dasar, tidak ada bukti.@
+` Aku sudah tahu bahwa kalau ia menyusulku, aku akan dibunuh[line=5]
+\
+bg "bg/bg_31a",lcartain,800
+wave se_05
+quakey 3,100
+`"Ah!@[line=3]"@
+` Menyedihkan, aku ambruk ke tanah.@
+` Aku jatuh tersungkur, bukan karena tersandung, melainkan karena tubuhku sama sekali tidak sanggup bergerak selangkah lagi.@
+`"Guh[line=3]ha, aah."@
+` Terbaring ambruk di sana, entah bagaimana aku berhasil merangkak ke tembok.
+\
+`"[line=4]"@
+` Kucoba menarik diri berdiri berpegangan pada tembok, tapi percuma.@
+` Lututku kehilangan tenaga saat kucoba bangkit, dan aku ambruk lagi.@
+` Tubuhku tidak mau bergerak lagi.@
+br
+` *hah* *hah* *hah*@
+br
+` Aku mendongak sambil bernapas.
+\
+` [line=4]Sakit.@
+` Aku kekurangan oksigen.@
+` Gara-gara itu aku tidak bisa berpikir dengan benar.@
+` Aku bahkan sudah tidak tahu sedang apa.@
+` Aku tidak tahu kenapa aku melakukan ini.@
+` Kenapa?@ Kenapa?@ Aku bahkan tidak tahu kenapa gadis yang kubunuh masih hidup.
+\
+` Tidak salah lagi, aku telah membunuhnya sepenuhnya dan seutuhnya, dengan cara paling tuntas yang bisa dibayangkan.@
+` Jadi kenapa?@
+` Bagaimana bisa ia menungguku di depan sekolahku, sambil tersenyum[line=3]?
+\
+`"…… Aku yakin sudah membunuhnya."@
+br
+` [line=3]Benar.@
+` Aku yakin sudah membunuhnya.@
+!w500
+` Aku yakin sudah membunuhnya.@
+!w500
+` Aku yakin sudah membunuhnya.@
+!w500
+` AKU YAKIN SUDAH MEMBUNUHNYA, JADI
+!w500
+br
+` Kenapa kenapa kenapa kenapa kenapa kenapa kenapa kenapa kenapa kenapa kenapa kenapa kenapa kenapa kenapa kenapa kenapa kenapa kenapa kenapa kenapa kenapa kenapa kenapa kenapa kenapa kenapa kenapa[line=6]!?
+\
+ld c,"tachi/ark_t03",lshutter,400
+wavestop
+`"Oh?@ Kejar-kejarannya sudah selesai?"@
+` Dengan langkah ringan, ia masuk ke gang, mengangkat bahu dengan kecewa.@
+`"Halo.@ Kemarin kamu benar-benar menyusahkanku."
+\
+ld c,"tachi/ark_t01a",crossfade,400
+play "*9"
+` Dengan senyum hangat, ia masuk ke gang.@
+` [line=4]Aku harus kabur.@
+br
+` Sambil berpikir begitu, aku mundur, tapi cuma membentur tembok beton dengan kepalaku.@
+br
+`"Kejar-kejarannya sudah selesai, kan?@ Lagi pula ini jalan buntu.@ Tidak usah khawatir ada orang datang atau ikut campur."@
+` Ia tersenyum, tampak sangat senang.
+\
+cl c,crossfade,400
+` Dengan panik, kupandangi sekelilingku.@
+` Gang yang sepi.@ Aku muak melihat betapa bodohnya aku.@
+` Lari ke sini sama saja dengan memintanya membunuhku.
+\
+ld c,"tachi/ark_t01a",crossfade,400
+`"Sudah lama, ya.@ Delapan belas jam sejak itu, akhirnya aku menemukanmu."@
+` Ia maju selangkah lagi ke dalam gang.@
+br
+`"K-kamu[line=4]!"@
+`"Apa?"@
+`"Aku jelas-jelas[line=4]"@
+`"Ya.@ Aku gadis yang kamu bunuh kemarin.@ Aku senang kamu ingat."@
+`"I[line=3]"@
+` Itu pasti bohong.@ Tidak mungkin hal seperti itu bisa terjadi…!
+\
+`"Jangan konyol!@ Orang mati tidak bisa hidup!"@
+`"Memang benar, tapi kamu tidak perlu sekaget itu.@ Aku cuma bangkit lagi, itu saja."@
+` Dengan jawaban singkat itu, ia maju selangkah lagi, bunyinya sampai ke telingaku.@
+br
+` Jarak di antara kami pelan-pelan menyempit.
+\
+`"…… Bang… kit?"@
+` Terpana, kuulangi kata-katanya.@
+` Bangkit… maksudnya ada dokter yang menyelamatkannya dengan operasi…?
+\
+`"[line=3]Jangan bodoh!@ Tidak mungkin ada manusia yang bisa bangkit lagi setelah dicincang seperti itu[line=3]!"@
+`"Iya.@ Lagi pula, aku bukan manusia."@
+`"[line=5]Hah?"@
+` Kata-katanya begitu sederhana sampai tidak mungkin aku salah menafsirkannya.@
+br
+` Aku bukan manusia.@
+br
+` Itu yang dikatakan gadis di depanku.
+\
+`"…… Kamu bukan manusia…?"@
+ld c,"tachi/ark_t02",crossfade,400
+`"Ya ampun, bukannya sudah jelas?@ Menurutmu ada manusia di luar sana yang bisa bangkit lagi setelah dicincang berkeping-keping?"@
+cl c,crossfade,400
+`"[line=7]"@
+` Tidak mungkin ada manusia seperti itu.@
+` Sesuatu yang begitu cuma monster yang berwujud manusia.@
+br
+` Sesuatu yang bangkit sekalipun dibunuh.@
+` Sesuatu yang tidak ada urusannya dengan kematian.@
+` Sesuatu yang cepat kembali normal dan mulai bergerak bahkan setelah dicincang bukanlah sesuatu yang bisa disebut manusia.
+\
+`"Tidak… mungkin."@
+` Rupanya itulah gadis yang ada tepat di depan mataku.@
+` Aku mencoba tertawa, tapi tenggorokanku kering sekali sampai tidak bisa.
+\
+`"…… Apa-apaan itu?"@
+` Ini bukan cerita yang lucu.@
+` Lagi pula, terlalu banyak hal dalam cerita ini yang tidak lucu.@
+` Karena jelas…
+` Kalau ia bukan manusia, itu menjelaskan kenapa ia masih hidup bahkan setelah kubunuh.@
+br
+` [line=3]Aku mulai tenang.@
+br
+` Ini situasi yang mengharuskanku mengamati segalanya dan memikirkannya matang-matang.@
+`"…… Kamu bilang bukan manusia.@ Lalu kamu ini apa?"
+\
+`"Aku?@ Aku disebut vampir.@ Kalau pakai istilahmu, aku monster yang hidup dari darah manusia."@
+ld c,"tachi/ark_t01a",crossfade,400
+` …… Itu bagus.@
+`"Vampir" setidaknya sesuatu yang gampang kupahami.@
+`"Begitu.@ Kamu vampir[line=3]"
+\
+` Ia tersenyum puas tanda membenarkan.@
+` …… Jawaban yang gila sekali.@
+` Katanya vampir tidak bisa berkeliaran di siang hari, tapi kurasa itu urusan sepele saat ini.@
+`"…… Jadi, apa yang diinginkan monster ini dariku?"@
+` Entah kenapa, ia tersentak seakan terkejut.@
+ld c,"tachi/ark_t12",crossfade,400
+` Sesaat kemudian, ia berkacak pinggang dan menatapku dengan jengkel.
+\
+ld c,"tachi/ark_t16",crossfade,400
+`"Apa kamu sudah lupa apa yang kamu perbuat padaku kemarin?@ Padahal tidak kenal aku, kamu mencincangku begitu kita bertemu.@ Kamu pasti sudah sangat terbiasa sampai bertanya apa mauku denganmu sekarang."@
+` Ia kelihatan lebih muak daripada marah.@
+` Tapi saat ini, aku juga merasa begitu.@
+` Karena orang yang kubunuh sedang mengeluh kepadaku soal aku membunuhnya.
+\
+ld c,"tachi/ark_t04",crossfade,400
+`"Hei!@ Kamu dengar tidak, pembunuh?"@
+`"…… Iya, dengar.@ Maaf, bisa diam sebentar?@ Aku sedang merenungi betapa sialnya ini, bahkan untuk ukuranku."@
+cl c,crossfade,400
+br
+` [line=3]Ya ampun.@ Nasibku memang paling sial.@
+` Ada gadis yang ingin kubunuh tanpa alasan, dan aku membunuhnya murni karena dorongan sesaat.@
+br
+` Aku menderita memikirkannya dalam keputusasaan yang dalam… dan meskipun sudah bertekad kuat menebus dosaku, orang yang kubunuh muncul entah dari mana dan bilang ia bahkan bukan manusia.
+\

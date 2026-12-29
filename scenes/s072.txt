@@ -1,0 +1,23 @@
+monocro off
+play "*2"
+wavestop
+bg "bg/bg_34a",notrans,0
+`"Oh, iya.@ Bagaimana keadaan mansion kita sekarang, Akiha?"@
+ld c,"tachi/aki_t01a",crossfade,400
+`"Maksud Nii-san?@ Jika yang Nii-san bicarakan soal kepemilikan mansion, aku yang mewarisinya."@
+`"Bukan, bukan itu.@ Orang di mansion sekarang cuma kamu, aku, Kohaku-san, dan Hisui, kan?@
+` Aku penasaran ruangan-ruangannya dipakai untuk apa, dan semacamnya."
+\
+ld c,"tachi/aki_t04a",crossfade,400
+`"Tidak untuk apa-apa.@ Pada prinsipnya, semua ruangan selain yang kita pakai dikunci.@
+` Kamar Nii-san ada di ujung belakang lantai dua sayap barat, dan kamarku di sayap timur.@
+` Kamar Hisui tepat sebelum tangga di lantai dua sayap barat, dan kamar Kohaku persis sebelum sayap barat, di lantai satu.@
+` Kamar Ayah di sebelah kamar Kohaku.@ Untuk saat ini, itu juga dibiarkan terbuka."@
+` Sebagai catatan, ruang duduk adalah belokan kanan pertama dari lobi.@ Kalau pakai istilah Akiha, kira-kira "tepat sebelum lobi di lantai satu sayap timur".
+\
+`"Ruang permainan dan kamar tamu di sebelah ruang duduk ditutup, tetapi akan kubuka jika Nii-san memutuskan membawa teman kemari.@
+` Ruang arsip… yah, ada desas-desus buruk yang beredar soal itu, jadi saat ini terlarang untuk dimasuki."@
+cl c,crossfade,400
+`"Begitu.@ Oke, paham."@
+` Aku punya firasat curiga yang aneh soal "ruang arsip terlarang" itu, tapi untuk saat ini, tidak ada hubungannya sama sekali denganku.
+\

@@ -1,0 +1,150 @@
+monocro off
+play "*1"
+wavestop
+bg "bg/bg_31a",notrans,0
+`"…… Kuhh!"@
+` Itu mustahil.@
+` Satu anjing hitam saja sudah nyaris membunuhku.@ Kalau aku jadi penjaganya, entah apa yang terjadi berikutnya.
+\
+ld c,"tachi/ark_t03",crossfade,400
+`"Hei, cepat jawab.@ Kurasa permintaanku tidak berlebihan."@
+`"……"@
+` Ia tidak mengerti.@ Jelas ia tidak sadar bahwa ia kecerobohan yang menjelma.@
+` …… Kalau aku terlibat lebih jauh dengannya, ia akan menyeretku sampai tidak bisa kembali.
+\
+` Aku harus mencari kesempatan untuk kabur.
+\
+playstop
+`"…… Baiklah.@ Akan kudengarkan apa yang mau kamu katakan."@
+` Sambil menumpukan tangan pada tembok, entah bagaimana aku berhasil berdiri sendiri.@
+` …… Aku harus melewati jalan kecil itu kalau mau ke jalan utama dari sini.@
+` Untungnya, jalan itu lebih jauh darinya daripada dariku.@
+` Kalau aku berangkat sambil pura-pura mengobrol, mungkin aku bisa sampai ke jalan utama.
+\
+ld c,"tachi/ark_t01a",crossfade,400
+`"Oh iya.@ Kita bahkan belum tahu nama masing-masing.@ Kurasa memang agak terlalu cepat memintamu bekerja sama denganku."@
+` Ia mengangguk setuju.
+\
+`"Iya, kan?@ Kalau kamu ceritakan lebih rinci, mungkin aku setuju membantu."@
+ld c,"tachi/ark_t03",crossfade,400
+`"Sungguh?@ Kalau begitu sebaiknya kuceritakan apa dulu?@ [line=3]Bagaimana kalau insiden vampir yang bikin kota ini geger?@ Atau mungkin kujelaskan apa yang akan kita lakukan mulai sekarang?"@
+cl c,crossfade,400
+` Ia memasang wajah serius sambil berpikir.@
+br
+` [line=4]Ini satu-satunya kesempatanku.
+\
+bg #000000,lshutter,400
+` [line=3]Aku lari secepat mungkin.@
+` Dalam sekali tarikan napas aku lari ke jalan yang menuju jalan utama.@
+br
+`"[line=3]Hah?"@
+br
+` Kudengar suaranya dari belakang.@
+` Tapi sudah terlambat.@
+` Sekarang aku pasti bisa kabur[line=3]!
+\
+bg "bg/bg_31a",notrans,0
+wave se_05
+quakey 2,100
+`"[line=3]Hah?"@
+` Aneh.@
+` Saat maju beberapa langkah, aku jatuh keras ke tanah.
+\
+play "*3"
+ld c,"tachi/ark_t11",lshutter,800
+`"Hei.@ Kamu sedang apa?"@
+` Ia menghampiri, menatapku dengan lebih banyak heran daripada cemas.@
+`"…… Tidak apa-apa.@ Aku cuma ingin lari sebentar."@
+` …… Sepertinya ia tidak sadar aku mencoba kabur.@
+` Aku bangun.
+\
+` Tapi.@
+wave se_05
+quakey 2,100
+`"……!"@
+` Aduh…!@ Kurasakan sakit luar biasa di sendi kakiku, aku tidak bisa bangun[line=3]!
+\
+ld c,"tachi/ark_t03",crossfade,400
+`"Ah, sepertinya tadi aku agak terlalu keras padamu, maaf.@ Kalau waktu mendorongmu kuperlunak sedikit, mungkin kakimu tidak akan terkilir begitu."@
+`"Mungkin tidak[line=3]!?@ Dengar, kamu[line=4]"@
+` Tadinya aku mau protes soal ia mendorongku, tapi kalau bukan karena itu, anjing hitam itu sekarang sudah mengunyah leherku dan tamatlah riwayatku.
+\
+`"…… Tidak apa-apa.@ Aku berterima kasih."@
+ld c,"tachi/ark_t01a",crossfade,400
+`"Sama-sama.@ Tapi, kenapa kamu mau lari?@ Bukannya kita sedang mengobrol?"@
+`"Tidak, um, itu[line=3]"@
+` Aku tidak bisa bilang itu soal mencari enaknya sendiri.
+\
+ld c,"tachi/ark_t06",crossfade,400
+`"………… Hmmmn?"@
+` Ia menatapku.@
+` …… Gawat.@ Hanya orang yang benar-benar bodoh yang tidak paham apa yang kulakukan tadi.
+\
+ld c,"tachi/ark_t04",crossfade,400
+`"Hei, tadi itu tanda kamu mau bekerja sama denganku, kan?"@
+`"………"@
+` Aku tidak bisa menjawab.@
+` Aku bilang akan mendengarkannya, bukan bekerja sama.@
+br
+` [line=3]Aku tidak mau berbohong.@
+br
+` Menjawab pertanyaannya menuntut kata "tidak" yang tegas.
+\
+ld c,"tachi/ark_t06",crossfade,400
+`"Asal kamu tahu, aku tahu kamu orang macam apa.@ Jangan beri aku jawaban setengah hati.@
+` Kalau kamu kabur sekarang, berikutnya aku tinggal ke rumahmu."@
+`"Ap[line=3]!?"@
+` Itu berarti ia akan datang ke mansion sekalipun aku lolos dari sini!
+\
+`"……"@
+` Ia sudah memojokkanku.@
+` Kalau itu terjadi, ini bukan cuma masalahku.@ Akiha, Hisui, dan Kohaku-san pun bisa diserang orang sinting ini.@
+br
+`"Kh…!"@
+` Kacau sekali.@
+` Seakan sejak awal aku memang tidak punya pilihan[line=4]
+\
+ld c,"tachi/ark_t03",crossfade,400
+`"Yah, aku sih tidak masalah yang mana pun.@ Familiar vampir itu sudah melihatmu, jadi kamu pasti diserang.@ Kalau kamu berkeliaran sendirian, mungkin kamu bisa jadi umpan juga."@
+`"Ap… hei, jangan bilang…"@
+ld c,"tachi/ark_t01a",crossfade,400
+`"Ya, familiar itu mengenalimu sebagai orang di pihakku."
+\
+`"[line=8]"@
+` Berarti aku bakal diserang makhluk seperti itu sekalipun tidak membantunya.@
+ld c,"tachi/ark_t06",crossfade,400
+`"Jadi, pilih yang mana?@ Kamu mau berjaga selagi aku tidur, atau mau mengusir familiar itu sendirian?"@
+` …… Kalau hasilnya sama saja, aku tidak bisa apa-apa selain mengangguk.@
+br
+`"[line=4]Dasar penipu."@
+` Sambil menghela napas, aku mengangguk tanda akan membantunya.
+\
+ld c,"tachi/ark_t01a",crossfade,400
+`"Oke, kontrak kita terjalin."@
+` Ke mana perginya semua amarah dari sesaat tadi?@
+` Berbicara dengan nada ceria, ia mengulurkan tangannya kepadaku.
+\
+`"Kurasa akhirnya aku bisa memperkenalkan diri.@
+` Aku Arcueid[line=3]hmm… nama belakangku panjang sekali, jadi untuk sekarang Arcueid saja.@ Aku vampir jenis True Ancestor.@ Kalau kamu?"@
+br
+` Aku menghela napas berat mendengar perkenalannya yang tiada duanya.@
+` …… Itu helaan napas pasrah, bukti bahwa aku sudah memutuskan menerima situasi tak masuk akal ini.
+\
+`"Aku Tohno Shiki.@ Sayangnya, aku cuma pelajar biasa.@ …… Sudah kubilang tadi, tapi aku benar-benar tidak akan banyak berguna."@
+` Sambil menggenggam tangannya[line=3]tangan Arcueid, aku berdiri.@
+` Ia memandangiku lama sekali, lalu mengulurkan tangannya lagi.@
+ld c,"tachi/ark_t09",crossfade,400
+br
+`"Senang berkenalan denganmu, Shiki.@
+` Kamu harus bertanggung jawab karena sudah membunuhku."@
+` Arcueid menyeringai sambil mengulurkan tangan kirinya.
+\
+` …… Ada bermacam-macam tanggung jawab di dunia ini, tapi mungkin ini yang pertama dan terakhir kalinya orang bertanggung jawab dengan menolong orang yang dibunuhnya.
+\
+`"…… Sialan!@ Terserah kamu saja."@
+` Tapi tidak ada lagi yang bisa kulakukan.@
+` Dengan enggan kuulurkan tangan kiriku dan menjabat tangan wanita berbaju putih yang mengaku vampir itu.
+\
+bg #000000,lcartain,1500
+!w1500
+playstop

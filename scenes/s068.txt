@@ -1,0 +1,713 @@
+play "*4"
+wavestop
+monocro #ff0000
+bg "bg/bg_14d",crossfade,400
+` Tapi memangnya apa yang salah?@
+br
+` Salah salah salah salah.@
+` Salah salah salah salah.@
+` Aku membunuhnya.@ Apa fakta itu salah?@
+` Aku tidak membunuhnya.@ Apa fakta itu salah?@
+br
+` Tidak, semua itu salah total[line=3]!
+\
+` Itu salah, salah, salah, salah,
+` salah, salah, salah, salahsalah,
+` salah, salah, salah, salahsalahsalah,
+` salah, salah, salah, salahsalahsalahsalah,
+` salahsalahsalah, salahsalahsalahsalah, salahsalahsalahsalahsalah, salahsalahsalahsalahsalahsalah, salahsalahsalahsalahsalahsalahsalah, salahsalahsalahsalahsalahsalahsalahsalah, salahsalahsalahsalahsalahsalahsalahsalahsalahsalahsalahsalahsalahsalahsalahsalahsalahsalahsalahsalahsalahsalahsalahsalah[line=5]
+\
+`"…… Sa… lah."@
+br
+` Tidak, tidak, itu salah.@
+br
+`"Kubilang[line=3]itu salah."@
+br
+` Tidak mungkin.@ Pokoknya tidak mungkin.@
+br
+`"Salah!@ [line=3]Salah, salah, salah, salahsalahsalah…!@ Aku tidak kenal dia!@ Dia cuma orang asing yang kulihat berjalan di jalanan……!@ Lihat!@ Apa itu tidak aneh bagimu, Shiki…!?@ Dia benar-benar orang asing!@ Kenapa aku harus membunuhnya…!?"
+\
+` Tidak ada jawaban atas jeritanku.@
+` Lagi pula, alasannya jelas.@
+br
+` Sejak saat aku melihatnya, hanya satu hal yang bisa kupikirkan.@
+`"Aku[line=6]"@
+br
+`        Ya, aku[line=4]
+\
+br
+br
+br
+br
+br
+br
+br
+br
+`             Tohno Shiki     ingin  membunuh gadis itu.
+\
+` Itu yang ingin kulakukan waktu itu.@
+` Cuma itu, hanya saja semuanya begitu keruh di dalam kepalaku, aku tidak merumuskannya.
+\
+`"Sa[line=5]lah!"@
+br
+` Aku ingin muntah.@
+br
+`"Uh, ukh, uh."@
+br
+` Isi lambungku naik.@
+br
+`"Ah, aaah, ah!"@
+br
+` Warna merah tua itu meresap ke dalam bola mataku.@
+br
+`"Aaaaaaaaah[line=4]!"
+\
+` Aku berlari keluar.@
+br
+` Sedikit pun tidak terpikir olehku bagaimana aku akan terlihat, atau untuk menyembunyikan mayatnya.@
+br
+` Aku cuma ingin kabur dari sini.@
+` Setengah gila, aku lari dari apartemen asing itu[line=2]
+\
+bg #000000,crossfade,1500
+monocro off
+playstop
+bg "bg/bg_28a",crossfade,1500
+`"Guuh[line=3]hoek!"@
+` Asam lambungku naik ke tenggorokan.@
+` Kumuntahkan semuanya.@
+` Makananku, cairan lambungku, semuanya, sambil menangis.
+\
+` *hosh*, *hosh*, *hosh*, *hosh*…!@
+br
+` Tidak ada lagi yang tersisa di lambungku.@
+` Tapi tubuhku terus memaksaku muntah, seakan mencoba membatalkan apa yang terjadi dan mengembalikanku ke kehidupanku yang biasa.@
+br
+` …… *hosh*… *hosh*… *hosh*… *hosh*…@
+br
+` Sakit.@
+` Sakit, seperti isi perutku terbakar.@
+` Air mataku tidak mau berhenti, dan tubuhku ambruk ke lantai seperti seonggok sampah.
+\
+`"Ah, guh[line=4]gu, guguh, guh!"@
+br
+` Aku terus menangis.@
+br
+` …… Aku membunuh orang.@
+` Aku membunuhnya tanpa alasan, tanpa ampun.@ Seperti mematahkan boneka.
+\
+br
+` [line=3]Sebenarnya apa semua itu?@
+br
+` Kenapa aku merasa begitu,
+` Kenapa aku membunuhnya,
+` Sekarang pun, aku tidak bisa menemukan alasannya.@
+br
+`"[line=4]Itu bohong."@
+br
+` Tidak[line=3]terlalu aneh untuk jadi kenyataan.@
+` Kejadian barusan itu mungkin tidak nyata.@ Jadi ini cuma salah satu mimpi yang kulihat saat pingsan[line=3]
+\
+`"[line=4]Itu bohong."@
+br
+` Lagi pula, mana mungkin orang bisa mencincang orang lain seperti itu cuma dengan pisau?@
+` Aku pernah membacanya di buku.@
+` Butuh kerja berat seharian penuh untuk memotong-motong orang, sekalipun pakai gergaji.@
+` Makanya tidak mungkin aku bisa melakukan hal seperti itu cuma dengan pisau.@
+` "Garis-garis" ini sejak awal tidak pernah ada.@ Semuanya cuma delusi yang menjeratku[line=4]
+\
+`"[line=4]Itu bohong."@
+br
+bg #9c0120,crossfade,400
+bg "bg/bg_28a",crossfade,400
+br
+`"Guh[line=3]ffpt."@
+br
+` Cairan lambung menetes dari bibirku.@
+` Keluar dari mulutku, menetes menuruni rahang.@
+` Bercampur dengan cairan itu ada sesuatu yang merah.@
+` Tenggorokanku mungkin berdarah karena lambungku terus mencoba muntah padahal sudah tidak ada apa-apa lagi di dalamnya.@
+br
+`"O…… u[line=4]"@
+br
+` Sakit.@
+` Makanya ini…
+` Ini bukan mimpi, dan aku cuma membohongi diri sendiri.
+\
+br
+` Ya, sebenarnya, aku paham semuanya.@
+br
+` I lusted after her.@ Just looking at her aroused me.@
+` When I cut her apart, it was so thrilling I almost ejaculated.
+\
+` Mata ini juga.@
+` Kalau aku tahu "garis-garis" ini bisa memotong benda seperti merobek kertas…
+` Seharusnya aku paham bahwa manusia pun bisa dicincang dengan mudah, seperti yang baru saja kulakukan padanya.@
+` Selama ini aku hidup normal tanpa sedikit pun memikirkan hal semacam itu.@
+` [line=3]Kalau aku benar-benar orang berbahaya yang bisa dengan mudah membunuh apa saja…
+br
+` Seharusnya kubutakan saja mata ini, atau hidup tanpa bertemu siapa pun.
+\
+`"…… Maafkan aku, Sensei."@
+` [line=3]Aku benar-benar minta maaf.@
+br
+` Janji sesederhana itu pun,
+br
+` apa aku sanggup menepati[line=4]
+\
+`"[line=6]"@
+` Tapi aku tidak peduli pada diriku sendiri.@
+` Aku membunuh orang itu.@
+` Hidup orang itu sampai sekarang.@
+` Orang-orang di sekitarnya,
+` masa depan yang diimpikannya,
+` segalanya[line=3]dihancurkan oleh orang asing.@
+br
+` Sekalipun aku menyesal, aku tidak bisa dimaafkan.@
+` Sekalipun aku minta maaf, aku tidak bisa dimaafkan.@
+br
+`"Apa aku[line=4]sudah gila?"
+\
+` Aku tidak tahu.@
+` Dorongan itu sudah tidak berbekas sama sekali.@
+` Tapi kalau[line=3]dorongan itu datang lagi, apa yang akan terjadi padaku?@
+` Pikiran untuk menahan diri tidak pernah terlintas.@
+` Aku bahkan tidak mempertimbangkan untuk mencoba menghentikan diriku.@
+`"Bunuh gadis ini."@
+` Kalau itu terasa seperti hal yang wajar dilakukan, dan aku melaksanakannya, maka tidak ada yang bisa kuperbuat.
+\
+` Berarti jawabannya sederhana.@
+` Aku pasti sudah gila.@
+br
+` [line=4]Mungkin aku sudah gila sejak delapan tahun lalu, saat secara ajaib aku hidup kembali dari kecelakaan maut.
+\
+bg #000000,crossfade,800
+!w2000
+bg "bg/bg_28b",crossfade,800
+br
+br
+br
+br
+br
+br
+` [line=7]Aku… kedinginan.@
+` Matahari sudah terbenam tanpa kusadari.
+\
+br
+` [line=7]Sekarang jam berapa?@
+` Aku tidak tahu.@
+` Gendang telingaku dipenuhi bising, seperti TV yang tak dapat siaran.
+\
+br
+br
+br
+br
+` Kresek.@  Kresek.@  Kresek.
+\
+` Bunyinya tidak berhenti.@ Dingin sekali.@
+br
+` Kalau aku terus[line=4]duduk di bangku ini begini, kurasa aku akan mati.
+\
+br
+br
+br
+br
+br
+br
+br
+br
+` Kresek, kresek, kresek
+\
+` Aku tidak merasakan apa-apa.@
+` Aku tidak peduli dengan bising yang berulang itu atau dingin yang membekukan.
+\
+` Tubuhku menggigil.@
+` Mungkin karena dingin, atau gelisah, atau takut, atau menyesal.@
+` Aku tidak bisa membedakannya.@
+` Aku membunuh orang, dan aku tidak bisa menjelaskan kenapa kulakukan itu tanpa alasan.@
+br
+` [line=3]Lucu sekali.@
+` Tidak ada alasannya, jadi tidak mungkin bisa kujelaskan.
+\
+` Aku membunuhnya cuma karena ingin membunuhnya.@
+` Alasan seperti itu adalah kegilaan.@
+` …… Iya, akan gampang sekali kalau aku memang gila.@
+` Tapi hatiku masih waras.@
+` Justru karena masih waraslah aku bisa merasakan mati rasa ini.
+\
+br
+br
+br
+br
+br
+br
+br
+br
+br
+br
+br
+` Kresekkresekkresek.
+\
+` Pisau itu masih di tanganku.@
+` Menyelesaikan ini dengan bunuh diri, itu cukup gampang.@
+` Tapi aku tidak sanggup.@
+` Aku masih waras, jadi aku tidak sanggup.@
+` Hatiku takut mati,
+` Dan di lubuk hati, aku tahu bahwa melakukan itu tidak akan menyelesaikan ini[line=3]atau menebusnya.@
+br
+` Bising itu berlanjut.@
+` Suhu tubuhku terus merosot.
+\
+br
+br
+br
+br
+br
+` [line=3]Aku tidak sanggup bunuh diri.@
+` Tapi kalau kubiarkan begini, aku akan lenyap.@
+br
+` …… Mungkin itu yang terbaik.@
+` Sekalipun pembunuh sepertiku bertahan hidup…
+\
+bg #000000,crossfade,1500
+!w1000
+br
+br
+br
+` Kalau aku
+\
+!w2000
+br
+br
+br
+br
+br
+` cepat saja
+\
+!w2000
+br
+br
+br
+br
+br
+br
+br
+` mati
+\
+!w2000
+br
+br
+br
+br
+br
+br
+br
+br
+` seperti ini…
+\
+!w2000
+`"Tohno… kun?"@
+` Tiba-tiba, namaku dipanggil.
+\
+`"[line=9]"@
+` Kuangkat kepalaku.@
+` Ada Senpai[line=4]rasanya sudah puluhan tahun sejak terakhir aku melihatnya.
+\
+bg "bg/bg_28b",crossfade,1500
+play "*1"
+ld c,"tachi/cel_t13",crossfade,800
+`"Sedang apa kamu duduk di luar sini hujan-hujanan?"@
+`"…… Hu… jan."@
+` …… Ah, begitu.@
+` Bising kresek sejak tadi itu suara hujan.@
+br
+` Pantas saja dingin.@
+` Sekarang aku sadar tubuhku basah kuyup dan membeku.@
+br
+`"Aduh, kamu bahkan tidak bawa payung.@ Kamu bisa masuk angin kalau begitu, Tohno-kun."
+\
+` …… Suara Senpai terasa begitu menyakitkan.@
+` Baru beberapa jam lalu terakhir aku mendengarnya, tapi sekarang[line=3]terdengar begitu jauh.
+\
+`"Tohno-kun?@ Kamu bisa mendengarku…?"@
+`"Nn[line=3]ah, iya.@ Masuk angin juga tidak buruk-buruk amat."@
+` Aku cuma menjawab tanpa berpikir.@
+`"Tidak boleh begitu!@ Kena hujan begini, kamu bisa kena lebih dari sekadar masuk angin, sekalipun ini bulan Oktober[line=3]"@
+` Kalimatnya terputus begitu ia menyentuhku.
+\
+`"Sudah berapa lama kamu begini, Tohno-kun…!?@ Badanmu dingin sekali!"@
+cl a,crossfade,400
+` Senpai menarik lenganku dan memaksaku berdiri dari bangku.
+\
+`"Kupinjami payungku, jadi cepatlah pulang, dan lakukan sesuatu untuk badanmu.@ Ini benar-benar bisa jadi soal hidup dan mati kalau kamu tidak segera menghangatkan diri."@
+`"…… Ah, iya.@ Tapi aku tidak bisa pulang.@ Aku tidak bisa pergi ke mana pun lagi."@
+br
+` …… Aku tidak bisa pulang setelah berbuat seperti itu.@
+br
+` Kurasa tidak ada lagi tempat tersisa untukku beristirahat.
+\
+ld c,"tachi/cel_t13",crossfade,400
+`"[line=7]"@
+` Senpai menatapku.@
+`"[line=3]Begitu.@ Kalau begitu, ayo ke kamarku.@ Lebih dekat daripada rumahmu, jadi pas sekali."@
+` Senpai menarik lenganku.@
+cl a,crossfade,800
+`"…………"@
+` Aku tidak bisa melepaskan diri darinya.@
+` Aku tidak bisa memikirkan apa pun saat ini, dan[line=3]kehangatan Senpai adalah satu-satunya hal yang pasti di dunia tempat segalanya terasa mati rasa.
+\
+bg #000000,crossfade,1500
+bg "bg/bg_16a",crossfade,1500
+bg #000000,crossfade,1500
+bg "bg/bg_18c",crossfade,1500
+` …… Kamar Senpai adalah apartemen satu kamar biasa di gedung dua lantai.@
+` Cuma satu kamar kecil dan sempit seluas enam tatami dan satu dapur.@
+` Seperti yang bisa diduga dari Senpai, kamarnya rapi.@ Fakta sepele itu sedikit melemaskan sarafku yang kebas.
+\
+ld c,"tachi/cel_t07a",crossfade,400
+`"Ini, lap badanmu pakai ini."@
+` Ia menyodorkan handuk mandi.@
+`"Maaf, aku tidak punya baju yang muat untukmu.@ Tolong tahan dulu sebentar.@ Aku akan segera menyiapkan minuman hangat untukmu."@
+cl a,crossfade,400
+br
+` …… Senpai menghilang ke dapur.@
+` Aku ditinggal sendirian di kamar yang rapi itu.
+\
+`"[line=7]"@
+` Tak pernah kubayangkan akan masuk ke kamar perempuan seperti ini.@
+` Kamar perempuan.@
+` …… Kamar seorang perempuan.@
+` Kamar perempuan yang kuterobos, tempat aku membunuh seorang gadis.@
+`"[line=7]!"@
+` Aku ingin muntah.@
+` Sedang[line=3]apa aku di sini?@
+` Di tempat seperti ini.@
+` Aku sama sekali tidak berhak menerima keramahan Senpai di sini.
+\
+ld c,"tachi/cel_t01a",crossfade,400
+`"Maaf menunggu.@ Ini dia[line=3], Tohno-kun!"@
+ld c,"tachi/cel_t08",crossfade,400
+`"Kamu harus mengelap badanmu, cepat!"@
+` Senpai mengomeliku sambil mulai menggosok kepalaku dengan handuk.@
+ld c,"tachi/cel_t10a",crossfade,400
+`"Tuh, kemejamu juga basah semua.@ Kamu harus melepasnya.@ Kamu bisa kena radang paru-paru kalau begini!"@
+` Senpai, dengan wajah galak, membuka kancing kemejaku.
+\
+` Tiba-tiba, jarinya berhenti.@
+ld c,"tachi/cel_t08",crossfade,400
+`"…… Um… eh."@
+` Senpai memandangi dadaku lama sekali.@
+`"…… Ini bekas luka yang sudah sembuh, kan?"@
+` …… Ah, ia pasti kaget melihat luka lama di dadaku.@
+` Bekas seperti luka bakar itu tepat di tengah dadaku.@ Ia mungkin terkejut melihatnya karena tidak tahu.@
+`"…… Iya.@ Tidak apa-apa.@ Sudah delapan tahun."@
+ld c,"tachi/cel_t03",crossfade,400
+`"Begitu.@ …… Syukurlah.@ Kalau luka ini penyebab kamu bertingkah aneh, aku harus segera membawamu ke rumah sakit."@
+` Senpai tersenyum samar dan lembut.@
+` …… Nyeri.@
+` Saat melihat wajahnya yang tersenyum, dadaku sakit.
+\
+`"…… Tidak apa-apa.@ Aku bisa sendiri, jadi tinggalkan aku."@
+`"Oke.@ Kalau begitu, akan kubawakan teh.@ Oh, kalau kamu melepas kemejamu, pakai seprai di situ untuk menghangatkan diri."@
+cl a,crossfade,400
+`"…………"@
+` Kulap celanaku dengan handuk mandi.@
+` Tapi tetap saja, celanaku masih basah.@ Sepraipun akan basah kuyup kalau kupakai menyelimuti diri.@
+` Kulepas kemejaku, dan kubalut bagian atas tubuhku dengan handuk.
+\
+ld c,"tachi/cel_t01a",crossfade,400
+`"Ah, sudah selesai mengelap badan?@ Kalau begitu, ayo minum teh."@
+` Senpai duduk sambil membawa perangkat teh.@
+ld c,"tachi/cel_t03",crossfade,400
+`"Duduklah juga, Tohno-kun.@ Aku tidak bisa tenang kalau kamu berdiri."@
+`"…………"@
+` Aku menuruti kata-katanya dan duduk.@
+` Senpai menuang teh Inggris dan menyodorkannya kepadaku.@
+cl a,crossfade,400
+`"[line=8]"@
+`"…………"@
+` Kami berdua tidak berkata apa-apa.@
+` Senpai meminum teh Inggrisnya seakan tidak menyadari keberadaanku.@
+` Mengikuti contoh Senpai, aku ikut minum.
+\
+br
+` [line=4]Panas.@
+br
+` Begitu panas sampai lidahku sakit.@ Kehangatan itu memberiku denyut.@
+` Rasanya jantung, otak, dan semua organku yang berhenti mulai bergerak sedikit lagi.
+\
+` Senpai tidak berkata apa-apa.@
+` Tak lama kemudian cangkir teh itu kosong.@
+` Dengan sewajarnya Senpai mengisinya lagi.
+\
+`"……… Ah."@
+` Aku merasa harus mengatakan sesuatu.@
+ld c,"tachi/cel_t12",crossfade,400
+`"Tohno-kun."@
+`"[line=6]!"@
+` Aku tersentak kaget.@
+`"Aku keluar sebentar.@ Bisa kutitip jaga rumah?"@
+`"Ah… i-iya.@ Boleh."@
+ld c,"tachi/cel_t04",crossfade,400
+`"Baiklah, kalau begitu kuserahkan padamu.@ Aku akan segera kembali, jadi jangan macam-macam."@
+cl a,lshutter,400
+` Aku bertanya-tanya seberapa serius ia.@ Sambil tersenyum saat bicara, Senpai pergi.
+\
+` [line=5].@
+` Aku sendirian lagi.@
+` Sesuatu yang hangat yang tadi kurasakan cepat mendingin.
+\
+` …… Senpai tidak menanyaiku apa-apa.@
+` Ia membawa orang sepertiku ke kamarnya dan merawatku seakan itu hal yang sewajarnya.@
+` …… Meski aku tidak menyadarinya.@
+` Kehangatan teh, kerapian kamar.@
+` Yang berkali-kali lipat lebih menenteramkan daripada semua itu,
+` adalah adanya seseorang di sisiku.
+\
+`"Kuh……!"@
+` Dadaku sakit.@
+` Tadi, aku lebih memilih sendirian, tidak merasakan apa-apa.@
+` Tapi sekarang, aku jadi gelisah cuma karena ia tidak ada.@
+` Aku ingin berteriak seperti orang gila.@
+br
+` …… Sombong sekali.@
+` Bagaimanapun, aku ini pembunuh.@
+` Aku tidak berhak atas kebaikan Senpai.@
+` Tapi dengan egois aku ingin Senpai cepat, cepat pulang[line=5]
+\
+!w5000
+ld c,"tachi/cel_t01a",lshutter,400
+`"Aku pulang, Tohno-kun.@ Terima kasih sudah menjaga rumah."@
+`"[line=3]Sen… pai."@
+` Sepertinya Senpai membeli macam-macam.@
+` Beberapa kantong plastik menggantung di tangannya.
+\
+`"Coba lihat… pakai ini dulu.@ Murah, tapi lebih baik daripada baju basah.@ Oh ya, bak mandinya mestinya sudah siap.@ Kamu akan merasa lebih enak setelah berendam sebentar."@
+cl a,crossfade,400
+`"……… Eh?"@
+` Senpai menyiapkan semuanya dengan rapi.@
+` Baju gantiku, air mandi…
+` …… Orang ini.@
+` Padahal tidak perlu berbuat begitu, untuk orang sepertiku.
+\
+`"…… Tidak usah, Senpai.@ Aku mau pulang.@ Aku tidak bisa merepotkanmu lebih jauh."@
+ld c,"tachi/cel_t12",crossfade,400
+`"Kamu bicara apa, Tohno-kun?@ Kamu bilang tidak bisa pulang, kan?@ Aku sudah membeli makanan untuk dua orang, jadi tolong bertanggung jawab!"@
+`"Bertanggung jawab[line=3]?@ Senpai?@"
+`"Tolong hangatkan badan, makan malam, dan tenangkan diri sebelum pulang.@ Kalau kamu pulang begitu saja dengan wajah seperti itu, aku akan cemas sekali sampai tidak bisa tidur."@
+`"[line=8]"
+\
+` Dadaku sakit.@
+` Bahagia.@ Aku begitu bahagia sampai hampir menangis, tapi di sisi lain, aku takut akan kebaikannya.
+\
+`"…… Kenapa?"@
+ld c,"tachi/cel_t03",crossfade,400
+`"Iya?@ Ada apa, Tohno-kun?"@
+`"…… Kenapa Senpai berbuat sejauh ini?@ Aku[line=3]tidak berhak diperlakukan baik olehmu."@
+` [line=3]Aku membunuh orang.@
+br
+` Aku tidak bisa dirawat orang.@
+br
+`"…… Aku ini payah.@ Aku membuat kesalahan yang sangat besar tadi, dan aku kabur tanpa bertanggung jawab.@ Aku bahkan sempat berpikir untuk mati saja[line=3]"
+\
+br
+br
+br
+br
+br
+br
+` [line=3]Aku mencoba bergantung pada Senpai.@
+` Dosa itu.@
+` Nyawa yang kurenggut dengan tanganku sendiri.
+\
+` Aku mencoba menjadikannya sesuatu yang tidak pernah terjadi di dalam pikiranku.@
+`"…… Kesalahan yang kubuat tidak bisa dimaafkan… tidak, menurutku tidak sepantasnya dimaafkan.@ Itu sebabnya aku payah.@ Aku tidak berhak diperlakukan dengan baik olehmu di sini, Senpai."@
+ld c,"tachi/cel_t12",crossfade,400
+` Senpai menghela napas.@
+`"…… Sepertinya kamu sudah yakin bahwa kamu orang jahat, ya, Tohno-kun," jawabnya lugas.@
+` Senpai menangkap kebenaran yang terpendam jauh di dalam diriku.
+\
+ld c,"tachi/cel_t01a",crossfade,400
+`"Tapi itu cuma menunjukkan bahwa kamu tidak yakin dengan perbuatanmu sendiri.@
+` Kamu tahu sudah berbuat salah, tapi kamu tidak paham apakah itu baik atau buruk.@ Itu sebabnya kamu tidak punya pilihan selain menyudutkan diri sampai semuanya jadi jelas bagimu."@
+`"[line=4]Tidak, itu[line=4]"@
+cl a,crossfade,400
+\
+` …… Aku tidak tahu.@
+` Tapi iya, aku menerima kenyataan bahwa aku melakukannya, tapi aku masih tidak paham kenapa.@
+` Aku membunuh orang, dan itu membuatku orang jahat.@
+` Mungkin aku cuma memaksa diri memerankan penjahat sambil mencoba memastikan di mana letak dosaku[line=3]
+\
+ld c,"tachi/cel_t12",crossfade,400
+`"Aku tidak tahu apa kesalahanmu, dan terus terang, aku tidak peduli.@
+` Kamu bilang tidak berhak atas kebaikan, tapi itu cuma sudut pandangmu.@
+` Aku tidak berbuat baik padamu demi kamu, jadi jangan dipikirkan."
+\
+ld c,"tachi/cel_t08",crossfade,400
+`"…… Yah, maksudku, aku melakukan ini karena aku ingin.@
+` Tidak ada hubungannya dengan keadaanmu.@ Mungkin ini mengganggumu, tapi anggap saja kamu tertangkap senpai yang jahil, lalu menyerahlah."@
+ld c,"tachi/cel_t04",crossfade,800
+` Sambil berkata begitu, Senpai tersenyum.@
+` Senyum samar yang lembut dan melindungi itu.
+\
+bg #000000,crossfade,1500
+playstop
+bg "bg/bg_18b",crossfade,1500
+play "*9"
+br
+` Kudengar suara hujan.@
+br
+` …… Pada akhirnya, aku tetap tidak bisa menepis kebaikan Senpai.@
+` Ia membiarkanku memakai kamar mandinya dan menyiapkan piama untukku.@
+` Ia menjamuku makan malam, dan meminjamiku tempat tidur karena di luar hujan, dan aku akan segera tidur begini.
+\
+`"[line=7]"@
+` Tenggorokanku terasa tersumbat.@
+` Senpai merawatku sebegitu rupa sampai indraku terasa kebas.@
+` Selama makan malam, ia bicara dengan ceria seperti biasanya.@
+` Ia mengangkat semua topik yang biasa, soal sekolah, soal banyaknya toko di kawasan bisnis, dan sebagainya.
+\
+` …… Dan meskipun aku tak bisa memberinya satu pun jawaban yang layak, setiap kali menanggapi, aku merasa sedikit demi sedikit diriku kembali.@
+` Sekarang, aku tidur di tempat tidur Senpai, dan tidak bisa berhenti memikirkan Senpai, yang tidur di lantai.
+\
+br
+br
+` [line=3]Sungguh perkembangan yang tak terduga.@
+` Aku membunuh orang baru beberapa jam lalu, dan sekarang aku berdebar-debar seperti murid biasa.@
+` Indraku benar-benar sudah kebas.@
+` Kukira aku takkan pernah bisa dilimpahi kebahagiaan seperti ini lagi.
+\
+`"…………"@
+` Aku tidak bisa tidur, jadi aku cuma memandang sekeliling.@
+` Aku tidak tahu harus berbuat apa selanjutnya.@
+br
+` Kudengar suara hujan deras di luar.@
+br
+`"Besok kamu bakal terlambat kalau tidak segera tidur, Tohno-kun."@
+`"[line=3]Senpai belum tidur?"@
+`"Ya, aku tidak bisa tidur sebelum kamu tidur.@ Bagaimanapun, aku ini anak perempuan."
+\
+`"…… Maaf.@ Kalau begitu aku tidur di dapur saja."@
+`"Aduh, harus berapa kali kubilang?@ Kamu masuk angin, jadi tidak boleh tidur di tempat seperti dapur.@ Sudah, tidak apa-apa, cepat lupakan saja pikiran tidak enakmu supaya kamu bisa tidur."@
+`"[line=5]Pikiran tidak enak."@
+` …… Itu mustahil.@
+` Itu bukan sesuatu yang bisa kulupakan[line=3]itu sesuatu yang tidak sepantasnya kulupakan.@
+` Apa pun alasannya, aku membunuh orang.@
+` Melupakan orang yang kubunuh adalah dosa yang dalamnya tak terbayangkan.
+\
+`"…… Tidak.@ Aku tidak bisa menutupi dosaku begitu saja, Senpai.@ Aku tidak bisa melupakannya, dan tidak akan mencoba.@
+` …… Tapi terima kasih.@ Kamu benar-benar menolongku dengan banyak hal hari ini.@ Aku mungkin sungguh sudah mati kalau tetap begitu."@
+` Itu sama saja dengan lari.@
+` Kalau aku sungguh menganggap sudah berbuat salah, aku tidak sepantasnya menyangkalnya.
+\
+`"Dosa, katamu?@ Sepertinya kesalahanmu sesuatu yang tidak terbayangkan olehku."@
+` Senpai bicara dengan suara ceria, seakan sedang bercanda.
+\
+`"Tapi tidak ada manusia yang tidak berbuat dosa.@
+` Dunia ini bukan terbagi menjadi pendosa dan orang tak bersalah.@
+` Selama kamu hidup, kamu akan berbuat salah.@
+` …… Menyedihkan, tapi tidak bisa dihindari.@ Hidup itu berarti terkikis.@
+` Kita cuma makhluk yang memengaruhi hal lain sementara diri kita sendiri memudar."
+\
+`"…… Apa?@ Berarti menurutmu kita tidak bisa diselamatkan?@ Aku tidak suka cerita soal semua orang pasti berbuat salah."@
+`"…… Ya, kurasa kita tidak bisa diselamatkan kalau memang begitu.@
+` Tapi kamu bisa menebus dosamu.@ Yang ada hanyalah orang yang bisa dan tidak bisa menebus dosanya.@
+` Menurutku yang tidak bisa diselamatkan adalah mereka yang tidak bisa menebus dosanya."@
+br
+` …… Entah kenapa, suara Senpai terdengar sangat sedih.
+\
+`"Tapi kamu bisa menebus dosamu, Tohno-kun.@ Aku tidak tahu kesalahan macam apa yang kamu buat, tapi kamu tipe orang yang bisa menebus dosanya.@
+` Kalau kamu terlalu cemas sampai tidak bisa tidur, pikirkan saja bagaimana kamu ingin menjalani hidup dan menebus dosamu mulai sekarang.@
+` Itu hal yang sangat sulit dirumuskan, jadi otakmu pasti kelelahan, dan kamu akan langsung tertidur."@
+` Aku tidak tahu seberapa serius ia, karena sepertinya ia menyelipkan lelucon.
+\
+`"…… Aku bisa menebus dosaku, ya?@ Tapi Senpai, kesalahanku jelas tidak bisa ditebus.@ Itu bisa kukatakan dengan pasti."@
+`"Ahaha, benar.@ Apa pun bentuknya, dosa tidak bisa ditebus.@
+` Kalau kamu melukai seseorang, dosanya tidak hilang sekalipun kamu menyembuhkan lukanya, kan?@
+` Sekeras apa pun kamu berusaha, kamu tidak bisa menghapus kesalahan yang sudah dibuat.
+\
+` Menurutku menebus itu bukan soal hasil, melainkan soal proses.@
+` Itu maksudku soal orang yang menebus dan yang tidak.@ Itu sebabnya kamu tipe orang yang bisa menebus dosamu."
+\
+`"…… Aku tidak paham.@ Aku orang yang buruk sekali.@ Aku bukan orang hebat seperti yang kamu kira."@
+`"Aku bisa melihatnya dengan mudah.@ Tadi aku benar-benar tersentuh.@ Kamu punya luka mengerikan di dada, kan?"@
+`"Eh…?@ Iya, lalu kenapa?"@
+`"Kamu pasti pernah mengalami kecelakaan serius sampai punya bekas luka begitu… bekas luka cenderung membengkokkan jiwa.@ Luka sebesar itu yang tidak hilang agak di luar kebiasaan."
+\
+`"Tapi kamu orang yang sangat wajar.@ Siapa pun yang punya luka semacam itu dan bisa menjalani hidup normal boleh bangga dengan kekuatannya.@ Masa kecilmu pasti sangat baik."@
+` Puas, Senpai menutup renungannya dan terdiam.@
+` Aku bisa mendengar napasnya yang teratur kalau menajamkan telinga.@
+`"…… Senpai sudah tidur?"@
+` Tidak ada jawaban.@
+` Yang terdengar hanya suara hujan dari luar.
+\
+`"…… Menebus dosaku, ya?"@
+` Hukuman yang setimpal dengan dosa yang kuperbuat.@
+` Kurasa besok mayat gadis yang kubunuh akan ditemukan, dan akan ada berita pembunuhan berantai baru.@
+` Tak terhitung banyaknya hal yang akan hilang dariku kalau itu terjadi.@
+` Akiha pasti akan kena masalah, dan aku takkan pernah bisa mengobrol dengan Senpai seperti ini lagi.@
+`"…………"
+\
+` Tapi kalau itu bisa menebus dosaku, aku tidak punya pilihan selain menerimanya.@
+` Kalau aku bisa menebus dosaku dengan itu[line=3]mungkin masih ada keselamatan di suatu tempat.@
+`"Haa[line=4]aahhhh."@
+` Aku merasa agak mengantuk.@
+` Aku tidak tahu soal besok.@
+` Aku tidak tahu, tapi kalau aku bisa dimaafkan…
+` Sampai saat dosaku terungkap, sampai saat aku dihadapkan pada dosaku…
+` Aku berharap bisa terus menjalani hidup seperti ini.
+\
+playstop
+bg #000000,crossfade,1500
+!w1000
+` …… Bruk.@
+` …… Srrr.@
+br
+`"…… Nn."@
+br
+` …… Ada bunyi dari dekat sini.@
+` Aku sama sekali tidak ingin bangun, tapi dengan malas kubuka mata sebagai reaksi atas bunyi itu.
+\
+bg "event/cel_e03a",crossfade,1500
+` [line=5]Senpai sedang berganti pakaian.@
+br
+` Masih tengah malam.@ Tidak ada cahaya masuk dari jendela.@
+` Mungkin hujannya sudah berhenti; sekarang sunyi sekali.@
+br
+` Senpai sedang melepas pakaiannya.
+\
+`"………"@
+` Sayang sekali.@
+` If I wasn't in such a deep state of regret over the murder I've committed, or half-asleep, I would be able to fully appreciate how sexy Senpai looks.@ Right now, though, my head doesn't seem to function properly.
+\
+` Mata Senpai kelihatan tak bernyawa.@
+` Lebih penting lagi, ada yang aneh.@
+br
+` [line=4]Apa[line=4]itu?@
+bg "event/cel_e03b",crossfade,400
+br
+`"…………"@
+` Ada memar aneh di lengannya.@
+` …… Bukan, itu bukan memar, lebih mirip tato.
+\
+br
+br
+br
+br
+br
+br
+br
+` …… Ada… yang… tidak beres… dengan ini.
+\
+bg #9c0120,crossfade,400
+bg "event/cel_e03b",crossfade,400
+`"………"@
+br
+` Aku mengantuk lagi.@
+` Kurasa… banyak benda berserakan di sekitar kaki Senpai.@
+br
+` Tapi cuma itu.@
+` Aku tertidur lelap.
+\
+bg #000000,crossfade,1500
+!w3000

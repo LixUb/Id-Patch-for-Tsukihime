@@ -1,0 +1,81 @@
+monocro off
+wavestop
+bg "bg/bg_31a",notrans,0
+play "*9"
+`"Aku[line=3]"@
+br
+` …… Entah kenapa, aku tidak bisa menolak.@
+` Bagaimanapun, aku memang membunuhnya.@
+` Salahkulah ia lemah dan harus meminta bantuan orang lain.@
+br
+` [line=3]Itu tanggung jawabku.@
+` Lagi pula, meskipun baru sebentar mengenalnya, ia tidak kelihatan seperti orang jahat.
+\
+ld c,"tachi/ark_t01b",crossfade,400
+`"Jadi bagaimana?@ Apa manusia sepertimu tidak bisa bekerja sama dengan vampir sepertiku?"@
+`"[line=3]Yah, itu jawaban yang sudah jelas, tapi…"@
+ld c,"tachi/ark_t17",crossfade,400
+`"[line=4]"@
+` Argh, jangan lihat aku dengan mata itu!@
+` …… Kenapa, ya?@ Itu membuatku diliputi rasa bersalah dan tidak sanggup menolak.@
+`"Tapi karena aku sudah terlanjur terjerat urusan ini, aku tidak akan bisa tidur nyenyak kalau lepas tangan begitu saja."@
+br
+` [line=3]Sialan, aku tahu aku bakal menyesali ini.
+\
+`"…… Jadi, iya.@ Kurasa mungkin aku bisa.@ Musuhnya si pembunuh berantai itu, kan?@
+` Sebagai warga kota ini, mungkin aku bakal kena semacam hukuman dari langit kalau menolak membantumu."@
+ld c,"tachi/ark_t01b",crossfade,400
+`"Eh[line=2]?@ Maksudmu[line=3]"@
+`"Aku tidak mau jadi tamengmu, tapi kalau cuma jadi penjagamu, akan kulakukan."@
+` Aku muak pada kebodohanku begitu kata-kata itu keluar dari mulutku.@
+br
+` Aku muak, tapi[line=4]
+\
+ld c,"tachi/ark_t12",crossfade,400
+`"[line=6]"@
+` Ada sesuatu pada raut wajahnya yang sangat terkejut itu yang[line=4]@
+br
+`"Wah!@ Kamu serius!?@ Aku ini benar-benar vampir, lho!"@
+`"…… Hei, dengar.@ Kenapa baru sekarang kamu bilang begitu, setelah mengancamku habis-habisan?"
+\
+ld c,"tachi/ark_t14",crossfade,400
+`"Ah… Hm.@ Benar juga, tapi[line=3]"@
+ld c,"tachi/ark_t08",crossfade,400
+`"[line=3]Yah, terserahlah!@ Kalau kamu mau bekerja sama denganku, aku harus bersyukur!"@
+` …… Dengan raut sangat gembira, ia mendekatiku yang terduduk bersandar di tembok.
+\
+ld c,"tachi/ark_t09",crossfade,800
+`"Kontrak kita terjalin."@
+` Ia mengulurkan tangannya kepadaku.@
+ld c,"tachi/ark_t01a",crossfade,400
+`"Kurasa akhirnya aku bisa memperkenalkan diri.@
+` Aku Arcueid[line=3]hmm… nama belakangku panjang sekali, jadi untuk sekarang Arcueid saja.@ Aku vampir jenis True Ancestor.@ Kalau kamu?"@
+cl c,crossfade,400
+br
+` Aku menghela napas berat mendengar perkenalannya yang tiada duanya.@
+` …… Itu helaan napas pasrah, bukti bahwa aku sudah memutuskan menerima situasi tak masuk akal ini.
+\
+`"Aku Tohno Shiki.@ Sayangnya, aku cuma pelajar biasa.@ …… Sudah kubilang tadi, tapi aku benar-benar tidak akan banyak berguna."@
+br
+` Sambil menggenggam tangannya[line=3]tangan Arcueid, aku berdiri.@
+br
+` Ia memandangiku lama sekali, lalu mengulurkan tangannya lagi.
+\
+ld c,"tachi/ark_t09",crossfade,400
+`"Senang berkenalan denganmu, Shiki.@
+` Kamu harus bertanggung jawab karena sudah membunuhku."@
+` Arcueid menyeringai sambil mengulurkan tangan kirinya.@
+cl c,crossfade,400
+\
+` *hah*@
+br
+` …… Ada bermacam-macam tanggung jawab di dunia ini, tapi mungkin ini yang pertama dan terakhir kalinya orang bertanggung jawab dengan menolong orang yang dibunuhnya.@
+br
+`"…… Sialan… ini benar-benar kacau."@
+` Tapi tidak ada lagi yang bisa kulakukan.@
+br
+` Dengan enggan kuulurkan tangan kiriku dan menjabat tangan wanita berbaju putih yang mengaku vampir itu.
+\
+bg #000000,lcartain,1500
+!w1500
+playstop

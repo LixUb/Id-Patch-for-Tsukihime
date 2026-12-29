@@ -1,0 +1,39 @@
+monocro off
+play "*2"
+wavestop
+bg "bg/bg_34a",notrans,0
+`"Ah, Akiha.@ Kalau aku tidak salah ingat, kamu sekolah di Akademi Putri Asagami, kan?"@
+ld c,"tachi/aki_t01a",crossfade,400
+`"[line=3]Benar.@ Akademi Putri Asagami berjenjang dari SMP sampai universitas."@
+` Tatapan Akiha seakan bertanya, "Lalu kenapa?"
+\
+`"Yah, itu kan sekolah berasrama untuk nona-nona, ya?@ Aku heran kenapa kamu pergi-pulang ke sana dari rumah."@
+`"Tuan Asagami dan Ayah berteman, jadi beliau mengabulkan permintaanku.@ Ada ketentuan untuk bersekolah dari rumah dalam keadaan tertentu."@
+` Akiha memberi jawaban singkat.
+\
+`"Bukan, bukan itu yang kutanyakan.@ Kamu tinggal di asrama sampai si tua itu meninggal, kan?@ Kenapa baru sekarang kamu mulai pergi-pulang ke sana?"@
+`"Eh[line=4]"@
+ld c,"tachi/aki_t16a",crossfade,400
+` Ia menahan kata-katanya dan membuang muka.@
+cl c,crossfade,400
+\
+ld c,"tachi/his_t01",crossfade,400
+`"Shiki-sama, sejak dulu Akiha-sama menghabiskan separuh dari setiap minggu di sini.@ Bukan hal luar biasa bagi beliau untuk pergi ke Akademi dari mansion."@
+`"Ah, sungguh?@ Kedengarannya berat.@ Akademi Putri Asagami ada di prefektur sebelah, kan?@ Bukannya lebih enak bagimu menikmati kehidupan asrama daripada harus bolak-balik ke mansion?"
+\
+cl c,crossfade,400
+ld c,"tachi/aki_t01a",crossfade,400
+`"…… Ya, Nii-san mungkin benar.@ Tetapi itu yang Ayah inginkan, jadi aku menghabiskan separuh minggu di sini."@
+`"Hmm… tapi si tua sudah tidak ada, jadi kamu tidak perlu memaksakan diri, kan?@ Lagi pula kehidupan asrama kelihatannya seru."@
+ld c,"tachi/aki_t18a",crossfade,400
+`"Yah, aku tidak akan repot jika semudah itu.@ Tetapi jika aku meninggalkan Nii-san sendirian, tidak bisa ditebak apa yang mungkin menimpa Nii-san, bukan?@ Dengan kejadian seperti kemarin, untuk saat ini aku masih akan bersekolah dari mansion.@
+` [line=3]Satu hal lagi, Nii-san…"@
+ld c,"tachi/aki_t01a",crossfade,400
+` Ia menegakkan badan dan menatap lurus kepadaku.
+\
+`"…… Eh… iya?"@
+`"Tempat tinggal di Akademi Putri Asagami bukan asrama.@ Itu rumah pondokan.@ Tolong sebutkan dengan benar lain kali."@
+cl c,crossfade,400
+` …… Kata-kata Akiha berselubung duri.@
+` Sebenarnya, di hari pertama kepulanganku aku sudah berkali-kali tertusuk duri itu, tapi pagi ini ada nada merajuk di dalamnya.
+\

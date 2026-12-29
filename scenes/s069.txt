@@ -1,0 +1,201 @@
+phase "bg/bg_20a",r,ark,03a,3
+bg #ffffff,crossfade,400
+!w1000
+bg "bg/bg_40a",crossfade,800
+play "*2"
+` [line=3]Saat aku sadar, sudah pagi.@
+` Mungkin hujannya sudah berhenti; tidak terdengar lagi.@
+` Sepertinya di luar mendung, dan sinar matahari yang masuk lewat jendela redup.@
+br
+`"Ha[line=4]ah."@
+br
+` Sambil menarik napas dalam, aku bangun dari tempat tidur.@
+` …… Semalam tidurku tidak nyenyak.@
+` Berulang kali, tepat saat hampir terlelap, adegan itu terputar lagi di benakku dan membuatku terjaga.
+\
+`"…… Lantai merah tua dan anggota tubuh di mana-mana…"@
+` Akal dan ingatan cuma jadi beban di saat seperti ini.@
+` Keduanya memaksaku mengingat hal yang cuma ingin kulupakan.
+\
+`"Itu cuma mimpi[line=3]kenapa aku begitu terganggu?"@
+` …… Ya.@ Cuma mimpi.@
+` Harus cepat kulupakan, tanpa menunda sedetik pun.@
+br
+` Tok, tok.@
+br
+` Ada yang mengetuk pintu.@
+` Sudah lewat pukul enam pagi.@
+` …… Siapa, ya, sepagi ini?
+\
+ld c,"tachi/his_t01",lshutter,400
+`"[line=3]Permisi."@
+ld c,"tachi/his_t04",crossfade,400
+`"Shiki[line=3]sama, apakah Anda sudah bangun?"@
+`"Iya, aku sudah tidur sejak kemarin sore, jadi bangunnya pagi.@ Lalu, kamu sendiri, Hisui?@ Ada apa sepagi ini?"
+\
+ld c,"tachi/his_t05",crossfade,400
+`"…………"@
+` Hisui terdiam.@
+` Sebenarnya, setelah kuperhatikan baik-baik, kulihat ia membawa seragam sekolahku.@
+`"Begitu.@ Kamu membawakanku baju ganti."@
+`"…… Ya.@ Saya minta maaf.@ Saya telah memperlihatkan sesuatu yang tidak ingin Anda lihat."@
+`"?"@
+` Hisui diam.@
+` …… Apa yang tidak ingin kulihat?@ Aku sama sekali tidak mengerti.
+\
+`"…… Aku tidak paham, tapi terima kasih, ya.@ Taruh saja bajunya di situ.@ Sebentar lagi aku ganti baju dan ke ruang duduk."@
+` Hisui mengangguk setuju.@
+`"Baiklah.@ Saya permisi."@
+cl c,lshutter,800
+\
+` Hisui mulai berjalan tanpa suara, tapi tiba-tiba berbalik.@
+ld c,"tachi/his_t01",crossfade,400
+`"Shiki-sama.@ …… Um… jika Anda punya waktu, saya juga akan menyiapkan air mandi."@
+`"…… Mandi?@ Pagi-pagi?"@
+`"Ya.@ Anda kotor sekali, Shiki-sama.@ Bukankah sebaiknya Anda membersihkan diri sebelum pergi ke sekolah?"@
+` Hisui bertanya dengan wajah tanpa ekspresi seperti biasa dan suara yang datar.
+\
+` …… Setelah ia menyebutkannya, aku memang kotor.@
+` Bagaimanapun, kemarin aku ambruk karena anemia di taman.@ Jadi, tidak aneh.@
+br
+`"[line=3]Iya, bisa minta tolong?@ Kalau sepagi ini, aku masih sempat sebelum berangkat sekolah."@
+`"Baik.@ Mohon datang ke kamar mandi kira-kira dua puluh menit lagi."
+\
+cl c,crossfade,800
+` Hisui meletakkan seragamku lalu meninggalkan kamar.@
+br
+` Masih pukul enam pagi.@
+` Karena tidak ada kerjaan, kuhabiskan dua puluh menit di kamar memandangi langit-langit.
+\
+bg #000000,crossfade,800
+` Aku masuk kamar mandi dan mengguyur kepalaku dengan air, yang membuatku merasa sedikit segar.@ Kutarik napas dalam selagi air dingin membasahi rambutku.@
+br
+` …… Mimpi yang mengerikan.@
+` Pasti ada yang tidak beres denganku, sampai bermimpi membunuh wanita secantik itu.@
+` Kalau sehari saja tinggal di mansion yang asing sudah cukup membuatku bermimpi begitu, aku tidak mau membayangkan bagaimana hari-hari ke depan.
+\
+` *hah*@
+`"Aku benar-benar harus menguatkan diri."@
+` Kujernihkan kepalaku dengan satu guyuran air dingin lagi, lalu membersihkan diri.@
+`"Aduh……"@
+` Terasa perih saat handuk menyentuh leherku.@
+`"…… Apa ini?"@
+` Kulihat leherku di cermin.@
+` …… Kok bisa begini?@
+` Leherku merah dan bengkak.@
+` Hampir seperti terluka karena muntah berkali-kali.
+\
+bg "bg/bg_40a",lcartain,1500
+` Aku kembali ke kamar dan berganti seragam.@
+` Baru hampir pukul tujuh.@
+` Takjub betapa jauh lebih jernih kepalaku setelah mandi, kuambil tas dan meninggalkan kamar.
+\
+bg #000000,lcartain,800
+bg "bg/bg_33a",lcartain,800
+` Kohaku-san baru saja keluar dari ruang duduk saat aku menuruni tangga.@
+ld c,"tachi/koha_t02",lshutter,400
+`"Selamat pagi, Shiki-san.@ Anda pagi sekali hari ini."@
+` Kohaku-san membungkuk sambil tersenyum.@
+`"Dan Anda kelihatan segar.@ Apakah Anda baru saja mandi?"@
+`"Iya, baru saja.@ Hebat sekali, Kohaku-san.@ Kamu bisa tahu?"
+\
+ld c,"tachi/koha_t05",crossfade,400
+`"Aha, sekali lihat saja saya bisa tahu karena rambut Anda belum kering, Shiki-san.@ Anda jelas kelihatan lebih imut sesudah mandi."@
+` Kualihkan pandangan sedikit saat berhadapan dengan senyum hangat tanpa beban itu.@
+` Agak memalukan.
+\
+ld c,"tachi/koha_t01a",crossfade,400
+`"Mohon tunggu sebentar.@ Saya akan menyiapkan sarapan sekarang."@
+cl c,crossfade,400
+`"Eh[line=3]?"@
+` …… Sa, rapan.@
+` Eh… kurasa maksudnya sesuatu untuk dimakan.@
+bg #9c0120,crossfade,400
+bg "bg/bg_33a",crossfade,400
+br
+` Hal sesepele itu membuatku teringat warna darah.@
+` Saat ini aku tidak begitu berselera.
+\
+ld c,"tachi/koha_t01a",crossfade,400
+`"Apakah sarapan gaya Barat seperti kemarin tidak apa-apa, Shiki-san?"@
+`"[line=3]Ah… iya.@ Aku sungguh tidak keberatan… Jadi, sarapan, ya?@ Mandinya enak sekali sampai aku hampir lupa."@
+`"Benarkah?@ Semalam Anda juga tidak makan, jadi saya sempat mengobrol dengan Hisui-chan bahwa mungkin bunyi perut Anda yang membangunkan Anda."@
+`"Ahaha, tidak.@ Sayangnya bukan begitu.@ Sejak kecil makanku sedikit, jadi aku sering melewatkan satu dua kali makan sekaligus."
+\
+`"Begitu.@ Setelah Anda menyebutkannya, badan Anda bagus, tanpa lemak berlebih.@ Jangan-jangan Anda vegetarian?"@
+`"Hmm, mungkin.@ Kalau dipikir-pikir, rasanya yang kumakan di rumah keluarga Arima cuma sayuran."@
+` Kohaku-san dengan sibuk berjalan kembali ke ruang duduk.@
+` [line=3]Tapi aku sedang tidak ingin makan.
+\
+`"Ah, tidak usah, Kohaku-san.@ Hari ini aku berangkat sekolah tanpa makan.@ Tolong beri tahu Akiha."@
+br
+`"Sampai nanti." Aku berjalan menuju pintu depan.@
+` Tiba-tiba, lenganku dicengkeram erat.@
+ld c,"tachi/koha_t04",crossfade,400
+`"Shiki-san!"@
+`"[line=3]Eh?"@
+` …… Sulit dipercaya.@
+` Kohaku-san marah.
+\
+`"Anda bicara apa, Shiki-san!?@ Apakah Anda tidak bercermin tadi pagi!?"@
+`"…… Ah, yah, aku sempat melihat cermin kamar mandi…"@
+`"Anda bohong!@ Anda tidak akan bicara begitu kalau sudah melihat sekali saja!"@
+` Kohaku-san benar-benar marah.@
+` …… Kalau dipikir-pikir, waktu melihat wajahku di cermin, rasanya yang kulihat itu mayat hidup.
+\
+`"Aku tidak akan kenapa-kenapa.@ Cuma darahku memang sedikit, jadi aku kelihatan lebih parah daripada orang normal."@
+`"Tidak bisa begini!@ Anda tidak akan tumbuh kalau tidak sarapan!@ Kalau Anda tidak berselera, akan saya siapkan sesuatu yang mudah dimakan.@ Jadi mohon pergi ke ruang makan."@
+` Sambil memegangi lenganku, ia menyeretku ke ruang duduk.@
+cl c,rshutter,400
+br
+` …… Aku tidak punya pilihan.@
+` Aku sungguh tidak ingin menurut, tapi aku harus menerima niat baik Kohaku-san.
+\
+bg #000000,lcartain,800
+bg "bg/bg_34a",lcartain,800
+ld c,"tachi/aki_t12a",lshutter,400
+`"Selamat pagi, Nii-san.@ Bagaimana perasaan Nii-san?"@
+` Akiha menyapaku dengan hati-hati.@
+` Ketegasannya kemarin sudah hilang.@ Kurasa karena ia mengkhawatirkanku.@
+`"Ah, selamat pagi.@ Aku merasa… yah… baik, dalam arti tertentu."@
+cl c,crossfade,400
+` Setelah membalas salamnya, aku berjalan ke ruang makan.
+\
+ld c,"tachi/koha_t02",notrans,0
+`"Ah!@ Mohon tunggu di sini, Shiki-san.@ Akan saya panggil kalau sudah siap."@
+cl c,notrans,0
+` Kohaku-san menghilang ke ruang makan sendirian, meninggalkanku, Akiha yang tampak murung, dan Hisui, yang berdiri tanpa ekspresi di dekat dinding.@
+`"…………"
+\
+` …… Ini agak canggung.@
+`"Nii-san, soal semalam, apakah benar Nii-san ambruk di taman?"@
+ld c,"tachi/aki_t01a",crossfade,400
+`"Sepertinya begitu.@ Aku sendiri tidak begitu ingat, tapi kalau Kohaku-san dan Hisui bilang begitu, pasti memang itu yang terjadi."
+\
+ld c,"tachi/aki_t03a",crossfade,400
+`"Oh, berhentilah bicara seakan itu masalah orang lain, Nii-san!@ Badan Nii-san lemah, jadi jika suatu saat merasa tidak enak badan, tolong hubungi mansion.@ Aku akan segera mengirim orang untuk menjemput Nii-san."@
+`"…… Hei, dengar, tidak perlu begitu.@ Aku bukan anak SD, separah apa pun rasanya aku bisa pulang sendiri."
+\
+`"Kalau begitu, fakta bahwa Nii-san tidak bisa pulang semalam berarti Nii-san anak kecil."@
+`"[line=3]Mmn."@
+br
+` Menyebalkan mengakuinya, tapi Akiha benar.@
+br
+`"…… Kemarin itu lain.@ Hal semacam itu jarang sekali.@ Dengar, cuma karena aku punya anemia kronis bukan berarti badanku lemah.@ Tidak ada alasan bagimu mengkhawatirkan tiap hal kecil, Akiha.@ Kemarin itu… tahu, kan… cuma kasus waktu yang sial stadium akhir.@ Itu saja."
+\
+`"Stadium akhir?@ Tolong jangan memakai kata-kata pembawa sial begitu, Nii-san!@ Nii-san baru saja kembali ke mansion!@ Apa yang harus kulakukan jika Nii-san mati…!"@
+` Akiha benar-benar marah.@
+ld c,"tachi/aki_t21",crossfade,400
+`"Ya ampun.@ Nii-san terlalu menganggap enteng, Nii-san.@ Tolong jaga diri lebih baik."@
+`"Biarpun kamu bilang begitu, aku memang tidak memaksakan diri.@ Aku tidak ikut klub apa pun, dan aku menuruti semua kata dokter… Kamu harus memasukkanku ke sanatorium kalau ingin perawatanku lebih baik lagi."
+\
+ld c,"tachi/aki_t02",crossfade,400
+`"Ya, aku ingin sekali melakukannya kalau bisa."@
+` Sambil menghindari tatapanku, Akiha mengatakan sesuatu yang sangat menakutkan.@
+cl c,crossfade,400
+br
+` Sementara Hisui berdiri di dekat dinding bagaikan patung.
+\
+`"…………"@
+` Aku kehabisan bahan obrolan.@ Masih ada waktu sebelum makan, jadi[line=3]
+\

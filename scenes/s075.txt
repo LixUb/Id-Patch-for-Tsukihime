@@ -1,0 +1,333 @@
+monocro off
+play "*9"
+wavestop
+bg "bg/bg_31a",notrans,0
+`"[line=6]Ha… haha…"@
+` Aku tidak bisa menahan tawa.@
+` …… Tapi tidak semuanya buruk.@
+` Kalau orang yang kubunuh sudah hidup kembali, berarti aku sebenarnya tidak membunuh siapa-siapa, kan?@
+` Yah, kurasa faktanya tetap bahwa aku "membunuh" orang, tapi ia masih hidup.@
+br
+` [line=3]Dan itu hal yang sejujurnya patut kusyukuri[line=3]@
+` Iya.@ Dengan begini, aku mestinya bisa kembali menjalani hidup normalku.
+\
+` Kehidupan sekolah yang normal, sama seperti yang kujalani sampai sekarang.@
+` …… Yah, sebagai gantinya, sepertinya aku disudutkan orang aneh ini, tapi bisa dibilang itu jauh lebih baik daripada jadi pembunuh.@
+`"…… Oke, aku sudah tenang.@ Kalau ada yang mau kamu katakan, akan kudengarkan: keluhan, dendam, apa saja.@ Bicaralah sepuasmu."
+\
+`"Iya, banyak sekali yang mau kukatakan padamu… tapi kamu aneh."@
+ld c,"tachi/ark_t11",crossfade,400
+`"Aku cuma menerima semuanya dulu.@ Bisa dibilang aku sudah kebal terhadap hal aneh begini."@
+` Walaupun kurasa itu tidak banyak membantu dalam kasus ini.
+\
+ld c,"tachi/ark_t03",crossfade,400
+`"Hmph……"@
+` Ia menatapku.@
+` Tidak ada niat jahat di situ.@
+br
+` …… Aneh.@ Kukira membalas orang yang sudah menyerangmu adalah salah satu hukum umum di dunia.@
+` Mestinya ia sedang berusaha membunuhku, tapi[line=3]
+\
+`"[line=2]Lihat apa kamu?@ Kamu ke sini untuk balas dendam, kan?@ Kalau begitu[line=2]"@
+ld c,"tachi/ark_t01a",crossfade,400
+`"Iya, secara teori mestinya aku balas membunuhmu.@ Akan kubunuh kalau kamu benar-benar mau, tapi kalau tidak, untuk sekarang kulewatkan saja.@ Cara itu tidak begitu efisien."@
+` Ia menatapku lurus-lurus.
+\
+ld c,"tachi/ark_t01a",crossfade,400
+`"Jadi!@ Kamu menyesal tidak?"@
+`"[line=4]Eh?"@
+` Sesaat aku terpana.@
+` Hal-hal yang ia ucapkan begitu… salah tempat.
+\
+`"Aku tanya apa kamu menyesal sudah membunuhku.@
+` Soalnya, aku berpikir untuk memaafkanmu kalau kamu menyesal.@
+` Lagi pula, aku merasa kamu ini manusia yang payah sekali dalam berbohong."@
+`"Menyesal[line=3]aku?"@
+`"Yap.@ Kalau kamu minta maaf padaku, aku sudah puas."
+\
+br
+` [line=3]Ini sulit dipercaya.@
+br
+` Apa yang begitu sulit dipercaya?@
+` Bukan soal orang yang kubunuh memaafkanku, melainkan… suaranya terdengar begitu lembut.
+\
+ld c,"tachi/ark_t16",crossfade,400
+`"Hei!@ Kamu harus menjawab kalau orang bertanya serius, tahu.@ Ayo, cepat jawab.@ Kita tidak bisa lanjut sebelum jelas apa kamu menyesal atau tidak."@
+` Ia marah.
+\
+cl c,crossfade,400
+` [line=3]Apa aku menyesal, tanyanya?@
+` Itu sudah jelas[line=3]@
+br
+`"…… Iya, aku menyesal.@ Apa pun alasannya, aku memang membunuh orang."@
+br
+` Tanpa belas kasihan atau alasan.@ Aku membunuh cuma demi diriku sendiri.@
+br
+`"…… Aku memang menyesali fakta bahwa aku membunuh orang.@ Tapi lebih penting lagi, orang yang kubunuh itu kamu, jadi[line=3]"
+\
+` …… Bohong kalau dibilang tidak apa-apa asalkan ia hidup.@
+` Faktanya, aku membunuhnya.@
+` Itu pelanggaran paling berat; kekerasan terbesar yang mungkin dilakukan.@
+br
+`"Jadi[line=3]kamu boleh balas dendam padaku[line=2]kupikir wajar saja kalau kamu ada di sini untuk membalas."@
+br
+` …… Aku menundukkan kepala, bergumam, seperti sedang mengaku kepada seseorang.
+\
+ld c,"tachi/ark_t09",crossfade,400
+`"[line=3]Begitu.@ Hmm.@ Kamu bukan orang jahat."@
+` Ia tersenyum.@
+` Meskipun menyebut dirinya vampir, wajahnya sangat jujur.@
+br
+ld c,"tachi/ark_t01a",crossfade,400
+`"Sudah kuputuskan.@ Aku akan membuatmu membantuku."@
+`"Eh[line=5]?"@
+` Membantunya?@ Ia bicara apa?
+\
+`"…… Hei.@ Apa maksudmu membantumu?"@
+`"Sederhana.@ Aku akan membuatmu membantuku membereskan vampir yang berakar di kota ini."@
+br
+`"[line=4]?"@
+` …… Tunggu, aku makin bingung saja.@
+br
+`"Membereskan vampir?@ Tapi kamu kan[line=3]"@
+`"Oh, bukan, bukan.@ Aku memang vampir, tapi vampir di kota ini jenis yang sama sekali lain.@
+` Kamu tinggal di sini, kan?@ Kalau begitu kamu pasti tahu soal pembunuhan yang terjadi belakangan ini, kan?"@
+`"Iya, sudah banyak orang yang terbunuh… hei, tunggu."
+\
+` …… Sekarang aku ingat.@
+` Kalau dipikir-pikir, semua korban si pembunuh diambil darahnya atau semacamnya, kan?@
+br
+`"Jangan bilang[line=4]"@
+`"Tepat.@ Berita saja bilang hal-hal seperti 'perbuatan vampir', kan?@ Lucu; mereka jelas-jelas tahu makhluk macam apa pelakunya, tapi tak ada yang bergerak membasminya.@ Makanya aku tidak punya pilihan selain melakukannya untuk mereka."@
+`"Tunggu, tapi[line=3]vampir itu tidak ada."
+\
+ld c,"tachi/ark_t04",crossfade,400
+`"Hmph!"@
+` Ia menurunkan alisnya dengan kesal.@
+` …… Oh, benar juga.@
+` Di depanku berdiri orang tak dikenal yang mengaku dirinya vampir.
+\
+`"[line=3]Aku tidak begitu paham, tapi yang mau kamu bilang itu, kamu ada di kota ini untuk membasmi vampir, kan…?"@
+ld c,"tachi/ark_t01a",crossfade,400
+`"Benar, tapi sebelum sempat, aku diserang dan dibunuh pembunuh tak dikenal.@
+` Iya, itu benar-benar telak.@ Serangan mendadak yang sempurna, dan aku dicincang jadi tujuh belas potong tanpa sempat berbuat apa-apa."@
+`"Ukh[line=4]"@
+` Begitu.@ Maksudnya pasti aku.
+\
+ld c,"tachi/ark_t06",crossfade,400
+`"Betul.@ Sebelum pulih penuh seperti ini, aku sungguh berniat membunuhmu, tahu.@ Baru kali ini ada yang mempermalukanku seperti itu.@ Dan, butuh kira-kira delapan puluh persen kekuatanku untuk pulih total."@
+ld c,"tachi/ark_t07",crossfade,400
+`"Tapi lebih penting lagi, itu benar-benar, benar-benar sakit.@
+` Sakitnya sampai kukira aku akan gila.@ Tapi karena sakitnya begitu hebat, kewarasanku malah kembali.@
+` Kamu tahu rasanya mengalami itu berulang-ulang sepanjang malam?"@
+br
+`"…………"@
+` Aku tidak tahu.@
+` Sebenarnya, aku tidak ingin tahu.
+\
+ld c,"tachi/ark_t06",crossfade,400
+`"Jadi, dengan penuh kebencian, aku keluar mencarimu.@ Aku begitu panas sampai tidak peduli lagi soal si vampir, padahal dialah alasan aku ada di sini.@ Aku tahu kamu pelajar, makanya kutunggu kamu di sana."@
+`"…… Aku tidak mengerti.@ Kalau kamu sebegitu bencinya padaku, kenapa kamu memaafkanku?"@
+`"[line=3]Hmm, gimana ya… gampangnya, setelah beberapa lama aku jadi tenang.
+\
+ld c,"tachi/ark_t01a",crossfade,400
+` Aku sudah menghabiskan banyak kekuatan, dan kupikir lebih efisien memakaimu sebagai tameng daripada membunuhmu."@
+`"…… Tunggu.@ Barusan kamu bilang sesuatu yang gawat sekali buatku."@
+`"Eh?@ Aku bilang hal begitu?"@
+`"Kamu bilang mau memakaiku sebagai tameng."
+\
+ld c,"tachi/ark_t04",crossfade,400
+`"Tentu saja.@ Aku memang sudah memaafkanmu, tapi itu cuma perasaan pribadiku.@ Kamu harus menebus pembunuhanmu lewat tindakan, bukan cuma perasaan, kan?"@
+`"[line=3]Yah, sekalipun kamu minta padaku…"
+\
+ld c,"tachi/ark_t16",crossfade,400
+`"Kamu ini kenapa, sih?@ Aku tidak bisa membedakan kapan kamu tulus dan kapan tidak.@ Kuulangi lagi: kamu membunuhku.@ Mungkin kamu tidak bisa membayangkannya, tapi butuh banyak energi untuk beregenerasi setelah dibunuh.@
+` Yah, sebenarnya tidak masalah besar kalau kamu cuma membunuhku, tapi caramu membunuhku belum pernah kulihat.@ Aku tidak bisa menyembuhkan lukanya, jadi terpaksa kubuat ulang bagian-bagian tubuhku.@ Makanya butuh energi sebanyak itu untuk bangkit[line=3]"
+\
+` Ia kelihatan marah.@
+` …… Sepertinya sambil bicara ia teringat lagi pada amarah yang sudah terlupa.
+\
+`"Pokoknya, aku lemah sekarang!@ Kurasa aku bisa pulih setelah dua malam, tapi kalau musuh menyerang sebelum itu, aku dalam bahaya.@
+` Makanya untuk sekarang, kamu yang jadi tamengku."@
+`"Kamu mau aku[line=3]?@ Apa-apaan, memutuskan semuanya sendiri?"@
+`"Apa?@ Dari awal semua ini salahmu, jadi bukannya sudah sewajarnya?"@
+ld c,"tachi/ark_t06",crossfade,400
+`"Atau ternyata kamu tidak menyesal?"@
+cl c,crossfade,400
+` Ia menatap lurus ke arahku dengan mata yang jujur.
+\
+`"……… Uhh."@
+` Ini tidak adil.@
+` Menyesal atau tidak, memakai mata seperti itu tidak adil.@
+` …… Tidak adil ia punya mata sepolos itu padahal mengaku vampir[line=3]
+br
+`"Aku… um[line=3]"@
+` Kehabisan jawaban, kuangkat pandanganku.
+\
+playstop
+`"…… Hah?"@
+br
+` …… Apa itu?@
+` Ada sesuatu yang ganjil di sana, di celah antara gedung-gedung.@
+br
+`"Tunggu.@ Itu apa?"@
+` Aku bangkit dan berjalan.@
+` Aku berjalan ke tengah gang, dan akhirnya sadar benda apa itu.
+\
+play "*6"
+` Seekor burung berwarna biru.@
+` Seekor gagak, tepatnya.@
+br
+` …… Gagak… biru.@
+` Pertanda buruk yang kulihat dua malam lalu[line=3]
+\
+ld c,"tachi/ark_t07",crossfade,400
+`"[line=3]Aduh…"@
+` Gadis itu bergumam.@
+br
+` Gagak itu cuma menatap kami.@
+br
+`"Ya ampun, gara-gara kamu lamban, dia menemukan kita."@
+` Gadis itu memandang ke mulut gang.@
+`"Menemukan kita?@ Siapa?"@
+cl c,notrans,0
+` Kulayangkan pandangan ke mulut gang.@
+br
+` [line=5]Lalu.
+\
+`"[line=5]!"@
+` Aku mundur selangkah karena kaget.@
+` Tahu-tahu, seekor anjing sudah muncul di jalan sempit yang menuju gang.@
+bg #000000,crossfade,800
+ld c,"tachi/kemo_t01",crossfade,400
+` Ia punya empat kaki yang kokoh dan leher yang tegang seperti rangka baja.@
+` Sosok itu, yang jauh sekali dari sosok manusia, diciptakan semata-mata untuk berburu.
+\
+` …… Ia tidak perlu mengancam dengan suara.@
+` Kebanyakan manusia akan gugup cuma dengan melihat binatang "pemburu" seperti itu.@
+` Sebagai sesama makhluk hidup, ia menimbulkan rasa gentar dengan kemampuan fisiknya yang jauh lebih unggul sampai membuat putus asa.
+\
+bg "bg/bg_31a",crossfade,800
+`"…… Anjing… hitam?"@
+br
+` [line=3]Aku mulai gemetar.@
+br
+` …… Anjing hitam yang melihat ke arah kami itu tidak kecil seperti anjing liar.@
+` Sebesar German Shepherd atau Doberman, ia cuma berdiri di sana, mengancam kami.
+\
+ld c,"tachi/ark_t05c",crossfade,400
+`"………"@
+` Gadis itu tidak berkata apa-apa, hanya memandang anjing itu dengan mata tak berminat.@
+cl c,notrans,0
+\
+` Lalu…
+` Tiba-tiba, anjing hitam itu melompat.@
+` Bukan, ia berlari, tapi dengan kecepatan yang membuatnya tampak seperti melompat.@
+br
+`"[line=6]Eh?"@
+br
+` Aku tidak bisa berbuat apa-apa.@
+` Anjing hitam itu melompat lurus ke leherku.
+\
+` Aku bisa melihatnya.@
+` Aku bisa melihat tubuh hitamnya melesat ke arahku, tapi aku bahkan tidak sempat berpikir untuk menghindar.
+\
+bg #000000,notrans,0
+quakex 4,100
+` Bruk!@
+br
+` Kurasakan benturan di tubuhku.@
+`"Guh[line=5]!"@
+` Aku dihantam keras dari samping.@
+` Bukan oleh anjing hitam itu.@
+br
+` Sepertinya gadis itu mendorongku sebelum anjing itu sempat meremukkan leherku.@
+` Dengan gerakan enteng, seperti orang melempar bola, ia melemparku ke tembok cuma dengan satu tangan.
+\
+wave se_05
+`"[line=5]!"@
+` Dengan bunyi "bruak!" yang dahsyat, aku jatuh terduduk.@
+bg "bg/bg_31a",notrans,0
+`"Kenapa… kamu!@ Apa-apaan yang kamu lakukan!?"@
+`"Sudahlah, lihat terus ke depan!"@
+` Gadis itu berteriak.@
+` Kulihat[line=3]Setelah kehilangan aku, sasarannya, anjing hitam itu melompat ke arah tembok.@
+` Menempel di tembok seperti kadal, ia melompat lagi.@
+` Ia memantul dari tembok ke arahku.@
+` Lintasan anjing itu seperti kilat hitam.
+\
+ld c,"tachi/kemo_t02",notrans,0
+`"[line=3]!"@
+` Terlalu cepat; aku tidak bisa bereaksi.@
+` Anjing hitam itu membuka moncongnya, penuh gigi dan liur.@ Kali ini, rahangnya mengatup ke batang tenggorokanku[line=4]@
+`"Kuh……!"
+\
+bg #000000,notrans,0
+` Kupejamkan mata.@
+` Gigi anjing itu menancap di leherku.@
+` Tapi pada saat itu juga,
+` anjing itu memekik dan melepaskanku.
+\
+bg "bg/bg_31a",notrans,0
+`"Eh[line=3]?"@
+br
+` [line=3]Itu… mustahil.@
+br
+` Anjing hitam itu menjerit dan melompat tegak ke atas.@
+` Tidak ada apa-apa di sana, tapi ia terbang tinggi ke langit dengan sendirinya.@
+` Begitu saja[line=3]anjing hitam itu, setelah naik beberapa meter ke udara, menjerit dan jatuh kembali ke beton.@
+br
+` Tidak, mungkin lebih tepatnya, ia dihantamkan ke beton.
+\
+playstop
+`"[line=4]Apa itu tadi?"@
+ld c,"tachi/ark_t07",crossfade,400
+`"Ya ampun, kamu membuatku membuang energi lagi."@
+cl c,crossfade,400
+` Gadis itu diam-diam mendekati anjing hitam itu.@
+` Ia gepeng di atas beton seperti bunga yang dipres.
+\
+`"[line=3]Familiar yang lumayan kampungan.@ …… Kurasa ini semacam pengintai."@
+` Anjing hitam itu mencair menjadi zat seperti ter, lalu terserap ke dalam beton.
+\
+ld c,"tachi/ark_t06",crossfade,400
+`"…… Ia meleleh… bukan, mungkin cuma melarut.@ [line=4]Tidak mungkin, kan?@ Tidak mungkin Chaos ada di tempat seperti ini."@
+` Sambil menghela napas panjang, ia mendekatiku.
+\
+play "*1"
+ld c,"tachi/ark_t03",crossfade,400
+`"Oh?@ Kamu kelihatannya tidak terluka, jadi tidak masalah."@
+` …… Ia menggumamkan sesuatu.@
+` Leherku[line=3]masih bisa kurasakan gigi anjing itu menancap di sana.
+\
+`"Hei[line=3]makhluk apa itu tadi?"@
+`"Familiar milik vampir musuh.@ Kita ketahuan karena kamu tidak tegas."@
+`"Ketahuan[line=3]maksudmu… oleh vampir musuh yang kamu sebut tadi?"@
+ld c,"tachi/ark_t01a",crossfade,400
+`"Iya, ini gawat.@ Sepertinya sekarang aku benar-benar butuh kamu sebagai tameng."@
+` Ia mengatakannya dengan santai sekali, sambil tersenyum.
+\
+`"B[line=3]berhenti bicara ngawur, bodoh!@ Kamu lihat sendiri tadi!@ Menurutmu aku bisa apa!?@ Kamu jauh lebih baik sendirian…!"@
+`"Tidak juga.@ Dengan kekuatan yang barusan kupakai untuk melindungimu, sekarang aku benar-benar kosong."@
+`"Ap[line=3]!?"@
+` Apa-apaan ini?
+\
+` Aku berterima kasih ia menolongku tadi, tapi tetap saja[line=3]
+`"…… Aku tidak bisa.@ Tidak bisa.@ Aku tidak punya kekuatan untuk mengusir makhluk seperti itu.@ Maaf, tapi jadi tameng pun aku tidak sanggup."@
+ld c,"tachi/ark_t02",crossfade,400
+`"[line=4]Pembohong.@ Kamu membunuhku.@ Kenapa kamu berbohong setelah melakukan hal seperti itu?"@
+`"Itu[line=3]"@
+br
+` Itu sesuatu yang aku sendiri pun tidak mengerti.@
+br
+`"[line=3]Tidak.@ Dengar, aku tidak bisa.@ Aku cuma manusia biasa.@ Aku tidak bisa membantumu."
+\
+ld c,"tachi/ark_t04",crossfade,400
+`"…… Tidak benar.@ Yang perlu kamu lakukan cuma berjaga selagi aku tidur, itu saja.@ Sebatas itu kamu bisa tanpa masalah, kan?"@
+`"Itu[line=3]"@
+cl c,notrans,0
+br
+` Ia menatap lurus ke arahku.@
+` …… Entah bagaimana, mata itu membuatku melemah.@
+` Aku[line=3]
+\
